@@ -1,0 +1,408 @@
+{
+  "name": "Operating systems",
+  "about": "The referee between programs and hardware.",
+  "domains": [
+    {
+      "name": "Operating system core",
+      "tier": 2,
+      "question": "What does the kernel do for me?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "embedded",
+        "systems",
+        "sre",
+        "devops",
+        "cloud"
+      ],
+      "topics": [
+        {
+          "name": "Processes and threads",
+          "entries": [
+            "lifecycle",
+            "fork",
+            "exec",
+            "clone",
+            "signals",
+            "zombies",
+            "scheduling (CFS, EEVDF, real-time)",
+            "priorities",
+            "affinity",
+            "context switch",
+            "namespaces",
+            "cgroups",
+            "IPC",
+            "sessions",
+            "daemon",
+            "PID 1",
+            "job objects"
+          ]
+        },
+        {
+          "name": "Memory",
+          "entries": [
+            "virtual memory",
+            "paging",
+            "TLB",
+            "page fault",
+            "COW",
+            "mmap",
+            "swap",
+            "OOM killer",
+            "huge pages",
+            "NUMA",
+            "slab",
+            "page cache",
+            "memory cgroups",
+            "overcommit",
+            "ASLR",
+            "madvise",
+            "userfaultfd",
+            "memory tiering",
+            "KSM"
+          ]
+        },
+        {
+          "name": "File systems",
+          "entries": [
+            "VFS",
+            "inode",
+            "dentry",
+            "page cache",
+            "writeback",
+            "fsync",
+            "journaling",
+            "permissions",
+            "ACL",
+            "xattr",
+            "links",
+            "mount",
+            "FUSE",
+            "overlay",
+            "inotify",
+            "locks",
+            "sparse",
+            "quotas",
+            "reflink",
+            "atomic rename",
+            "O_DIRECT",
+            "tmpfs"
+          ]
+        },
+        {
+          "name": "IO",
+          "entries": [
+            "blocking",
+            "non-blocking",
+            "select",
+            "poll",
+            "epoll",
+            "kqueue",
+            "IOCP",
+            "AIO",
+            "io_uring",
+            "block layer",
+            "IO scheduler",
+            "DMA",
+            "interrupts",
+            "polling",
+            "zero copy",
+            "splice",
+            "sendfile",
+            "NVMe",
+            "buffered versus direct"
+          ]
+        },
+        {
+          "name": "IPC",
+          "entries": [
+            "pipes",
+            "FIFO",
+            "Unix sockets",
+            "shared memory",
+            "message queues",
+            "semaphores",
+            "signals",
+            "futex",
+            "D-Bus",
+            "RPC",
+            "eventfd",
+            "memfd",
+            "Mach ports",
+            "binder",
+            "named pipes"
+          ]
+        },
+        {
+          "name": "Networking stack",
+          "entries": [
+            "sockets",
+            "buffers",
+            "TCP stack",
+            "netfilter",
+            "qdisc",
+            "routing",
+            "NAPI",
+            "offload",
+            "namespaces",
+            "eBPF",
+            "XDP",
+            "tun/tap",
+            "bridge",
+            "conntrack",
+            "SO_REUSEPORT",
+            "socket activation"
+          ]
+        },
+        {
+          "name": "System calls and ABI",
+          "entries": [
+            "syscall cost",
+            "vDSO",
+            "strace",
+            "seccomp",
+            "capabilities",
+            "libc",
+            "POSIX",
+            "signals safety",
+            "errno",
+            "restart",
+            "ELF",
+            "loader",
+            "ptrace",
+            "compatibility layers"
+          ]
+        },
+        {
+          "name": "Security",
+          "entries": [
+            "users",
+            "permissions",
+            "capabilities",
+            "SELinux",
+            "AppArmor",
+            "seccomp",
+            "namespaces",
+            "secure boot",
+            "integrity",
+            "sandbox",
+            "pledge",
+            "landlock",
+            "audit",
+            "keyring",
+            "lockdown",
+            "credentials"
+          ]
+        },
+        {
+          "name": "Boot and services",
+          "entries": [
+            "firmware",
+            "UEFI",
+            "bootloader",
+            "kernel",
+            "initramfs",
+            "systemd",
+            "launchd",
+            "services",
+            "logging",
+            "timers",
+            "device tree",
+            "measured boot",
+            "A/B images",
+            "kdump"
+          ]
+        },
+        {
+          "name": "Observability",
+          "entries": [
+            "perf",
+            "ftrace",
+            "eBPF",
+            "bpftrace",
+            "dtrace",
+            "strace",
+            "ltrace",
+            "/proc",
+            "/sys",
+            "vmstat",
+            "iostat",
+            "sar",
+            "kdump",
+            "ETW",
+            "Instruments",
+            "PSI",
+            "uprobes",
+            "USDT"
+          ]
+        },
+        {
+          "name": "Platforms",
+          "entries": [
+            "Linux",
+            "Windows NT",
+            "macOS/XNU",
+            "FreeBSD",
+            "Android",
+            "iOS",
+            "Fuchsia",
+            "embedded RTOS",
+            "illumos",
+            "mainframe z/OS",
+            "distro differences",
+            "OpenBSD",
+            "ChromeOS",
+            "Redox"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Building operating systems and virtualization",
+      "tier": 3,
+      "question": "How would I write the referee?",
+      "level": "senior",
+      "roles": [
+        "systems",
+        "research",
+        "cloud"
+      ],
+      "topics": [
+        {
+          "name": "Kernel design",
+          "entries": [
+            "monolithic",
+            "microkernel",
+            "exokernel",
+            "hybrid",
+            "unikernel",
+            "library OS",
+            "multikernel",
+            "capabilities",
+            "driver model",
+            "modules",
+            "preemption",
+            "locking",
+            "capability-based",
+            "Rust in the kernel"
+          ]
+        },
+        {
+          "name": "Kernel engineering",
+          "entries": [
+            "interrupts",
+            "traps",
+            "system call path",
+            "context switch code",
+            "page tables",
+            "schedulers",
+            "RCU",
+            "slab",
+            "device drivers",
+            "DMA",
+            "timers",
+            "panic handling",
+            "kernel debugging",
+            "SMP boot",
+            "softirqs",
+            "workqueues"
+          ]
+        },
+        {
+          "name": "Virtualization",
+          "entries": [
+            "type 1",
+            "type 2",
+            "hardware assist (VT-x, EPT, SEV)",
+            "paravirtualization",
+            "virtio",
+            "SR-IOV",
+            "KVM",
+            "Xen",
+            "Hyper-V",
+            "QEMU",
+            "live migration",
+            "nested",
+            "ballooning",
+            "snapshot",
+            "VFIO",
+            "vhost",
+            "memory dedup"
+          ]
+        },
+        {
+          "name": "MicroVMs and sandboxes",
+          "entries": [
+            "Firecracker",
+            "Cloud Hypervisor",
+            "gVisor",
+            "Kata",
+            "Nabla",
+            "crosvm",
+            "WASM runtimes",
+            "snapshot restore",
+            "boot time",
+            "density",
+            "jailer",
+            "device minimization"
+          ]
+        },
+        {
+          "name": "Containers from scratch",
+          "entries": [
+            "namespaces",
+            "cgroups v2",
+            "pivot_root",
+            "overlayfs",
+            "capabilities",
+            "seccomp",
+            "user namespace",
+            "networking",
+            "image format",
+            "OCI runtime spec",
+            "rootless",
+            "checkpoint (CRIU)"
+          ]
+        },
+        {
+          "name": "Drivers",
+          "entries": [
+            "character",
+            "block",
+            "network",
+            "USB",
+            "PCIe",
+            "GPU",
+            "interrupt handling",
+            "user-space drivers",
+            "DPDK",
+            "SPDK",
+            "VFIO",
+            "driver frameworks",
+            "firmware interfaces",
+            "power management"
+          ]
+        },
+        {
+          "name": "eBPF",
+          "entries": [
+            "verifier",
+            "maps",
+            "program types",
+            "CO-RE",
+            "XDP",
+            "tracing",
+            "security",
+            "scheduler extensions",
+            "limits",
+            "tooling",
+            "BTF",
+            "ring buffer",
+            "helper functions",
+            "tail calls"
+          ]
+        }
+      ]
+    }
+  ]
+}

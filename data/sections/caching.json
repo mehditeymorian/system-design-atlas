@@ -1,0 +1,371 @@
+{
+  "name": "Caching",
+  "about": "Trading freshness for speed without losing correctness.",
+  "domains": [
+    {
+      "name": "Cache design",
+      "tier": 1,
+      "question": "When, where, and what do I cache?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "sre",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Placement",
+          "entries": [
+            "browser",
+            "CDN",
+            "reverse proxy",
+            "API gateway",
+            "application in-process",
+            "distributed",
+            "database buffer",
+            "OS page cache",
+            "CPU",
+            "edge KV",
+            "client SDK",
+            "GPU/KV cache",
+            "DNS"
+          ]
+        },
+        {
+          "name": "Patterns",
+          "entries": [
+            "cache-aside",
+            "read-through",
+            "write-through",
+            "write-behind",
+            "write-around",
+            "refresh-ahead",
+            "stale-while-revalidate",
+            "stale-if-error",
+            "materialized cache",
+            "cache as source",
+            "near cache",
+            "inclusive versus exclusive"
+          ]
+        },
+        {
+          "name": "Eviction",
+          "entries": [
+            "LRU",
+            "LFU",
+            "FIFO",
+            "CLOCK",
+            "ARC",
+            "2Q",
+            "LIRS",
+            "TinyLFU",
+            "W-TinyLFU",
+            "S3-FIFO",
+            "SIEVE",
+            "random",
+            "TTL",
+            "size-aware",
+            "cost-aware",
+            "Belady optimal",
+            "ghost lists",
+            "admission policy"
+          ]
+        },
+        {
+          "name": "Invalidation",
+          "entries": [
+            "TTL",
+            "explicit delete",
+            "versioned keys",
+            "event-driven",
+            "CDC-driven",
+            "tag/surrogate keys",
+            "generation number",
+            "write invalidate versus update",
+            "lease",
+            "purge propagation",
+            "delete-after-commit races"
+          ]
+        },
+        {
+          "name": "Keys and values",
+          "entries": [
+            "key design",
+            "namespace",
+            "normalization",
+            "serialization",
+            "compression",
+            "large objects",
+            "negative caching",
+            "partial caching",
+            "fragment caching",
+            "per-user versus shared",
+            "vary",
+            "cache poisoning"
+          ]
+        },
+        {
+          "name": "Consistency",
+          "entries": [
+            "read-your-writes",
+            "race of stale set",
+            "leases",
+            "delayed double delete",
+            "versioned writes",
+            "cross-region invalidation",
+            "cache coherence",
+            "stale bound",
+            "transactional caching",
+            "remote markers"
+          ]
+        },
+        {
+          "name": "Effectiveness",
+          "entries": [
+            "hit ratio",
+            "byte hit ratio",
+            "miss cost",
+            "working set",
+            "miss ratio curve",
+            "Zipf",
+            "warmup",
+            "TTL tuning",
+            "capacity",
+            "cost per hit",
+            "cache value test"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cache failure modes",
+      "tier": 2,
+      "question": "How does a cache take me down?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "sre",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Stampede",
+          "entries": [
+            "request coalescing",
+            "singleflight",
+            "probabilistic early expiration",
+            "locks",
+            "leases",
+            "staggered TTL",
+            "prewarm",
+            "stale serve",
+            "background refresh"
+          ]
+        },
+        {
+          "name": "Penetration",
+          "entries": [
+            "negative cache",
+            "Bloom filter",
+            "validation",
+            "rate limit",
+            "placeholder",
+            "cuckoo filter"
+          ]
+        },
+        {
+          "name": "Avalanche",
+          "entries": [
+            "jittered TTL",
+            "multi-level",
+            "circuit breaker",
+            "cold restart plan",
+            "replicated cache",
+            "gradual ramp",
+            "degraded mode"
+          ]
+        },
+        {
+          "name": "Hot key",
+          "entries": [
+            "local cache",
+            "key replication",
+            "split",
+            "client-side caching",
+            "request hedging",
+            "promotion",
+            "hot key detection"
+          ]
+        },
+        {
+          "name": "Big key",
+          "entries": [
+            "splitting",
+            "compression",
+            "chunking",
+            "lazy delete",
+            "scan",
+            "streaming",
+            "latency impact"
+          ]
+        },
+        {
+          "name": "Loss of cache",
+          "entries": [
+            "origin capacity",
+            "load shedding",
+            "warm restore",
+            "persistence",
+            "failover",
+            "metastable recovery",
+            "origin shielding"
+          ]
+        },
+        {
+          "name": "Security",
+          "entries": [
+            "cache poisoning",
+            "cache deception",
+            "timing leaks",
+            "personalized leakage",
+            "key collision",
+            "unkeyed input",
+            "shared tenant leakage"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Distributed caches and CDNs",
+      "tier": 2,
+      "question": "How do caches work as a fleet?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "frontend",
+        "sre",
+        "cloud",
+        "network",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Distributed cache",
+          "entries": [
+            "client sharding",
+            "proxy (mcrouter, Twemproxy)",
+            "Redis Cluster",
+            "consistent hashing",
+            "replication",
+            "failover",
+            "pooling",
+            "pipelining",
+            "gutter pool",
+            "regional pools",
+            "tiered flash cache"
+          ]
+        },
+        {
+          "name": "Redis depth",
+          "entries": [
+            "data types",
+            "streams",
+            "Lua",
+            "transactions",
+            "pub/sub",
+            "persistence (RDB, AOF)",
+            "cluster slots",
+            "sentinel",
+            "eviction policies",
+            "memory encoding",
+            "single thread",
+            "keyspace events",
+            "modules",
+            "client-side caching",
+            "locks caveats",
+            "pipelining",
+            "scan",
+            "probabilistic types"
+          ]
+        },
+        {
+          "name": "Memcached depth",
+          "entries": [
+            "slab allocation",
+            "multiget",
+            "CAS",
+            "multithread",
+            "extstore",
+            "LRU segments",
+            "leases",
+            "meta protocol"
+          ]
+        },
+        {
+          "name": "CDN",
+          "entries": [
+            "POP",
+            "anycast",
+            "edge cache",
+            "tiered cache",
+            "origin shield",
+            "cache key",
+            "vary",
+            "purge",
+            "surrogate keys",
+            "range requests",
+            "signed URLs",
+            "tokens",
+            "edge compute",
+            "image optimization",
+            "TLS at edge",
+            "bot filtering",
+            "log delivery",
+            "multi-CDN",
+            "peering",
+            "pre-positioning"
+          ]
+        },
+        {
+          "name": "HTTP caching",
+          "entries": [
+            "Cache-Control",
+            "max-age",
+            "s-maxage",
+            "immutable",
+            "no-store",
+            "no-cache",
+            "ETag",
+            "Last-Modified",
+            "Vary",
+            "Age",
+            "stale directives",
+            "private versus public",
+            "heuristic freshness",
+            "conditional requests",
+            "CDN-Cache-Control"
+          ]
+        },
+        {
+          "name": "Computation caches",
+          "entries": [
+            "memoization",
+            "incremental computation",
+            "build cache",
+            "query result cache",
+            "plan cache",
+            "materialized view",
+            "prompt cache",
+            "KV cache",
+            "semantic cache",
+            "compiled code cache",
+            "dataframe cache"
+          ]
+        }
+      ]
+    }
+  ]
+}

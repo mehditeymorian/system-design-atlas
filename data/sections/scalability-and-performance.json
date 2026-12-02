@@ -1,0 +1,570 @@
+{
+  "name": "Scalability and performance",
+  "about": "More work, less time, same money.",
+  "domains": [
+    {
+      "name": "Performance fundamentals",
+      "tier": 1,
+      "question": "What is performance, really?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain"
+      ],
+      "topics": [
+        {
+          "name": "Metrics",
+          "entries": [
+            "latency",
+            "throughput",
+            "utilization",
+            "saturation",
+            "percentiles",
+            "tail",
+            "jitter",
+            "response time versus service time",
+            "bandwidth",
+            "IOPS",
+            "QPS",
+            "concurrency",
+            "Apdex",
+            "goodput",
+            "cost per op"
+          ]
+        },
+        {
+          "name": "Laws",
+          "entries": [
+            "Little's law",
+            "Amdahl",
+            "Gustafson",
+            "Universal Scalability Law",
+            "utilization law",
+            "Zipf",
+            "Pareto",
+            "Jevons",
+            "Moore",
+            "Dennard",
+            "Wirth",
+            "Kryder",
+            "power law",
+            "bufferbloat"
+          ]
+        },
+        {
+          "name": "Queueing",
+          "entries": [
+            "M/M/1",
+            "M/M/c",
+            "M/G/1",
+            "Kingman",
+            "Erlang B/C",
+            "utilization versus latency curve",
+            "queue discipline",
+            "pooling",
+            "variability",
+            "head-of-line",
+            "bounded queues",
+            "fork-join",
+            "heavy-tailed service"
+          ]
+        },
+        {
+          "name": "Measurement",
+          "entries": [
+            "benchmarking",
+            "microbenchmark",
+            "macrobenchmark",
+            "warmup",
+            "coordinated omission",
+            "statistical rigor",
+            "noise",
+            "baseline",
+            "environment control",
+            "regression detection",
+            "histogram (HDR)",
+            "load generators",
+            "change point detection"
+          ]
+        },
+        {
+          "name": "Profiling",
+          "entries": [
+            "CPU",
+            "allocation",
+            "lock",
+            "off-CPU",
+            "wall-clock",
+            "flame graph",
+            "perf",
+            "eBPF",
+            "pprof",
+            "async-profiler",
+            "VTune",
+            "Instruments",
+            "continuous profiling",
+            "hardware counters",
+            "top-down analysis",
+            "causal profiling"
+          ]
+        },
+        {
+          "name": "Load testing",
+          "entries": [
+            "load",
+            "stress",
+            "soak",
+            "spike",
+            "breakpoint",
+            "open versus closed model",
+            "workload model",
+            "production traffic replay",
+            "shadow",
+            "synthetic data",
+            "k6",
+            "Gatling",
+            "Locust",
+            "JMeter",
+            "wrk2",
+            "capacity model"
+          ]
+        },
+        {
+          "name": "Budgets",
+          "entries": [
+            "latency budget",
+            "performance budget",
+            "critical path",
+            "user-perceived",
+            "SLO",
+            "regression gates",
+            "per-hop allocation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Optimization techniques",
+      "tier": 1,
+      "question": "Which levers make things faster?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain"
+      ],
+      "topics": [
+        {
+          "name": "Do less",
+          "entries": [
+            "caching",
+            "batching",
+            "lazy",
+            "precompute",
+            "approximation",
+            "sampling",
+            "early exit",
+            "dedup",
+            "pruning",
+            "pagination",
+            "projection",
+            "coalescing",
+            "incremental",
+            "delta"
+          ]
+        },
+        {
+          "name": "Do it closer",
+          "entries": [
+            "locality",
+            "CPU cache",
+            "in-process",
+            "edge",
+            "colocate",
+            "denormalize",
+            "data placement",
+            "affinity",
+            "pushdown",
+            "NUMA",
+            "compute near storage"
+          ]
+        },
+        {
+          "name": "Do it later",
+          "entries": [
+            "async",
+            "queues",
+            "write-behind",
+            "deferred",
+            "off-peak batch",
+            "background jobs",
+            "lazy loading",
+            "eventual consistency",
+            "tail work trimming"
+          ]
+        },
+        {
+          "name": "Do it together",
+          "entries": [
+            "batching",
+            "group commit",
+            "vectorization",
+            "pipelining",
+            "bulk APIs",
+            "coalescing",
+            "Nagle",
+            "merge IO",
+            "DataLoader",
+            "micro-batching"
+          ]
+        },
+        {
+          "name": "Do it in parallel",
+          "entries": [
+            "threads",
+            "async IO",
+            "SIMD",
+            "GPU",
+            "sharding",
+            "speculative",
+            "hedging",
+            "fan-out",
+            "map-reduce",
+            "work stealing",
+            "structured concurrency",
+            "pipelining stages"
+          ]
+        },
+        {
+          "name": "Do it smarter",
+          "entries": [
+            "better algorithm",
+            "better data structure",
+            "index",
+            "compression",
+            "encoding",
+            "query rewrite",
+            "JIT",
+            "PGO",
+            "specialization",
+            "zero copy",
+            "kernel bypass",
+            "arena allocation",
+            "perfect hashing"
+          ]
+        },
+        {
+          "name": "Memory efficiency",
+          "entries": [
+            "layout",
+            "AoS versus SoA",
+            "cache line",
+            "false sharing",
+            "pooling",
+            "arenas",
+            "interning",
+            "compact encoding",
+            "off-heap",
+            "GC tuning",
+            "huge pages",
+            "alignment",
+            "pointer compression",
+            "streaming instead of loading"
+          ]
+        },
+        {
+          "name": "IO efficiency",
+          "entries": [
+            "sequential access",
+            "readahead",
+            "async IO",
+            "io_uring",
+            "direct IO",
+            "mmap",
+            "sendfile",
+            "batching",
+            "coalescing",
+            "compression",
+            "block alignment",
+            "write combining",
+            "NVMe queues"
+          ]
+        },
+        {
+          "name": "Network efficiency",
+          "entries": [
+            "connection reuse",
+            "keepalive",
+            "multiplexing",
+            "HTTP/2",
+            "HTTP/3",
+            "compression",
+            "TLS resumption",
+            "protocol round trips",
+            "payload trimming",
+            "pooling",
+            "BBR",
+            "TCP fast open",
+            "zero RTT",
+            "DNS cache"
+          ]
+        },
+        {
+          "name": "CPU efficiency",
+          "entries": [
+            "branch prediction",
+            "inlining",
+            "SIMD",
+            "cache misses",
+            "instruction count",
+            "vectorized parsing",
+            "lock-free",
+            "spin versus block",
+            "core pinning",
+            "interrupt affinity",
+            "frequency scaling",
+            "bound checks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scaling strategies",
+      "tier": 2,
+      "question": "How does a system get bigger without getting different?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "sre",
+        "cloud",
+        "dba",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Axes",
+          "entries": [
+            "vertical",
+            "horizontal",
+            "functional decomposition",
+            "data partition (scale cube)",
+            "diagonal",
+            "geographic",
+            "temporal",
+            "fan-out",
+            "tiering",
+            "cell replication"
+          ]
+        },
+        {
+          "name": "Stateless compute",
+          "entries": [
+            "externalized state",
+            "sticky sessions",
+            "load balancing",
+            "autoscaling",
+            "warm pools",
+            "immutable instances",
+            "connection draining",
+            "graceful shutdown",
+            "share-nothing"
+          ]
+        },
+        {
+          "name": "Autoscaling",
+          "entries": [
+            "reactive",
+            "predictive",
+            "scheduled",
+            "custom metrics",
+            "queue depth",
+            "concurrency",
+            "cooldown",
+            "hysteresis",
+            "scale to zero",
+            "cold start",
+            "warm pool",
+            "bin packing",
+            "cluster autoscaler",
+            "VPA",
+            "KEDA",
+            "overprovisioning"
+          ]
+        },
+        {
+          "name": "Load balancing",
+          "entries": [
+            "L4",
+            "L7",
+            "DNS",
+            "anycast",
+            "client-side",
+            "proxy",
+            "round robin",
+            "weighted",
+            "least connections",
+            "least request",
+            "EWMA",
+            "power of two",
+            "consistent hash",
+            "subsetting",
+            "slow start",
+            "outlier ejection",
+            "panic threshold",
+            "locality",
+            "global LB",
+            "connection versus request balancing",
+            "draining"
+          ]
+        },
+        {
+          "name": "Read scaling",
+          "entries": [
+            "replicas",
+            "cache",
+            "CQRS",
+            "materialized view",
+            "CDN",
+            "denormalization",
+            "search index",
+            "precomputation",
+            "edge",
+            "fan-out on write"
+          ]
+        },
+        {
+          "name": "Write scaling",
+          "entries": [
+            "sharding",
+            "batching",
+            "queues",
+            "LSM",
+            "append-only",
+            "sharded counters",
+            "CRDT",
+            "write coalescing",
+            "async",
+            "partitioned log",
+            "aggregation tree",
+            "pre-splitting"
+          ]
+        },
+        {
+          "name": "Cell-based",
+          "entries": [
+            "cell",
+            "router",
+            "blast radius",
+            "cell sizing",
+            "shuffle sharding",
+            "migration between cells",
+            "cell rollout",
+            "control plane",
+            "thin routing layer",
+            "static stability"
+          ]
+        },
+        {
+          "name": "Connection scaling",
+          "entries": [
+            "C10K",
+            "C10M",
+            "epoll",
+            "kqueue",
+            "io_uring",
+            "connection gateways",
+            "heartbeats",
+            "pub/sub fan-out",
+            "presence",
+            "reconnect storms",
+            "load shedding",
+            "kernel bypass",
+            "memory per connection"
+          ]
+        },
+        {
+          "name": "Fan-out scaling",
+          "entries": [
+            "tree fan-out",
+            "hierarchical pub/sub",
+            "hybrid push/pull",
+            "batching",
+            "compression",
+            "last-value conflation",
+            "subscription index",
+            "regional relay"
+          ]
+        },
+        {
+          "name": "Global scaling",
+          "entries": [
+            "GeoDNS",
+            "anycast",
+            "regional stacks",
+            "active-active",
+            "data placement",
+            "latency routing",
+            "traffic shifting",
+            "global control plane",
+            "follow the sun",
+            "sovereignty",
+            "edge termination"
+          ]
+        },
+        {
+          "name": "Organizational scaling",
+          "entries": [
+            "platform",
+            "self-service",
+            "automation",
+            "standardization",
+            "ownership",
+            "toil removal",
+            "cells by team",
+            "deprecation"
+          ]
+        }
+      ]
+    }
+  ]
+}

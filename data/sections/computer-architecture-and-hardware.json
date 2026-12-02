@@ -1,0 +1,377 @@
+{
+  "name": "Computer architecture and hardware",
+  "about": "The physical truth under every abstraction.",
+  "domains": [
+    {
+      "name": "Processors and memory",
+      "tier": 2,
+      "question": "Why is the same code fast here and slow there?",
+      "level": "mid",
+      "roles": [
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "ml"
+      ],
+      "topics": [
+        {
+          "name": "CPU",
+          "entries": [
+            "ISA (x86, ARM, RISC-V)",
+            "pipeline",
+            "superscalar",
+            "out-of-order",
+            "branch prediction",
+            "speculation",
+            "register renaming",
+            "reorder buffer",
+            "micro-ops",
+            "SMT",
+            "SIMD (AVX, NEON, SVE, AMX)",
+            "frequency",
+            "power states",
+            "hybrid cores",
+            "privilege levels",
+            "performance counters"
+          ]
+        },
+        {
+          "name": "Memory hierarchy",
+          "entries": [
+            "registers",
+            "L1",
+            "L2",
+            "L3",
+            "DRAM",
+            "HBM",
+            "NVM",
+            "cache line",
+            "associativity",
+            "write policy",
+            "prefetch",
+            "TLB",
+            "coherence (MESI, MOESI)",
+            "directory",
+            "inclusion",
+            "bandwidth",
+            "latency",
+            "row buffer",
+            "ECC",
+            "channels",
+            "CXL",
+            "non-temporal stores"
+          ]
+        },
+        {
+          "name": "Multicore",
+          "entries": [
+            "NUMA",
+            "interconnect",
+            "coherence traffic",
+            "atomics cost",
+            "memory ordering",
+            "false sharing",
+            "chiplets",
+            "core pinning",
+            "cluster-on-die",
+            "cross-socket cost",
+            "heterogeneous cores"
+          ]
+        },
+        {
+          "name": "IO hardware",
+          "entries": [
+            "PCIe",
+            "NVMe",
+            "NIC",
+            "DMA",
+            "IOMMU",
+            "interrupts",
+            "MSI-X",
+            "USB",
+            "Thunderbolt",
+            "SmartNIC",
+            "DPU",
+            "storage controllers",
+            "CXL devices",
+            "GPUDirect",
+            "doorbells"
+          ]
+        },
+        {
+          "name": "Accelerators",
+          "entries": [
+            "GPU",
+            "TPU",
+            "NPU",
+            "FPGA",
+            "ASIC",
+            "DPU",
+            "video engines",
+            "crypto engines",
+            "compression engines",
+            "systolic arrays",
+            "unified memory",
+            "tensor cores",
+            "data movement cost",
+            "analog and neuromorphic"
+          ]
+        },
+        {
+          "name": "Storage hardware",
+          "entries": [
+            "HDD mechanics",
+            "SSD FTL",
+            "NAND",
+            "garbage collection",
+            "wear leveling",
+            "over-provisioning",
+            "write amplification",
+            "power loss protection",
+            "queue depth",
+            "ZNS",
+            "SMR",
+            "tape",
+            "computational storage",
+            "endurance ratings"
+          ]
+        },
+        {
+          "name": "Energy and physics",
+          "entries": [
+            "power",
+            "thermal",
+            "Dennard end",
+            "dark silicon",
+            "speed of light",
+            "signal integrity",
+            "clock distribution",
+            "noise",
+            "energy per operation",
+            "battery chemistry",
+            "cooling",
+            "soft errors",
+            "aging"
+          ]
+        },
+        {
+          "name": "Security hardware",
+          "entries": [
+            "secure boot",
+            "TPM",
+            "enclaves",
+            "memory tagging",
+            "pointer authentication",
+            "CHERI",
+            "PUF",
+            "side channels",
+            "speculative attacks",
+            "fault injection",
+            "roots of trust"
+          ]
+        },
+        {
+          "name": "Binary representation",
+          "entries": [
+            "two's complement",
+            "IEEE 754",
+            "subnormals",
+            "rounding",
+            "fixed point",
+            "bfloat16",
+            "posits",
+            "endianness",
+            "alignment",
+            "bit manipulation",
+            "BCD",
+            "Gray code",
+            "character encoding",
+            "saturating arithmetic"
+          ]
+        },
+        {
+          "name": "Assembly and machine code",
+          "entries": [
+            "registers",
+            "addressing modes",
+            "calling conventions",
+            "stack frames",
+            "flags",
+            "branches",
+            "atomics",
+            "system instructions",
+            "inline assembly",
+            "disassembly reading",
+            "vector instructions",
+            "relocation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Digital design and chips",
+      "tier": 4,
+      "question": "How is the machine itself designed?",
+      "level": "senior",
+      "roles": [
+        "embedded",
+        "systems",
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Logic",
+          "entries": [
+            "boolean algebra",
+            "gates",
+            "combinational",
+            "sequential",
+            "flip-flops",
+            "FSM",
+            "timing",
+            "setup and hold",
+            "metastability",
+            "clock domain crossing",
+            "pipelining",
+            "hazards",
+            "arithmetic circuits",
+            "Karnaugh maps",
+            "retiming"
+          ]
+        },
+        {
+          "name": "HDL and flow",
+          "entries": [
+            "Verilog",
+            "SystemVerilog",
+            "VHDL",
+            "Chisel",
+            "synthesis",
+            "place and route",
+            "timing closure",
+            "verification (UVM)",
+            "formal",
+            "simulation",
+            "FPGA prototyping",
+            "HLS",
+            "emulation",
+            "linting",
+            "coverage"
+          ]
+        },
+        {
+          "name": "Chip architecture",
+          "entries": [
+            "SoC",
+            "NoC",
+            "AXI",
+            "cache controllers",
+            "memory controllers",
+            "power domains",
+            "DVFS",
+            "chiplets",
+            "UCIe",
+            "packaging",
+            "tape-out",
+            "yield",
+            "DFT",
+            "process node",
+            "floor planning",
+            "interposers"
+          ]
+        },
+        {
+          "name": "Processor design",
+          "entries": [
+            "fetch",
+            "decode",
+            "issue",
+            "execute",
+            "commit",
+            "branch predictors",
+            "caches",
+            "MMU",
+            "interrupts",
+            "coherence protocol",
+            "vector units",
+            "performance modeling",
+            "design space exploration",
+            "RISC-V extensions"
+          ]
+        },
+        {
+          "name": "Electronics",
+          "entries": [
+            "voltage",
+            "current",
+            "Ohm",
+            "Kirchhoff",
+            "transistors",
+            "op-amps",
+            "power supplies",
+            "PCB",
+            "signal integrity",
+            "EMC",
+            "sensors",
+            "actuators",
+            "grounding",
+            "ESD",
+            "motor drivers",
+            "batteries",
+            "analog filters"
+          ]
+        },
+        {
+          "name": "Communication hardware",
+          "entries": [
+            "SerDes",
+            "PHY",
+            "optics",
+            "RF",
+            "antenna",
+            "SDR",
+            "modulation",
+            "link budget",
+            "clock recovery",
+            "error correction",
+            "transceivers",
+            "co-packaged optics"
+          ]
+        },
+        {
+          "name": "Quantum hardware",
+          "entries": [
+            "qubits",
+            "superconducting",
+            "ion trap",
+            "photonic",
+            "neutral atom",
+            "spin",
+            "coherence",
+            "gates",
+            "error correction",
+            "cryogenics",
+            "control systems",
+            "topological"
+          ]
+        },
+        {
+          "name": "Hardware and software co-design",
+          "entries": [
+            "domain-specific architectures",
+            "offload",
+            "ISA extensions",
+            "accelerator interfaces",
+            "compiler support",
+            "memory-centric",
+            "near-data processing",
+            "driver stack",
+            "simulation (gem5)",
+            "total cost"
+          ]
+        }
+      ]
+    }
+  ]
+}

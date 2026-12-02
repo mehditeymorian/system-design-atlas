@@ -1,0 +1,657 @@
+{
+  "name": "Machine learning systems",
+  "about": "Programs whose logic is learned from data.",
+  "domains": [
+    {
+      "name": "Machine learning foundations",
+      "tier": 2,
+      "question": "What are the core ideas of learning?",
+      "level": "junior",
+      "roles": [
+        "ds",
+        "ml",
+        "ai",
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Learning types",
+          "entries": [
+            "supervised",
+            "unsupervised",
+            "self-supervised",
+            "semi-supervised",
+            "reinforcement",
+            "active",
+            "transfer",
+            "few-shot",
+            "online",
+            "federated",
+            "meta",
+            "continual",
+            "weak supervision",
+            "imitation"
+          ]
+        },
+        {
+          "name": "Classical models",
+          "entries": [
+            "linear",
+            "logistic",
+            "k-NN",
+            "naive Bayes",
+            "SVM",
+            "decision tree",
+            "random forest",
+            "gradient boosting (XGBoost, LightGBM, CatBoost)",
+            "k-means",
+            "GMM",
+            "PCA",
+            "HMM",
+            "Gaussian process",
+            "isolation forest",
+            "DBSCAN",
+            "t-SNE",
+            "UMAP"
+          ]
+        },
+        {
+          "name": "Deep learning",
+          "entries": [
+            "perceptron",
+            "backpropagation",
+            "CNN",
+            "RNN",
+            "LSTM",
+            "attention",
+            "transformer",
+            "autoencoder",
+            "VAE",
+            "GAN",
+            "diffusion",
+            "flow matching",
+            "GNN",
+            "normalization",
+            "residual",
+            "activation",
+            "mixture of experts",
+            "state space models",
+            "contrastive learning"
+          ]
+        },
+        {
+          "name": "Optimization",
+          "entries": [
+            "SGD",
+            "momentum",
+            "Adam",
+            "AdamW",
+            "Muon",
+            "learning rate schedule",
+            "warmup",
+            "batch size",
+            "regularization",
+            "dropout",
+            "early stopping",
+            "gradient clipping",
+            "second order",
+            "mixed precision",
+            "initialization"
+          ]
+        },
+        {
+          "name": "Generalization",
+          "entries": [
+            "bias-variance",
+            "overfitting",
+            "double descent",
+            "cross-validation",
+            "leakage",
+            "distribution shift",
+            "data augmentation",
+            "calibration",
+            "inductive bias",
+            "scaling laws",
+            "PAC",
+            "VC dimension"
+          ]
+        },
+        {
+          "name": "Evaluation",
+          "entries": [
+            "accuracy",
+            "precision",
+            "recall",
+            "F1",
+            "ROC-AUC",
+            "PR-AUC",
+            "log loss",
+            "RMSE",
+            "MAE",
+            "calibration",
+            "confusion",
+            "ranking metrics",
+            "slices",
+            "robustness",
+            "fairness",
+            "statistical significance",
+            "human evaluation"
+          ]
+        },
+        {
+          "name": "Data",
+          "entries": [
+            "labeling",
+            "sampling",
+            "imbalance",
+            "feature engineering",
+            "encoding",
+            "scaling",
+            "missing values",
+            "leakage",
+            "splits",
+            "versioning",
+            "synthetic",
+            "active learning",
+            "annotation quality",
+            "datasheets"
+          ]
+        },
+        {
+          "name": "Tasks",
+          "entries": [
+            "classification",
+            "regression",
+            "clustering",
+            "anomaly",
+            "forecasting",
+            "ranking",
+            "NLP",
+            "vision",
+            "speech",
+            "translation",
+            "generation",
+            "control",
+            "tabular",
+            "multimodal",
+            "entity extraction",
+            "segmentation",
+            "time series"
+          ]
+        },
+        {
+          "name": "Interpretability",
+          "entries": [
+            "feature importance",
+            "SHAP",
+            "LIME",
+            "partial dependence",
+            "saliency",
+            "attention caveats",
+            "counterfactual",
+            "mechanistic",
+            "inherently interpretable",
+            "concept probes",
+            "sparse autoencoders"
+          ]
+        },
+        {
+          "name": "Reinforcement learning",
+          "entries": [
+            "MDP",
+            "Q-learning",
+            "policy gradient",
+            "actor-critic",
+            "PPO",
+            "SAC",
+            "model-based",
+            "offline RL",
+            "bandits",
+            "exploration",
+            "reward design",
+            "simulation",
+            "multi-agent",
+            "MCTS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI specialties",
+      "tier": 4,
+      "question": "Which established fields sit beside general machine learning?",
+      "level": "mid",
+      "roles": [
+        "ds",
+        "ml",
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Natural language processing",
+          "entries": [
+            "tokenization",
+            "tagging",
+            "parsing",
+            "named entities",
+            "sentiment",
+            "summarization",
+            "translation",
+            "question answering",
+            "coreference",
+            "topic models",
+            "word embeddings",
+            "language identification"
+          ]
+        },
+        {
+          "name": "Computer vision",
+          "entries": [
+            "classification",
+            "detection",
+            "segmentation",
+            "pose",
+            "tracking",
+            "OCR",
+            "face recognition",
+            "depth",
+            "stereo",
+            "optical flow",
+            "3D reconstruction",
+            "NeRF",
+            "image retrieval",
+            "camera calibration",
+            "video understanding"
+          ]
+        },
+        {
+          "name": "Speech and audio",
+          "entries": [
+            "recognition",
+            "synthesis",
+            "speaker identification",
+            "diarization",
+            "keyword spotting",
+            "enhancement",
+            "voice conversion",
+            "music information retrieval",
+            "audio event detection"
+          ]
+        },
+        {
+          "name": "Classical AI",
+          "entries": [
+            "state-space search",
+            "constraint satisfaction",
+            "planning (STRIPS, PDDL)",
+            "expert systems",
+            "knowledge bases",
+            "rule inference",
+            "fuzzy logic",
+            "probabilistic graphical models",
+            "belief networks",
+            "case-based reasoning"
+          ]
+        },
+        {
+          "name": "Generative media",
+          "entries": [
+            "image diffusion",
+            "video generation",
+            "audio generation",
+            "3D generation",
+            "editing",
+            "control signals",
+            "personalization",
+            "watermarking",
+            "provenance",
+            "safety filters"
+          ]
+        },
+        {
+          "name": "Forecasting and decision systems",
+          "entries": [
+            "ARIMA",
+            "exponential smoothing",
+            "state-space models",
+            "deep forecasting",
+            "hierarchical reconciliation",
+            "intermittent demand",
+            "prediction intervals",
+            "decision-focused learning",
+            "bandits"
+          ]
+        },
+        {
+          "name": "Neuro-symbolic",
+          "entries": [
+            "program synthesis",
+            "theorem proving with ML",
+            "knowledge graphs with LLMs",
+            "differentiable programming",
+            "logic plus learning",
+            "verified tool use"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Production ML",
+      "tier": 2,
+      "question": "How does a model live in a real system?",
+      "level": "mid",
+      "roles": [
+        "data",
+        "ml",
+        "ai"
+      ],
+      "topics": [
+        {
+          "name": "Lifecycle",
+          "entries": [
+            "problem framing",
+            "data",
+            "training",
+            "evaluation",
+            "deployment",
+            "monitoring",
+            "retraining",
+            "retirement",
+            "documentation",
+            "model cards",
+            "baseline first",
+            "heuristics fallback"
+          ]
+        },
+        {
+          "name": "Feature platform",
+          "entries": [
+            "offline store",
+            "online store",
+            "point-in-time joins",
+            "streaming features",
+            "freshness",
+            "skew",
+            "reuse",
+            "lineage",
+            "backfill",
+            "on-demand features"
+          ]
+        },
+        {
+          "name": "Training platform",
+          "entries": [
+            "pipelines",
+            "experiment tracking",
+            "hyperparameter search",
+            "distributed training",
+            "GPU scheduling",
+            "checkpoint",
+            "reproducibility",
+            "cost",
+            "notebooks to prod",
+            "data loaders",
+            "artifact registry"
+          ]
+        },
+        {
+          "name": "Serving",
+          "entries": [
+            "batch",
+            "online",
+            "streaming",
+            "edge",
+            "shadow",
+            "canary",
+            "multi-model",
+            "autoscaling",
+            "dynamic batching",
+            "quantization",
+            "compilation (TensorRT, ONNX, TVM, XLA)",
+            "caching",
+            "cascade",
+            "ensemble",
+            "GPU sharing",
+            "latency budget"
+          ]
+        },
+        {
+          "name": "Monitoring",
+          "entries": [
+            "data drift",
+            "concept drift",
+            "label delay",
+            "performance",
+            "slices",
+            "feedback loop",
+            "skew",
+            "outliers",
+            "cost",
+            "alerting",
+            "retraining triggers",
+            "proxy metrics"
+          ]
+        },
+        {
+          "name": "MLOps",
+          "entries": [
+            "registry",
+            "CI/CD for models",
+            "data validation",
+            "model validation",
+            "approvals",
+            "lineage",
+            "rollback",
+            "governance",
+            "infrastructure as code",
+            "Kubeflow",
+            "MLflow",
+            "Ray",
+            "SageMaker",
+            "Vertex",
+            "Feast"
+          ]
+        },
+        {
+          "name": "Design issues",
+          "entries": [
+            "training-serving skew",
+            "feedback loops",
+            "hidden technical debt",
+            "pipeline jungles",
+            "undeclared consumers",
+            "CACE",
+            "correction cascades",
+            "thresholds",
+            "human review",
+            "abstention"
+          ]
+        },
+        {
+          "name": "Edge ML",
+          "entries": [
+            "TFLite/LiteRT",
+            "Core ML",
+            "ONNX Runtime",
+            "pruning",
+            "distillation",
+            "quantization",
+            "NPU",
+            "federated",
+            "model update",
+            "power",
+            "on-device privacy",
+            "TinyML"
+          ]
+        },
+        {
+          "name": "Security",
+          "entries": [
+            "adversarial examples",
+            "poisoning",
+            "backdoors",
+            "model extraction",
+            "inversion",
+            "membership inference",
+            "supply chain",
+            "prompt injection",
+            "weights protection",
+            "safe serialization"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Large-scale training",
+      "tier": 3,
+      "question": "How is a frontier model trained?",
+      "level": "senior",
+      "roles": [
+        "systems",
+        "ml",
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Parallelism",
+          "entries": [
+            "data",
+            "model",
+            "tensor",
+            "pipeline",
+            "expert",
+            "sequence",
+            "FSDP",
+            "ZeRO",
+            "gradient accumulation",
+            "activation checkpoint",
+            "asynchronous",
+            "local SGD",
+            "parameter server",
+            "overlap of compute and communication"
+          ]
+        },
+        {
+          "name": "Communication",
+          "entries": [
+            "all-reduce",
+            "all-gather",
+            "reduce-scatter",
+            "ring",
+            "tree",
+            "NCCL",
+            "RDMA",
+            "InfiniBand",
+            "RoCE",
+            "NVLink",
+            "topology aware",
+            "gradient compression",
+            "in-network reduction",
+            "optical circuit switching"
+          ]
+        },
+        {
+          "name": "Hardware",
+          "entries": [
+            "GPU",
+            "TPU",
+            "HBM",
+            "interconnect",
+            "power",
+            "cooling",
+            "failure rate",
+            "stragglers",
+            "silent data corruption",
+            "rack-scale systems",
+            "cluster topology",
+            "liquid cooling"
+          ]
+        },
+        {
+          "name": "Data pipeline",
+          "entries": [
+            "crawling",
+            "filtering",
+            "dedup",
+            "decontamination",
+            "tokenization",
+            "mixing",
+            "curriculum",
+            "shuffling",
+            "streaming loaders",
+            "data licensing",
+            "synthetic data",
+            "quality classifiers",
+            "deterministic resume"
+          ]
+        },
+        {
+          "name": "Reliability",
+          "entries": [
+            "checkpointing",
+            "elastic training",
+            "failure detection",
+            "hot spares",
+            "loss spikes",
+            "NaN debugging",
+            "restart time",
+            "goodput",
+            "async checkpoint",
+            "health screening"
+          ]
+        },
+        {
+          "name": "Scaling",
+          "entries": [
+            "scaling laws",
+            "Chinchilla",
+            "compute-optimal",
+            "mixture of experts",
+            "long context",
+            "mup",
+            "hyperparameter transfer",
+            "FP8",
+            "curriculum",
+            "tokenizer choice"
+          ]
+        },
+        {
+          "name": "Post-training",
+          "entries": [
+            "SFT",
+            "RLHF",
+            "DPO",
+            "RLAIF",
+            "constitutional",
+            "GRPO",
+            "reward models",
+            "verifiers",
+            "RL environments",
+            "preference data",
+            "distillation",
+            "LoRA",
+            "merging",
+            "safety tuning",
+            "tool-use training",
+            "reasoning training"
+          ]
+        },
+        {
+          "name": "Evaluation",
+          "entries": [
+            "benchmarks",
+            "contamination",
+            "human preference",
+            "red teaming",
+            "capability evals",
+            "safety evals",
+            "regression suites",
+            "agentic evals",
+            "contamination detection",
+            "eval infrastructure"
+          ]
+        }
+      ]
+    }
+  ]
+}

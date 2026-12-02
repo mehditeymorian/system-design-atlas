@@ -1,0 +1,668 @@
+{
+  "name": "Application building blocks",
+  "about": "The features every product ends up needing.",
+  "domains": [
+    {
+      "name": "Identity and access",
+      "tier": 1,
+      "question": "Who are you, and what may you do?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "security",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Account lifecycle",
+          "entries": [
+            "signup",
+            "verification",
+            "login",
+            "recovery",
+            "profile",
+            "merge",
+            "deactivate",
+            "delete",
+            "invite",
+            "organization",
+            "teams",
+            "guest",
+            "device list",
+            "ban"
+          ]
+        },
+        {
+          "name": "Authentication",
+          "entries": [
+            "password hashing (Argon2, bcrypt, scrypt)",
+            "MFA",
+            "TOTP",
+            "WebAuthn",
+            "passkeys",
+            "magic link",
+            "OTP",
+            "SMS risk",
+            "biometrics",
+            "step-up",
+            "risk-based",
+            "device trust",
+            "social login",
+            "certificate",
+            "Kerberos",
+            "smart card"
+          ]
+        },
+        {
+          "name": "Sessions and tokens",
+          "entries": [
+            "server session",
+            "signed cookie",
+            "JWT",
+            "JWS",
+            "JWE",
+            "opaque tokens",
+            "refresh rotation",
+            "revocation",
+            "token binding",
+            "DPoP",
+            "session fixation",
+            "idle timeout",
+            "concurrent sessions",
+            "logout everywhere",
+            "PASETO"
+          ]
+        },
+        {
+          "name": "Federation",
+          "entries": [
+            "OAuth 2.0 and 2.1",
+            "OIDC",
+            "PKCE",
+            "device flow",
+            "client credentials",
+            "token exchange",
+            "CIBA",
+            "SAML",
+            "WS-Fed",
+            "SCIM",
+            "LDAP",
+            "Active Directory",
+            "JIT provisioning",
+            "account linking",
+            "FAPI",
+            "PAR",
+            "RAR"
+          ]
+        },
+        {
+          "name": "Authorization models",
+          "entries": [
+            "ACL",
+            "RBAC",
+            "ABAC",
+            "ReBAC",
+            "PBAC",
+            "capability",
+            "MAC",
+            "DAC",
+            "Zanzibar",
+            "scopes",
+            "claims",
+            "policy engines (OPA, Cedar, OpenFGA)",
+            "row-level security",
+            "field-level",
+            "deny by default",
+            "hierarchical roles"
+          ]
+        },
+        {
+          "name": "Authorization operations",
+          "entries": [
+            "policy decision point",
+            "enforcement point",
+            "caching",
+            "consistency (zookies)",
+            "audit",
+            "access reviews",
+            "just-in-time access",
+            "break glass",
+            "delegation",
+            "impersonation",
+            "separation of duties",
+            "list filtering problem"
+          ]
+        },
+        {
+          "name": "Machine identity",
+          "entries": [
+            "service accounts",
+            "workload identity",
+            "SPIFFE",
+            "mTLS",
+            "API keys",
+            "instance metadata",
+            "OIDC federation",
+            "key rotation",
+            "agent identity",
+            "signed requests"
+          ]
+        },
+        {
+          "name": "Decentralized identity",
+          "entries": [
+            "DIDs",
+            "verifiable credentials",
+            "wallets",
+            "selective disclosure",
+            "trust registry",
+            "eIDAS 2",
+            "mDL",
+            "zero knowledge proofs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Product features",
+      "tier": 1,
+      "question": "What will they ask for in month two?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "pm",
+        "designer"
+      ],
+      "topics": [
+        {
+          "name": "Search",
+          "entries": [
+            "filters",
+            "full text",
+            "autocomplete",
+            "facets",
+            "synonyms",
+            "typo tolerance",
+            "permissions-aware",
+            "saved search",
+            "ranking",
+            "recents",
+            "query syntax"
+          ]
+        },
+        {
+          "name": "Notifications",
+          "entries": [
+            "in-app",
+            "push",
+            "email",
+            "SMS",
+            "preferences",
+            "templates",
+            "digest",
+            "dedup",
+            "batching",
+            "localization",
+            "priority",
+            "delivery status",
+            "unsubscribe",
+            "quiet hours",
+            "escalation"
+          ]
+        },
+        {
+          "name": "Files",
+          "entries": [
+            "upload",
+            "storage",
+            "thumbnails",
+            "scanning",
+            "preview",
+            "versioning",
+            "sharing",
+            "quota",
+            "CDN",
+            "signed URL",
+            "metadata",
+            "OCR",
+            "conversion",
+            "watermark"
+          ]
+        },
+        {
+          "name": "Comments and activity",
+          "entries": [
+            "threads",
+            "mentions",
+            "reactions",
+            "activity feed",
+            "read state",
+            "moderation",
+            "edit history",
+            "permalinks",
+            "subscriptions",
+            "unread counts"
+          ]
+        },
+        {
+          "name": "Tagging and organization",
+          "entries": [
+            "tags",
+            "folders",
+            "favorites",
+            "filters",
+            "views",
+            "pins",
+            "archive",
+            "bulk edit",
+            "custom fields",
+            "labels"
+          ]
+        },
+        {
+          "name": "Import, export, sync",
+          "entries": [
+            "CSV",
+            "API",
+            "schedule",
+            "mapping",
+            "two-way sync",
+            "conflict",
+            "progress",
+            "errors",
+            "resume",
+            "templates",
+            "GDPR export"
+          ]
+        },
+        {
+          "name": "Settings",
+          "entries": [
+            "user",
+            "org",
+            "hierarchy",
+            "inheritance",
+            "defaults",
+            "audit",
+            "validation",
+            "feature flags",
+            "preferences sync",
+            "environment"
+          ]
+        },
+        {
+          "name": "Admin and back office",
+          "entries": [
+            "impersonation",
+            "search",
+            "bulk operations",
+            "overrides",
+            "approvals",
+            "reports",
+            "moderation",
+            "refund",
+            "feature toggles",
+            "audit",
+            "support tools"
+          ]
+        },
+        {
+          "name": "Audit log",
+          "entries": [
+            "event schema",
+            "actor",
+            "target",
+            "before/after",
+            "immutability",
+            "search",
+            "export",
+            "retention",
+            "tamper evidence",
+            "privacy"
+          ]
+        },
+        {
+          "name": "Reporting",
+          "entries": [
+            "scheduled reports",
+            "dashboard",
+            "drill-down",
+            "export",
+            "permissions",
+            "caching",
+            "pre-aggregation",
+            "ad hoc query",
+            "embedded analytics",
+            "PDF"
+          ]
+        },
+        {
+          "name": "Workflow and approvals",
+          "entries": [
+            "state machine",
+            "assignment",
+            "SLA",
+            "escalation",
+            "parallel approval",
+            "delegation",
+            "history",
+            "versioned definition",
+            "rule builder",
+            "forms"
+          ]
+        },
+        {
+          "name": "Scheduling and calendars",
+          "entries": [
+            "availability",
+            "recurrence",
+            "time zones",
+            "buffer",
+            "conflict",
+            "reminders",
+            "external sync",
+            "waitlist",
+            "resource",
+            "round robin"
+          ]
+        },
+        {
+          "name": "Gamification and loyalty",
+          "entries": [
+            "points",
+            "badges",
+            "levels",
+            "streaks",
+            "leaderboard",
+            "rewards",
+            "expiry",
+            "abuse prevention",
+            "ledger",
+            "tiers"
+          ]
+        },
+        {
+          "name": "Templates and documents",
+          "entries": [
+            "templating engine",
+            "mail merge",
+            "PDF",
+            "e-signature",
+            "variable binding",
+            "preview",
+            "localization",
+            "versioning",
+            "document assembly"
+          ]
+        },
+        {
+          "name": "Geolocation",
+          "entries": [
+            "address autocomplete",
+            "geocoding",
+            "distance",
+            "map",
+            "geofence",
+            "store locator",
+            "service areas",
+            "IP location",
+            "privacy"
+          ]
+        },
+        {
+          "name": "Forms and surveys",
+          "entries": [
+            "builder",
+            "logic",
+            "validation",
+            "file fields",
+            "responses",
+            "quotas",
+            "analytics",
+            "spam",
+            "embed",
+            "offline"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Platform features",
+      "tier": 2,
+      "question": "Which shared services does a growing product extract?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "fullstack",
+        "devops",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Feature management",
+          "entries": [
+            "flags",
+            "targeting",
+            "percentage rollout",
+            "kill switch",
+            "experiments",
+            "flag debt",
+            "evaluation SDK",
+            "consistency",
+            "audit",
+            "prerequisites"
+          ]
+        },
+        {
+          "name": "Entitlements and metering",
+          "entries": [
+            "plans",
+            "limits",
+            "usage events",
+            "aggregation",
+            "quota enforcement",
+            "overage",
+            "billing sync",
+            "grace",
+            "real-time balance",
+            "credits"
+          ]
+        },
+        {
+          "name": "Payments and billing",
+          "entries": [
+            "checkout",
+            "wallets",
+            "subscriptions",
+            "invoices",
+            "tax engine",
+            "refunds",
+            "dunning",
+            "payouts",
+            "ledger",
+            "reconciliation",
+            "PCI scope reduction",
+            "provider abstraction"
+          ]
+        },
+        {
+          "name": "Rules and decisions",
+          "entries": [
+            "rule engine",
+            "decision tables",
+            "rule versioning",
+            "simulation",
+            "explanation",
+            "conflict resolution",
+            "eligibility",
+            "pricing",
+            "DSL",
+            "Rete"
+          ]
+        },
+        {
+          "name": "Messaging platform",
+          "entries": [
+            "template service",
+            "provider routing",
+            "fallback",
+            "deliverability",
+            "opt-out",
+            "compliance (TCPA, CAN-SPAM)",
+            "throttle",
+            "status webhook",
+            "localization"
+          ]
+        },
+        {
+          "name": "Content management",
+          "entries": [
+            "content types",
+            "drafts",
+            "publishing",
+            "workflow",
+            "localization",
+            "preview",
+            "versioning",
+            "delivery API",
+            "media",
+            "headless",
+            "structured content",
+            "scheduling"
+          ]
+        },
+        {
+          "name": "Personalization",
+          "entries": [
+            "segments",
+            "audience",
+            "traits",
+            "CDP",
+            "real-time profile",
+            "next best action",
+            "experiment",
+            "privacy",
+            "identity stitching"
+          ]
+        },
+        {
+          "name": "Fraud and abuse",
+          "entries": [
+            "signals",
+            "device fingerprint",
+            "IP reputation",
+            "velocity",
+            "ML scoring",
+            "rules",
+            "challenge",
+            "review queue",
+            "feedback labels",
+            "graph",
+            "allow/deny lists",
+            "bot management"
+          ]
+        },
+        {
+          "name": "Moderation",
+          "entries": [
+            "text",
+            "image",
+            "video",
+            "hash match",
+            "queues",
+            "policy",
+            "appeals",
+            "human review",
+            "strikes",
+            "shadow limits",
+            "transparency"
+          ]
+        },
+        {
+          "name": "Job platform",
+          "entries": [
+            "async jobs",
+            "priority",
+            "retries",
+            "progress",
+            "cancellation",
+            "concurrency limits",
+            "scheduling",
+            "dead letter",
+            "tenancy fairness",
+            "observability"
+          ]
+        },
+        {
+          "name": "Collaboration platform",
+          "entries": [
+            "presence",
+            "cursors",
+            "comments",
+            "CRDT sync",
+            "permissions",
+            "history",
+            "awareness",
+            "session server",
+            "offline merge"
+          ]
+        },
+        {
+          "name": "AI features",
+          "entries": [
+            "chat assistant",
+            "summarization",
+            "semantic search",
+            "extraction",
+            "generation",
+            "translation",
+            "classification",
+            "recommendations",
+            "evaluation",
+            "cost control",
+            "guardrails",
+            "feedback"
+          ]
+        },
+        {
+          "name": "Low-code and extensibility",
+          "entries": [
+            "app builder",
+            "formula language",
+            "automation",
+            "webhooks",
+            "scripting sandbox",
+            "plugin store",
+            "metadata engine",
+            "connectors",
+            "versioned customizations"
+          ]
+        },
+        {
+          "name": "Customer support",
+          "entries": [
+            "ticketing",
+            "SLA",
+            "routing",
+            "knowledge base",
+            "live chat",
+            "macros",
+            "CSAT",
+            "escalation",
+            "call center",
+            "AI deflection",
+            "incident banners"
+          ]
+        }
+      ]
+    }
+  ]
+}

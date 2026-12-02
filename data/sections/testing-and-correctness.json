@@ -1,0 +1,376 @@
+{
+  "name": "Testing and correctness",
+  "about": "How we know it works before users tell us.",
+  "domains": [
+    {
+      "name": "Testing practice",
+      "tier": 1,
+      "question": "What do I test, and at which level?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain"
+      ],
+      "topics": [
+        {
+          "name": "Levels",
+          "entries": [
+            "unit",
+            "integration",
+            "component",
+            "contract",
+            "system",
+            "end-to-end",
+            "acceptance",
+            "smoke",
+            "sanity",
+            "regression",
+            "exploratory",
+            "manual",
+            "synthetic production"
+          ]
+        },
+        {
+          "name": "Shapes",
+          "entries": [
+            "pyramid",
+            "trophy",
+            "honeycomb",
+            "test sizes",
+            "cost versus confidence",
+            "ownership",
+            "speed budgets",
+            "test portfolio"
+          ]
+        },
+        {
+          "name": "Techniques",
+          "entries": [
+            "equivalence classes",
+            "boundary values",
+            "decision table",
+            "state transition",
+            "pairwise",
+            "property-based",
+            "fuzzing",
+            "mutation",
+            "snapshot",
+            "golden master",
+            "approval",
+            "metamorphic",
+            "model-based",
+            "differential",
+            "combinatorial",
+            "concolic",
+            "contract by example"
+          ]
+        },
+        {
+          "name": "Test doubles",
+          "entries": [
+            "mock",
+            "stub",
+            "fake",
+            "spy",
+            "dummy",
+            "simulator",
+            "service virtualization",
+            "testcontainers",
+            "in-memory",
+            "over-mocking",
+            "verified fakes",
+            "sociable versus solitary",
+            "record and replay"
+          ]
+        },
+        {
+          "name": "Test data",
+          "entries": [
+            "fixtures",
+            "factories",
+            "seeding",
+            "anonymized production",
+            "synthetic",
+            "isolation",
+            "cleanup",
+            "parallel safe",
+            "temporal control",
+            "deterministic IDs",
+            "data builders"
+          ]
+        },
+        {
+          "name": "Design for testability",
+          "entries": [
+            "seams",
+            "injection",
+            "pure functions",
+            "clock and random injection",
+            "ports",
+            "deterministic",
+            "observability",
+            "hermetic",
+            "test hooks",
+            "interface segregation"
+          ]
+        },
+        {
+          "name": "Practices",
+          "entries": [
+            "TDD",
+            "BDD",
+            "ATDD",
+            "code coverage",
+            "flaky management",
+            "quarantine",
+            "test impact",
+            "parallelization",
+            "CI",
+            "test review",
+            "assertion quality",
+            "naming",
+            "arrange-act-assert",
+            "specification by example"
+          ]
+        },
+        {
+          "name": "Non-functional",
+          "entries": [
+            "load",
+            "stress",
+            "soak",
+            "spike",
+            "security",
+            "accessibility",
+            "usability",
+            "compatibility",
+            "localization",
+            "recovery",
+            "chaos",
+            "upgrade",
+            "migration",
+            "compliance",
+            "performance regression",
+            "installability"
+          ]
+        },
+        {
+          "name": "Testing in production",
+          "entries": [
+            "canary",
+            "shadow",
+            "feature flags",
+            "synthetic",
+            "A/B",
+            "dark launch",
+            "observability",
+            "tap compare",
+            "traffic replay",
+            "safe test tenants",
+            "chaos"
+          ]
+        },
+        {
+          "name": "Specialized",
+          "entries": [
+            "mobile",
+            "embedded HIL",
+            "games",
+            "data pipelines",
+            "ML",
+            "LLM evals",
+            "distributed",
+            "database",
+            "compiler",
+            "UI visual",
+            "API contract",
+            "smart contracts",
+            "infrastructure",
+            "accessibility",
+            "event-driven"
+          ]
+        },
+        {
+          "name": "QA discipline",
+          "entries": [
+            "test strategy",
+            "risk-based testing",
+            "exploratory charters",
+            "defect triage",
+            "severity",
+            "traceability",
+            "bug bash",
+            "release sign-off",
+            "heuristics (SFDIPOT)",
+            "test oracles",
+            "usability checks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Formal methods and verification",
+      "tier": 3,
+      "question": "Can I prove it?",
+      "level": "staff",
+      "roles": [
+        "systems",
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Specification",
+          "entries": [
+            "TLA+",
+            "Alloy",
+            "Z",
+            "Event-B",
+            "P",
+            "Quint",
+            "temporal logic (LTL, CTL)",
+            "refinement",
+            "invariants",
+            "pre/postconditions",
+            "session types",
+            "executable spec"
+          ]
+        },
+        {
+          "name": "Model checking",
+          "entries": [
+            "explicit state",
+            "symbolic",
+            "bounded",
+            "SPIN",
+            "TLC",
+            "Apalache",
+            "CBMC",
+            "state explosion",
+            "symmetry",
+            "partial order reduction",
+            "probabilistic (PRISM)",
+            "timed automata (UPPAAL)"
+          ]
+        },
+        {
+          "name": "Theorem proving",
+          "entries": [
+            "Rocq (Coq)",
+            "Lean",
+            "Isabelle",
+            "Agda",
+            "F*",
+            "Dafny",
+            "Verus",
+            "SMT (Z3, CVC5)",
+            "proof engineering",
+            "program extraction",
+            "Why3",
+            "proof automation"
+          ]
+        },
+        {
+          "name": "Program analysis",
+          "entries": [
+            "abstract interpretation",
+            "symbolic execution",
+            "data flow",
+            "type systems",
+            "separation logic",
+            "taint",
+            "pointer analysis",
+            "Infer",
+            "CodeQL",
+            "Hoare logic",
+            "weakest precondition",
+            "call graph",
+            "interprocedural"
+          ]
+        },
+        {
+          "name": "Verified systems",
+          "entries": [
+            "seL4",
+            "CompCert",
+            "IronFleet",
+            "Verdi",
+            "FSCQ",
+            "CertiKOS",
+            "HACL*",
+            "Everest",
+            "s2n",
+            "CakeML",
+            "Cedar",
+            "Perennial",
+            "AWS automated reasoning"
+          ]
+        },
+        {
+          "name": "Runtime verification",
+          "entries": [
+            "assertions",
+            "monitors",
+            "contracts",
+            "invariants",
+            "sanitizers",
+            "shadow memory",
+            "race detectors",
+            "differential oracle",
+            "conformance checking to spec",
+            "trace validation"
+          ]
+        },
+        {
+          "name": "Concurrency and distributed correctness",
+          "entries": [
+            "linearizability checking (Knossos, Porcupine)",
+            "Jepsen",
+            "Elle",
+            "loom",
+            "shuttle",
+            "deterministic simulation",
+            "model-based",
+            "schedule fuzzing",
+            "FizzBee",
+            "lineage-driven",
+            "deterministic hypervisors"
+          ]
+        },
+        {
+          "name": "Quality engineering",
+          "entries": [
+            "defect prediction",
+            "reliability growth",
+            "root cause classes",
+            "inspection",
+            "safety case",
+            "certification",
+            "metrics",
+            "six sigma",
+            "static gates",
+            "cleanroom"
+          ]
+        }
+      ]
+    }
+  ]
+}

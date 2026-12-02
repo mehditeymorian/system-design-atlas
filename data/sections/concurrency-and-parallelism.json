@@ -1,0 +1,367 @@
+{
+  "name": "Concurrency and parallelism",
+  "about": "Many things at once, one correct result.",
+  "domains": [
+    {
+      "name": "Concurrency concepts",
+      "tier": 1,
+      "question": "What can go wrong when two things happen together?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "systems",
+        "dba"
+      ],
+      "topics": [
+        {
+          "name": "Foundations",
+          "entries": [
+            "concurrency versus parallelism",
+            "process",
+            "thread",
+            "fiber",
+            "coroutine",
+            "green thread",
+            "task",
+            "scheduler",
+            "preemptive",
+            "cooperative",
+            "context switch",
+            "blocking",
+            "non-blocking",
+            "async",
+            "critical section",
+            "interleaving"
+          ]
+        },
+        {
+          "name": "Hazards",
+          "entries": [
+            "data race",
+            "race condition",
+            "deadlock",
+            "livelock",
+            "starvation",
+            "priority inversion",
+            "lost wakeup",
+            "ABA",
+            "false sharing",
+            "convoy",
+            "torn read",
+            "reentrancy",
+            "TOCTOU",
+            "async cancellation bugs",
+            "thundering herd"
+          ]
+        },
+        {
+          "name": "Primitives",
+          "entries": [
+            "mutex",
+            "rwlock",
+            "spinlock",
+            "semaphore",
+            "condition variable",
+            "barrier",
+            "latch",
+            "event",
+            "once",
+            "futex",
+            "monitor",
+            "atomic",
+            "CAS",
+            "LL/SC",
+            "fetch-add",
+            "memory fence",
+            "seqlock",
+            "RCU",
+            "ticket lock",
+            "MCS lock",
+            "hazard pointer",
+            "epoch reclamation",
+            "phaser"
+          ]
+        },
+        {
+          "name": "Memory models",
+          "entries": [
+            "sequential consistency",
+            "TSO",
+            "ARM weak",
+            "acquire/release",
+            "relaxed",
+            "happens-before",
+            "Java memory model",
+            "C++ memory model",
+            "volatile",
+            "store buffer",
+            "compiler reordering",
+            "out-of-thin-air",
+            "Go and Rust memory models"
+          ]
+        },
+        {
+          "name": "Deadlock management",
+          "entries": [
+            "ordering",
+            "timeout",
+            "detection",
+            "avoidance",
+            "try-lock",
+            "lock hierarchy",
+            "Coffman conditions",
+            "banker's algorithm",
+            "lockdep",
+            "lock-free alternatives"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Concurrency models",
+      "tier": 1,
+      "question": "Which model makes my problem easy?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "mobile",
+        "embedded",
+        "game",
+        "systems"
+      ],
+      "topics": [
+        {
+          "name": "Models",
+          "entries": [
+            "threads and locks",
+            "CSP (channels)",
+            "actors",
+            "async/await",
+            "event loop",
+            "futures",
+            "reactive streams",
+            "STM",
+            "dataflow",
+            "fork-join",
+            "data parallel",
+            "pipelines",
+            "structured concurrency",
+            "tuple spaces",
+            "coroutines",
+            "goroutines",
+            "virtual threads"
+          ]
+        },
+        {
+          "name": "Async runtimes",
+          "entries": [
+            "libuv",
+            "Tokio",
+            "asyncio",
+            "Netty",
+            "Go runtime",
+            "Project Loom",
+            "Kotlin coroutines",
+            "Swift concurrency",
+            "io_uring runtimes",
+            "work stealing",
+            "blocking in async",
+            "cancellation",
+            "backpressure",
+            "colored functions",
+            "task locals"
+          ]
+        },
+        {
+          "name": "Server models",
+          "entries": [
+            "process per request",
+            "thread per request",
+            "pre-fork",
+            "event-driven",
+            "SEDA",
+            "reactor",
+            "proactor",
+            "thread per core",
+            "hybrid",
+            "actor",
+            "worker pool",
+            "shared-nothing (Seastar)"
+          ]
+        },
+        {
+          "name": "Task control",
+          "entries": [
+            "pools",
+            "queues",
+            "bounded concurrency",
+            "cancellation",
+            "deadlines",
+            "priorities",
+            "structured scopes",
+            "supervision",
+            "rate limiting",
+            "batching",
+            "error propagation",
+            "context propagation"
+          ]
+        },
+        {
+          "name": "Language approaches",
+          "entries": [
+            "Rust ownership (Send/Sync)",
+            "Go channels and races",
+            "Java locks and concurrent collections",
+            "Erlang isolation",
+            "JS event loop",
+            "Python GIL and free threading",
+            "C++ atomics",
+            "Clojure STM",
+            "Swift actors",
+            "Haskell STM",
+            "Pony"
+          ]
+        },
+        {
+          "name": "Testing",
+          "entries": [
+            "race detector",
+            "stress",
+            "model checking",
+            "deterministic schedulers",
+            "linearizability",
+            "fuzz interleavings",
+            "TSan",
+            "sleep-free tests",
+            "loom-style",
+            "systematic exploration"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Parallel and lock-free programming",
+      "tier": 3,
+      "question": "How do I use every core and accelerator?",
+      "level": "senior",
+      "roles": [
+        "embedded",
+        "game",
+        "systems",
+        "ml",
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Lock-free structures",
+          "entries": [
+            "Treiber stack",
+            "Michael-Scott queue",
+            "skip list",
+            "hash map",
+            "SPSC ring",
+            "MPMC",
+            "LMAX Disruptor",
+            "progress guarantees (wait-free, lock-free, obstruction-free)",
+            "helping",
+            "flat combining",
+            "linearization points",
+            "sharded counters",
+            "work-stealing deque"
+          ]
+        },
+        {
+          "name": "Memory reclamation",
+          "entries": [
+            "hazard pointers",
+            "epochs",
+            "RCU",
+            "reference counting",
+            "GC",
+            "quiescent state",
+            "DEBRA",
+            "interval-based",
+            "tagged pointers"
+          ]
+        },
+        {
+          "name": "Parallel algorithms",
+          "entries": [
+            "prefix sum",
+            "reduce",
+            "scan",
+            "parallel sort",
+            "merge",
+            "divide and conquer",
+            "work-span",
+            "PRAM",
+            "BSP",
+            "MapReduce",
+            "stencil",
+            "graph algorithms",
+            "parallel hash join",
+            "wavefront"
+          ]
+        },
+        {
+          "name": "Data parallelism",
+          "entries": [
+            "SIMD",
+            "auto-vectorization",
+            "intrinsics",
+            "GPU kernels",
+            "CUDA",
+            "memory hierarchy",
+            "warp divergence",
+            "batching",
+            "Metal",
+            "OpenCL",
+            "SYCL",
+            "SPMD",
+            "vectorized branchless code"
+          ]
+        },
+        {
+          "name": "Scheduling",
+          "entries": [
+            "work stealing",
+            "affinity",
+            "NUMA",
+            "granularity",
+            "oversubscription",
+            "gang",
+            "Cilk",
+            "TBB",
+            "Rayon",
+            "OpenMP",
+            "task graph",
+            "hyperthreading",
+            "load imbalance"
+          ]
+        },
+        {
+          "name": "Scalability limits",
+          "entries": [
+            "Amdahl",
+            "contention",
+            "coherence",
+            "memory bandwidth",
+            "synchronization",
+            "false sharing",
+            "NUMA",
+            "commutativity rule",
+            "cache line bouncing",
+            "barrier cost"
+          ]
+        }
+      ]
+    }
+  ]
+}

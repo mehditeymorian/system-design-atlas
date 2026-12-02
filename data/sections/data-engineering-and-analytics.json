@@ -1,0 +1,557 @@
+{
+  "name": "Data engineering and analytics",
+  "about": "Turning exhaust into decisions.",
+  "domains": [
+    {
+      "name": "Data pipelines",
+      "tier": 2,
+      "question": "How does data get from where it is born to where it is used?",
+      "level": "junior",
+      "roles": [
+        "data",
+        "analyst",
+        "ds",
+        "ml",
+        "dba"
+      ],
+      "topics": [
+        {
+          "name": "Ingestion",
+          "entries": [
+            "batch",
+            "micro-batch",
+            "streaming",
+            "CDC",
+            "API pulls",
+            "files",
+            "webhooks",
+            "log shipping",
+            "scraping",
+            "event collectors",
+            "IoT",
+            "partner feeds",
+            "incremental extraction",
+            "watermarking"
+          ]
+        },
+        {
+          "name": "Transformation",
+          "entries": [
+            "ETL",
+            "ELT",
+            "dbt",
+            "SQL models",
+            "Spark",
+            "incremental models",
+            "merge",
+            "dedup",
+            "SCD",
+            "surrogate keys",
+            "enrichment",
+            "aggregation",
+            "masking",
+            "type casting",
+            "slowly changing"
+          ]
+        },
+        {
+          "name": "Orchestration",
+          "entries": [
+            "DAG",
+            "dependencies",
+            "sensors",
+            "backfill",
+            "retries",
+            "SLAs",
+            "data-aware scheduling",
+            "assets",
+            "partitions",
+            "idempotent tasks",
+            "parameterization",
+            "environment isolation"
+          ]
+        },
+        {
+          "name": "Quality",
+          "entries": [
+            "freshness",
+            "completeness",
+            "uniqueness",
+            "validity",
+            "accuracy",
+            "consistency",
+            "volume",
+            "tests",
+            "expectations",
+            "anomaly detection",
+            "quarantine",
+            "circuit breaker",
+            "reconciliation",
+            "data SLAs",
+            "contracts"
+          ]
+        },
+        {
+          "name": "Reliability",
+          "entries": [
+            "idempotent writes",
+            "atomic publish",
+            "write-audit-publish",
+            "late data",
+            "reprocessing",
+            "partition overwrite",
+            "schema drift",
+            "exactly-once sinks",
+            "checkpoint",
+            "lineage-aware rerun"
+          ]
+        },
+        {
+          "name": "Reverse ETL and activation",
+          "entries": [
+            "CRM sync",
+            "audience sync",
+            "feature push",
+            "API write",
+            "mapping",
+            "rate limits",
+            "conflict",
+            "CDP",
+            "embedded analytics"
+          ]
+        },
+        {
+          "name": "Tooling",
+          "entries": [
+            "Airflow",
+            "Dagster",
+            "Prefect",
+            "dbt",
+            "SQLMesh",
+            "Fivetran",
+            "Airbyte",
+            "Kafka Connect",
+            "NiFi",
+            "Spark",
+            "Flink",
+            "Beam",
+            "Great Expectations",
+            "Soda",
+            "dlt",
+            "Meltano"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Warehouses and lakes",
+      "tier": 2,
+      "question": "How do I organize a company's entire memory?",
+      "level": "mid",
+      "roles": [
+        "data",
+        "analyst",
+        "ds",
+        "dba",
+        "architect",
+        "enterprise"
+      ],
+      "topics": [
+        {
+          "name": "Architectures",
+          "entries": [
+            "warehouse",
+            "lake",
+            "lakehouse",
+            "medallion",
+            "data vault",
+            "Kimball",
+            "Inmon",
+            "data mesh",
+            "data fabric",
+            "lambda",
+            "kappa",
+            "zero-copy share",
+            "federated",
+            "HTAP",
+            "reverse"
+          ]
+        },
+        {
+          "name": "Table formats",
+          "entries": [
+            "Iceberg",
+            "Delta",
+            "Hudi",
+            "Paimon",
+            "snapshots",
+            "manifests",
+            "time travel",
+            "schema evolution",
+            "hidden partitioning",
+            "compaction",
+            "deletion vectors",
+            "row-level deletes",
+            "catalogs (REST, Glue, Unity, Nessie, Polaris)",
+            "branching"
+          ]
+        },
+        {
+          "name": "Layout",
+          "entries": [
+            "partitioning",
+            "clustering",
+            "Z-order",
+            "Hilbert",
+            "sorting",
+            "file size",
+            "compaction",
+            "bucketing",
+            "statistics",
+            "bloom indexes",
+            "liquid clustering",
+            "small files"
+          ]
+        },
+        {
+          "name": "Query engines",
+          "entries": [
+            "MPP",
+            "Trino",
+            "Spark SQL",
+            "BigQuery",
+            "Snowflake",
+            "Dremel",
+            "Impala",
+            "DuckDB",
+            "ClickHouse",
+            "Photon",
+            "Velox",
+            "DataFusion",
+            "cost-based",
+            "result cache",
+            "materialized views",
+            "workload management"
+          ]
+        },
+        {
+          "name": "Cost",
+          "entries": [
+            "scan pricing",
+            "slots",
+            "warehouses",
+            "auto suspend",
+            "pruning",
+            "materialization",
+            "storage tiers",
+            "egress",
+            "query governance",
+            "chargeback",
+            "caching",
+            "approximate queries"
+          ]
+        },
+        {
+          "name": "Batch compute",
+          "entries": [
+            "MapReduce",
+            "Spark",
+            "RDD",
+            "DAG",
+            "stages",
+            "shuffle",
+            "broadcast join",
+            "skew",
+            "spill",
+            "speculative execution",
+            "AQE",
+            "dynamic allocation",
+            "external shuffle",
+            "caching",
+            "Dask",
+            "Ray",
+            "Polars"
+          ]
+        },
+        {
+          "name": "Real-time analytics",
+          "entries": [
+            "Druid",
+            "Pinot",
+            "ClickHouse",
+            "rollup",
+            "star-tree",
+            "ingestion",
+            "segment",
+            "upsert",
+            "freshness",
+            "high concurrency",
+            "user-facing analytics",
+            "pre-aggregation",
+            "sketches"
+          ]
+        },
+        {
+          "name": "Approximation",
+          "entries": [
+            "HyperLogLog",
+            "t-digest",
+            "KLL",
+            "count-min",
+            "theta sketch",
+            "sampling",
+            "stratified sample",
+            "approximate joins",
+            "error bounds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Analytics and insight",
+      "tier": 2,
+      "question": "How does data become a decision?",
+      "level": "junior",
+      "roles": [
+        "data",
+        "analyst",
+        "ds",
+        "pm"
+      ],
+      "topics": [
+        {
+          "name": "BI",
+          "entries": [
+            "dashboards",
+            "semantic layer",
+            "metrics store",
+            "self-service",
+            "governed metrics",
+            "drill",
+            "embedded",
+            "alerting",
+            "row-level security",
+            "caching",
+            "text to SQL",
+            "notebooks",
+            "metric trees"
+          ]
+        },
+        {
+          "name": "Product analytics",
+          "entries": [
+            "events",
+            "taxonomy",
+            "sessions",
+            "funnels",
+            "retention",
+            "cohorts",
+            "paths",
+            "attribution",
+            "identity stitching",
+            "feature adoption",
+            "session replay",
+            "autocapture"
+          ]
+        },
+        {
+          "name": "Statistics",
+          "entries": [
+            "descriptive",
+            "inference",
+            "hypothesis testing",
+            "confidence intervals",
+            "Bayesian",
+            "regression",
+            "power",
+            "multiple testing",
+            "bootstrap",
+            "time series",
+            "forecasting",
+            "anomaly detection",
+            "survival analysis",
+            "robust statistics"
+          ]
+        },
+        {
+          "name": "Causal inference",
+          "entries": [
+            "randomized",
+            "difference in differences",
+            "synthetic control",
+            "instrumental variables",
+            "propensity",
+            "regression discontinuity",
+            "uplift",
+            "DAGs",
+            "confounding",
+            "Simpson's paradox",
+            "mediation",
+            "interference"
+          ]
+        },
+        {
+          "name": "Experiment platforms",
+          "entries": [
+            "assignment",
+            "exposure logging",
+            "metrics pipeline",
+            "variance reduction",
+            "SRM checks",
+            "sequential tests",
+            "guardrails",
+            "interactions",
+            "holdouts",
+            "decision framework",
+            "metric sensitivity"
+          ]
+        },
+        {
+          "name": "Operations research",
+          "entries": [
+            "forecasting",
+            "inventory",
+            "scheduling",
+            "pricing",
+            "routing",
+            "simulation",
+            "queueing",
+            "revenue management",
+            "decision under uncertainty"
+          ]
+        },
+        {
+          "name": "Data science practice",
+          "entries": [
+            "problem framing",
+            "EDA",
+            "notebooks",
+            "reproducibility",
+            "feature exploration",
+            "communication",
+            "peer review",
+            "model versus heuristic",
+            "leakage"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data governance",
+      "tier": 2,
+      "question": "Can the organization trust, find, and control its data?",
+      "level": "senior",
+      "roles": [
+        "data",
+        "analyst",
+        "dba",
+        "security",
+        "enterprise"
+      ],
+      "topics": [
+        {
+          "name": "Catalog",
+          "entries": [
+            "metadata",
+            "search",
+            "ownership",
+            "glossary",
+            "documentation",
+            "tags",
+            "usage",
+            "certification",
+            "discovery",
+            "DataHub",
+            "Amundsen",
+            "OpenMetadata",
+            "active metadata"
+          ]
+        },
+        {
+          "name": "Lineage",
+          "entries": [
+            "column-level",
+            "runtime",
+            "static",
+            "impact analysis",
+            "OpenLineage",
+            "provenance",
+            "audit",
+            "end-to-end from app to dashboard"
+          ]
+        },
+        {
+          "name": "Access",
+          "entries": [
+            "policies",
+            "masking",
+            "row filters",
+            "purpose",
+            "approval",
+            "clean rooms",
+            "sharing",
+            "tokenization",
+            "entitlements",
+            "temporary access",
+            "audit"
+          ]
+        },
+        {
+          "name": "Lifecycle",
+          "entries": [
+            "retention",
+            "deletion propagation",
+            "archiving",
+            "legal hold",
+            "residency",
+            "classification",
+            "minimization",
+            "backups",
+            "copies inventory"
+          ]
+        },
+        {
+          "name": "Data products",
+          "entries": [
+            "contracts",
+            "SLOs",
+            "ownership",
+            "interface",
+            "versioning",
+            "domains",
+            "platform",
+            "federated governance",
+            "discoverability",
+            "deprecation"
+          ]
+        },
+        {
+          "name": "Master and reference",
+          "entries": [
+            "MDM",
+            "golden record",
+            "stewardship",
+            "hierarchies",
+            "match merge",
+            "code lists",
+            "data quality scorecards"
+          ]
+        },
+        {
+          "name": "Observability",
+          "entries": [
+            "freshness",
+            "volume",
+            "schema",
+            "distribution",
+            "lineage",
+            "incident process",
+            "data on-call",
+            "cost",
+            "downtime metrics"
+          ]
+        }
+      ]
+    }
+  ]
+}

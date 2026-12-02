@@ -1,0 +1,316 @@
+{
+  "name": "Limits, open problems and frontiers",
+  "about": "Knowing what cannot be solved is part of solving everything.",
+  "domains": [
+    {
+      "name": "Hard limits",
+      "tier": 2,
+      "question": "Which requests should I refuse, and what do I offer instead?",
+      "level": "senior",
+      "roles": [
+        "backend",
+        "systems",
+        "research",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm"
+      ],
+      "topics": [
+        {
+          "name": "Physics",
+          "entries": [
+            "speed of light",
+            "thermodynamics",
+            "Landauer limit",
+            "memory wall",
+            "power wall",
+            "heat",
+            "noise",
+            "Shannon capacity",
+            "clock uncertainty",
+            "Bekenstein bound",
+            "diffraction",
+            "media wear-out"
+          ]
+        },
+        {
+          "name": "Logic",
+          "entries": [
+            "halting",
+            "Rice",
+            "Godel",
+            "undecidable verification",
+            "specification gap",
+            "oracle problem",
+            "state explosion",
+            "first-order validity",
+            "type inference limits"
+          ]
+        },
+        {
+          "name": "Complexity",
+          "entries": [
+            "NP-hard scheduling",
+            "optimal join ordering",
+            "optimal compilation",
+            "hardness of approximation",
+            "cryptographic assumptions",
+            "curse of dimensionality",
+            "SETH bounds",
+            "sorting lower bound",
+            "permanent"
+          ]
+        },
+        {
+          "name": "Distributed",
+          "entries": [
+            "consensus asynchrony",
+            "partition trade-off",
+            "exactly-once delivery",
+            "perfect failure detection",
+            "global time",
+            "coordination cost",
+            "Byzantine thresholds",
+            "common knowledge",
+            "read-only transaction latency (SNOW)"
+          ]
+        },
+        {
+          "name": "Security",
+          "entries": [
+            "perfect security",
+            "DRM",
+            "halting-based malware detection",
+            "anonymous yet accountable",
+            "usable yet unphishable",
+            "trusting trust",
+            "side channels",
+            "prompt injection",
+            "endpoint compromise defeats E2EE",
+            "covert channels"
+          ]
+        },
+        {
+          "name": "Data and learning",
+          "entries": [
+            "no free lunch",
+            "fairness impossibility",
+            "privacy-utility",
+            "causal identification",
+            "garbage in",
+            "distribution shift",
+            "irreducible error",
+            "Goodhart",
+            "hallucination bounds",
+            "label noise ceiling",
+            "differential privacy composition"
+          ]
+        },
+        {
+          "name": "Human",
+          "entries": [
+            "attention",
+            "memory",
+            "communication overhead",
+            "requirements uncertainty",
+            "incentives",
+            "politics",
+            "prediction horizon",
+            "trust",
+            "change fatigue",
+            "tacit knowledge"
+          ]
+        },
+        {
+          "name": "How to respond to impossibility",
+          "entries": [
+            "relax the guarantee",
+            "bound the input",
+            "approximate",
+            "randomize",
+            "heuristics",
+            "add assumptions",
+            "human in the loop",
+            "probabilistic guarantee",
+            "change the problem",
+            "compensate later",
+            "make it detectable",
+            "price it"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Open problems and frontiers",
+      "tier": 4,
+      "question": "Where does existing knowledge run out?",
+      "level": "staff",
+      "roles": [
+        "research",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Systems",
+          "entries": [
+            "metastable failure prediction",
+            "configuration safety",
+            "tail at extreme scale",
+            "disaggregated memory",
+            "serverless state",
+            "automated operations",
+            "carbon-aware systems",
+            "trillion-scale graphs",
+            "correct by construction cloud",
+            "silent data corruption"
+          ]
+        },
+        {
+          "name": "Data",
+          "entries": [
+            "learned query optimization",
+            "universal data model",
+            "autonomous databases",
+            "real-time global consistency cost",
+            "data deletion proofs",
+            "vector and relational unification",
+            "incremental everything",
+            "data provenance at scale",
+            "object-store transactions"
+          ]
+        },
+        {
+          "name": "AI",
+          "entries": [
+            "alignment",
+            "interpretability",
+            "reliable reasoning",
+            "hallucination",
+            "continual learning",
+            "agent security",
+            "energy",
+            "evaluation",
+            "world models",
+            "AI-written software verification",
+            "scalable oversight",
+            "memory",
+            "embodied intelligence",
+            "data efficiency"
+          ]
+        },
+        {
+          "name": "Programming",
+          "entries": [
+            "program synthesis",
+            "verified compilers at scale",
+            "proof automation",
+            "live programming",
+            "natural language programming",
+            "gradual verification",
+            "end-user programming",
+            "incremental computation",
+            "algebraic effects",
+            "memory safety of legacy code"
+          ]
+        },
+        {
+          "name": "Security",
+          "entries": [
+            "post-quantum migration",
+            "software supply chain",
+            "capability hardware",
+            "private computation at scale",
+            "memory-safe legacy",
+            "AI-driven attacks",
+            "deepfake identity",
+            "formal security of protocols",
+            "prompt injection",
+            "practical FHE"
+          ]
+        },
+        {
+          "name": "Networking",
+          "entries": [
+            "interplanetary networking",
+            "6G",
+            "ICN/NDN",
+            "programmable data planes",
+            "secure routing",
+            "deterministic networking",
+            "LEO constellations",
+            "in-network computing",
+            "internet decentralization",
+            "AI fabrics"
+          ]
+        },
+        {
+          "name": "Human interface",
+          "entries": [
+            "spatial computing",
+            "brain interfaces",
+            "ambient",
+            "adaptive UI",
+            "AI-native interaction",
+            "accessibility by default",
+            "haptics",
+            "generative interface",
+            "trust calibration"
+          ]
+        },
+        {
+          "name": "Society",
+          "entries": [
+            "digital identity",
+            "governance of platforms",
+            "content authenticity",
+            "digital preservation",
+            "right to repair",
+            "open standards",
+            "automation and work",
+            "algorithmic accountability",
+            "child safety",
+            "digital sovereignty"
+          ]
+        },
+        {
+          "name": "Theory",
+          "entries": [
+            "P versus NP",
+            "lower bounds",
+            "unique games",
+            "quantum advantage",
+            "derandomization",
+            "fine-grained conjectures",
+            "matrix multiplication exponent",
+            "one-way functions existence",
+            "consensus lower bounds in practice",
+            "BPP versus P"
+          ]
+        },
+        {
+          "name": "Learning to learn",
+          "entries": [
+            "research literacy",
+            "reading papers",
+            "reproducing results",
+            "building toy versions",
+            "first-principles derivation",
+            "teaching",
+            "tracking venues (SOSP, OSDI, NSDI, SIGMOD, VLDB, PODC, PLDI, NeurIPS, USENIX Security, ICSE, EuroSys, SIGCOMM, ISCA, CHI)",
+            "recombining ideas",
+            "asking experts",
+            "experimentation",
+            "knowing what you do not know"
+          ]
+        }
+      ]
+    }
+  ]
+}

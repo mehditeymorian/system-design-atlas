@@ -1,0 +1,835 @@
+{
+  "name": "Graphics, media, games and simulation",
+  "about": "Turning numbers into pictures, sound, and worlds.",
+  "domains": [
+    {
+      "name": "Computer graphics",
+      "tier": 4,
+      "question": "How is an image computed?",
+      "level": "junior",
+      "roles": [
+        "game",
+        "graphics"
+      ],
+      "fields": [
+        "gaming",
+        "media"
+      ],
+      "topics": [
+        {
+          "name": "Rendering",
+          "entries": [
+            "rasterization",
+            "ray tracing",
+            "path tracing",
+            "deferred",
+            "forward+",
+            "global illumination",
+            "shadow maps",
+            "ambient occlusion",
+            "anti-aliasing",
+            "tone mapping",
+            "upscaling",
+            "volumetrics",
+            "subsurface",
+            "Gaussian splatting",
+            "neural rendering"
+          ]
+        },
+        {
+          "name": "Pipeline",
+          "entries": [
+            "vertex",
+            "tessellation",
+            "geometry",
+            "mesh shaders",
+            "fragment",
+            "compute",
+            "depth",
+            "blending",
+            "culling",
+            "instancing",
+            "indirect draw",
+            "bindless",
+            "render graph",
+            "visibility buffer"
+          ]
+        },
+        {
+          "name": "APIs",
+          "entries": [
+            "Vulkan",
+            "Direct3D 12",
+            "Metal",
+            "WebGPU",
+            "OpenGL",
+            "SPIR-V",
+            "HLSL",
+            "GLSL",
+            "WGSL",
+            "driver model",
+            "synchronization",
+            "memory heaps"
+          ]
+        },
+        {
+          "name": "Geometry",
+          "entries": [
+            "meshes",
+            "subdivision",
+            "NURBS",
+            "SDF",
+            "voxels",
+            "LOD",
+            "mesh simplification",
+            "UV mapping",
+            "marching cubes",
+            "BVH",
+            "CSG",
+            "B-rep",
+            "point clouds"
+          ]
+        },
+        {
+          "name": "Materials and color",
+          "entries": [
+            "BRDF",
+            "PBR",
+            "textures",
+            "mipmaps",
+            "color management",
+            "HDR",
+            "gamma",
+            "spectral",
+            "texture compression"
+          ]
+        },
+        {
+          "name": "2D and text",
+          "entries": [
+            "path rendering",
+            "glyph rasterization",
+            "SDF fonts",
+            "text shaping (HarfBuzz)",
+            "layout",
+            "compositing",
+            "blending modes",
+            "vector tiles",
+            "subpixel"
+          ]
+        },
+        {
+          "name": "Animation",
+          "entries": [
+            "skeletal",
+            "blend trees",
+            "IK",
+            "morph",
+            "physics-based",
+            "motion capture",
+            "splines",
+            "procedural",
+            "cloth",
+            "facial"
+          ]
+        },
+        {
+          "name": "Modeling software",
+          "entries": [
+            "CAD kernels",
+            "parametric modeling",
+            "BIM",
+            "scene graph",
+            "node graphs",
+            "USD",
+            "glTF",
+            "undo models",
+            "asset pipelines"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Audio and video engineering",
+      "tier": 4,
+      "question": "How are signals captured, compressed, and delivered?",
+      "level": "junior",
+      "roles": [
+        "backend",
+        "game",
+        "graphics"
+      ],
+      "fields": [
+        "media",
+        "gaming",
+        "social",
+        "telecom",
+        "education"
+      ],
+      "topics": [
+        {
+          "name": "Signals",
+          "entries": [
+            "sampling",
+            "Nyquist",
+            "quantization",
+            "FFT",
+            "filters",
+            "windowing",
+            "resampling",
+            "dynamic range",
+            "convolution",
+            "dithering",
+            "noise shaping"
+          ]
+        },
+        {
+          "name": "Audio",
+          "entries": [
+            "PCM",
+            "AAC",
+            "Opus",
+            "MP3",
+            "FLAC",
+            "mixing",
+            "echo cancellation",
+            "AGC",
+            "jitter buffer",
+            "spatial audio",
+            "latency",
+            "DSP graph",
+            "loudness",
+            "synthesis",
+            "MIDI"
+          ]
+        },
+        {
+          "name": "Video coding",
+          "entries": [
+            "YUV",
+            "chroma subsampling",
+            "intra/inter prediction",
+            "motion estimation",
+            "transform",
+            "entropy coding",
+            "GOP",
+            "rate control",
+            "H.264",
+            "HEVC",
+            "AV1",
+            "VP9",
+            "VVC",
+            "hardware encoders",
+            "two-pass",
+            "CRF"
+          ]
+        },
+        {
+          "name": "Containers and delivery",
+          "entries": [
+            "MP4",
+            "CMAF",
+            "MPEG-TS",
+            "WebM",
+            "MKV",
+            "HLS",
+            "DASH",
+            "DRM (Widevine, FairPlay, PlayReady)",
+            "CENC",
+            "manifests",
+            "captions",
+            "timed metadata"
+          ]
+        },
+        {
+          "name": "Quality",
+          "entries": [
+            "PSNR",
+            "SSIM",
+            "VMAF",
+            "startup time",
+            "rebuffer",
+            "bitrate switching",
+            "QoE",
+            "per-title",
+            "per-shot"
+          ]
+        },
+        {
+          "name": "Real-time communication",
+          "fields": [
+            "social",
+            "telecom",
+            "saas",
+            "education",
+            "healthcare"
+          ],
+          "entries": [
+            "WebRTC",
+            "ICE",
+            "STUN",
+            "TURN",
+            "SRTP",
+            "SFU",
+            "simulcast",
+            "SVC",
+            "congestion control (GCC)",
+            "FEC",
+            "NACK",
+            "PLI",
+            "jitter buffer",
+            "lip sync",
+            "bandwidth estimation",
+            "E2EE insertable streams"
+          ]
+        },
+        {
+          "name": "Production",
+          "entries": [
+            "capture",
+            "editing timeline",
+            "NLE",
+            "color grading",
+            "transcoding farm",
+            "live switching",
+            "NDI",
+            "SMPTE",
+            "timecode",
+            "broadcast",
+            "closed captioning"
+          ]
+        },
+        {
+          "name": "Imaging",
+          "fields": [
+            "healthcare",
+            "media",
+            "science",
+            "iot"
+          ],
+          "entries": [
+            "demosaic",
+            "ISP",
+            "denoise",
+            "JPEG",
+            "HEIF",
+            "WebP",
+            "AVIF",
+            "JPEG XL",
+            "metadata",
+            "perceptual hash",
+            "computational photography",
+            "RAW"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Game engineering",
+      "tier": 4,
+      "question": "How is a living world kept at sixty frames per second?",
+      "level": "junior",
+      "roles": [
+        "game"
+      ],
+      "fields": [
+        "gaming"
+      ],
+      "topics": [
+        {
+          "name": "Engine architecture",
+          "entries": [
+            "game loop",
+            "fixed timestep",
+            "ECS",
+            "scene graph",
+            "asset pipeline",
+            "resource streaming",
+            "job system",
+            "scripting",
+            "hot reload",
+            "data-oriented design",
+            "editor tools",
+            "serialization"
+          ]
+        },
+        {
+          "name": "Physics",
+          "entries": [
+            "integration",
+            "collision detection",
+            "broad phase",
+            "narrow phase",
+            "constraint solver",
+            "rigid body",
+            "soft body",
+            "determinism",
+            "continuous collision",
+            "fluid"
+          ]
+        },
+        {
+          "name": "Networking",
+          "entries": [
+            "client-server",
+            "peer-to-peer",
+            "lockstep",
+            "rollback",
+            "prediction",
+            "reconciliation",
+            "interpolation",
+            "lag compensation",
+            "interest management",
+            "tick rate",
+            "delta compression",
+            "NAT traversal",
+            "dedicated servers"
+          ]
+        },
+        {
+          "name": "Game AI",
+          "entries": [
+            "FSM",
+            "behavior tree",
+            "GOAP",
+            "utility AI",
+            "navmesh",
+            "steering",
+            "influence maps",
+            "MCTS",
+            "director systems",
+            "learning agents"
+          ]
+        },
+        {
+          "name": "Online services",
+          "entries": [
+            "matchmaking",
+            "rating (Elo, Glicko, TrueSkill)",
+            "lobbies",
+            "sessions",
+            "inventory",
+            "economy",
+            "leaderboards",
+            "chat",
+            "guilds",
+            "live ops",
+            "season",
+            "cross-play",
+            "cloud save",
+            "entitlement"
+          ]
+        },
+        {
+          "name": "MMO",
+          "entries": [
+            "sharding",
+            "zoning",
+            "instancing",
+            "layering",
+            "seamless world",
+            "persistence",
+            "server meshing",
+            "authority",
+            "duplication exploits",
+            "economy sinks"
+          ]
+        },
+        {
+          "name": "Anti-cheat and fairness",
+          "entries": [
+            "server authority",
+            "memory integrity",
+            "behavior detection",
+            "replay validation",
+            "bots",
+            "exploit response",
+            "economy abuse"
+          ]
+        },
+        {
+          "name": "Design",
+          "entries": [
+            "core loop",
+            "balance",
+            "progression",
+            "economy design",
+            "procedural generation",
+            "level streaming",
+            "difficulty",
+            "telemetry",
+            "monetization ethics"
+          ]
+        },
+        {
+          "name": "Platforms",
+          "entries": [
+            "console certification",
+            "store",
+            "patching",
+            "save data",
+            "performance modes",
+            "controller",
+            "handheld",
+            "cloud gaming",
+            "mobile thermal limits"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Geospatial engineering",
+      "tier": 4,
+      "question": "How is the Earth represented and queried?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "mobile",
+        "graphics",
+        "data"
+      ],
+      "fields": [
+        "mobility",
+        "logistics",
+        "science",
+        "government",
+        "energy",
+        "automotive",
+        "travel"
+      ],
+      "topics": [
+        {
+          "name": "Foundations",
+          "entries": [
+            "datum",
+            "ellipsoid",
+            "geoid",
+            "projections",
+            "WGS 84",
+            "Web Mercator",
+            "UTM",
+            "SRID",
+            "coordinate transforms",
+            "precision",
+            "great circle",
+            "haversine",
+            "antimeridian"
+          ]
+        },
+        {
+          "name": "Data",
+          "entries": [
+            "vector",
+            "raster",
+            "tiles",
+            "DEM",
+            "lidar",
+            "satellite imagery",
+            "OpenStreetMap",
+            "GeoJSON",
+            "GeoPackage",
+            "GeoTIFF",
+            "COG",
+            "GeoParquet",
+            "PMTiles",
+            "STAC"
+          ]
+        },
+        {
+          "name": "Processing",
+          "entries": [
+            "buffer",
+            "overlay",
+            "union",
+            "spatial join",
+            "simplification",
+            "topology",
+            "clustering",
+            "interpolation",
+            "map algebra",
+            "conflation",
+            "address parsing",
+            "geocoding"
+          ]
+        },
+        {
+          "name": "Serving",
+          "entries": [
+            "tile servers",
+            "vector tile generation",
+            "styling",
+            "label placement",
+            "map SDKs",
+            "routing engines",
+            "spatial search",
+            "caching",
+            "offline packs",
+            "WMS",
+            "WFS",
+            "OGC API"
+          ]
+        },
+        {
+          "name": "Positioning",
+          "entries": [
+            "GNSS",
+            "RTK",
+            "dead reckoning",
+            "Wi-Fi positioning",
+            "BLE beacons",
+            "UWB",
+            "indoor maps",
+            "visual positioning",
+            "accuracy models",
+            "spoofing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bioinformatics and health computing",
+      "tier": 4,
+      "question": "How is life represented and computed?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "data",
+        "ds",
+        "ml",
+        "research"
+      ],
+      "fields": [
+        "healthcare",
+        "science"
+      ],
+      "topics": [
+        {
+          "name": "Sequences",
+          "entries": [
+            "FASTA",
+            "FASTQ",
+            "BAM",
+            "VCF",
+            "alignment",
+            "BLAST",
+            "assembly",
+            "variant calling",
+            "annotation",
+            "phylogenetics",
+            "k-mers",
+            "suffix indexes"
+          ]
+        },
+        {
+          "name": "Omics",
+          "entries": [
+            "RNA-seq",
+            "single-cell",
+            "proteomics",
+            "metagenomics",
+            "GWAS",
+            "pathway analysis",
+            "batch effects",
+            "normalization",
+            "biobanks"
+          ]
+        },
+        {
+          "name": "Structure and drugs",
+          "entries": [
+            "protein folding",
+            "docking",
+            "molecular dynamics",
+            "generative chemistry",
+            "SMILES",
+            "QSAR",
+            "virtual screening",
+            "force fields"
+          ]
+        },
+        {
+          "name": "Medical data",
+          "entries": [
+            "imaging pipelines",
+            "waveforms",
+            "EHR analytics",
+            "de-identification",
+            "cohort building",
+            "OMOP",
+            "clinical trials systems",
+            "decision support validation"
+          ]
+        },
+        {
+          "name": "Platforms",
+          "entries": [
+            "workflow engines",
+            "reference data",
+            "cloud genomics",
+            "compute cost",
+            "provenance",
+            "controlled access",
+            "federated analysis",
+            "regulatory validation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Simulation and scientific computing",
+      "tier": 4,
+      "question": "How do I compute reality?",
+      "level": "mid",
+      "roles": [
+        "embedded",
+        "game",
+        "graphics",
+        "ds",
+        "ml",
+        "research"
+      ],
+      "fields": [
+        "science",
+        "manufacturing",
+        "aerospace",
+        "automotive",
+        "energy"
+      ],
+      "topics": [
+        {
+          "name": "Numerical methods",
+          "entries": [
+            "finite difference",
+            "finite element",
+            "finite volume",
+            "spectral",
+            "Runge-Kutta",
+            "implicit",
+            "stiffness",
+            "stability",
+            "convergence",
+            "adaptive mesh",
+            "multigrid",
+            "symplectic integrators"
+          ]
+        },
+        {
+          "name": "Linear algebra",
+          "entries": [
+            "BLAS",
+            "LAPACK",
+            "sparse solvers",
+            "conjugate gradient",
+            "GMRES",
+            "preconditioners",
+            "eigen solvers",
+            "SVD",
+            "tensor",
+            "randomized methods"
+          ]
+        },
+        {
+          "name": "Stochastic simulation",
+          "fields": [
+            "science",
+            "trading",
+            "insurance"
+          ],
+          "entries": [
+            "Monte Carlo",
+            "MCMC",
+            "discrete event",
+            "agent-based",
+            "variance reduction",
+            "random number streams",
+            "importance sampling",
+            "quasi-Monte Carlo"
+          ]
+        },
+        {
+          "name": "HPC",
+          "entries": [
+            "MPI",
+            "OpenMP",
+            "CUDA",
+            "SYCL",
+            "OpenACC",
+            "domain decomposition",
+            "load balancing",
+            "checkpointing",
+            "parallel file systems (Lustre, GPFS)",
+            "job schedulers (Slurm)",
+            "strong and weak scaling",
+            "interconnects",
+            "performance portability"
+          ]
+        },
+        {
+          "name": "Domains",
+          "entries": [
+            "CFD",
+            "molecular dynamics",
+            "climate",
+            "astrophysics",
+            "computational biology",
+            "electronics simulation",
+            "traffic",
+            "epidemiology",
+            "finance",
+            "digital twins",
+            "crash simulation",
+            "quantum chemistry"
+          ]
+        },
+        {
+          "name": "Reproducibility",
+          "entries": [
+            "seeds",
+            "environment capture",
+            "provenance",
+            "workflow engines (Nextflow, Snakemake)",
+            "data versioning",
+            "numerical reproducibility",
+            "validation",
+            "verification",
+            "uncertainty quantification"
+          ]
+        },
+        {
+          "name": "Computer algebra and tools",
+          "entries": [
+            "symbolic computation",
+            "automatic differentiation",
+            "Jupyter",
+            "Julia",
+            "MATLAB",
+            "NumPy",
+            "units of measure",
+            "visualization"
+          ]
+        },
+        {
+          "name": "Optimization engines",
+          "fields": [
+            "logistics",
+            "mobility",
+            "manufacturing",
+            "energy"
+          ],
+          "entries": [
+            "LP",
+            "MIP",
+            "constraint programming",
+            "SAT",
+            "SMT",
+            "metaheuristics",
+            "scheduling",
+            "routing",
+            "modeling languages",
+            "solver tuning"
+          ]
+        }
+      ]
+    }
+  ]
+}

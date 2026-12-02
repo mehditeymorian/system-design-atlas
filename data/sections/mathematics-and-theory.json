@@ -1,0 +1,541 @@
+{
+  "name": "Mathematics and theory",
+  "about": "What is true regardless of technology.",
+  "domains": [
+    {
+      "name": "Mathematics for engineers",
+      "tier": 2,
+      "question": "Which mathematics keeps paying rent?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "game",
+        "graphics",
+        "systems",
+        "analyst",
+        "ds",
+        "ml",
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Logic and discrete",
+          "entries": [
+            "propositional",
+            "predicate",
+            "sets",
+            "relations",
+            "functions",
+            "induction",
+            "combinatorics",
+            "recurrences",
+            "graph theory",
+            "order theory",
+            "lattices",
+            "number theory",
+            "modular arithmetic",
+            "proof techniques",
+            "generating functions",
+            "pigeonhole",
+            "inclusion-exclusion"
+          ]
+        },
+        {
+          "name": "Probability",
+          "entries": [
+            "random variables",
+            "distributions (uniform, normal, exponential, Poisson, binomial, geometric, Zipf, Pareto, lognormal, Weibull)",
+            "expectation",
+            "variance",
+            "conditional",
+            "Bayes",
+            "independence",
+            "LLN",
+            "CLT",
+            "tail bounds (Markov, Chebyshev, Chernoff)",
+            "Markov chains",
+            "birthday paradox",
+            "balls in bins",
+            "coupon collector",
+            "stochastic processes",
+            "martingales",
+            "extreme value theory"
+          ]
+        },
+        {
+          "name": "Statistics",
+          "entries": [
+            "estimation",
+            "confidence",
+            "testing",
+            "regression",
+            "Bayesian",
+            "sampling",
+            "bootstrap",
+            "time series",
+            "quantiles",
+            "outliers",
+            "power",
+            "experimental design",
+            "causal inference",
+            "multiple comparison",
+            "nonparametric",
+            "robust",
+            "survival"
+          ]
+        },
+        {
+          "name": "Linear algebra",
+          "entries": [
+            "vectors",
+            "matrices",
+            "rank",
+            "eigenvalues",
+            "SVD",
+            "projections",
+            "norms",
+            "least squares",
+            "sparse",
+            "tensors",
+            "PCA",
+            "positive definite",
+            "conditioning",
+            "factorizations",
+            "random projection"
+          ]
+        },
+        {
+          "name": "Calculus and optimization",
+          "entries": [
+            "derivatives",
+            "gradients",
+            "chain rule",
+            "integrals",
+            "convexity",
+            "Lagrange",
+            "KKT",
+            "gradient descent",
+            "LP",
+            "duality",
+            "dynamic programming",
+            "stochastic optimization",
+            "automatic differentiation",
+            "calculus of variations",
+            "differential equations"
+          ]
+        },
+        {
+          "name": "Numerical analysis",
+          "entries": [
+            "floating point",
+            "error",
+            "stability",
+            "conditioning",
+            "interpolation",
+            "quadrature",
+            "root finding",
+            "ODE",
+            "precision",
+            "compensated summation",
+            "interval arithmetic",
+            "convergence"
+          ]
+        },
+        {
+          "name": "Information theory",
+          "entries": [
+            "entropy",
+            "mutual information",
+            "KL divergence",
+            "channel capacity",
+            "source coding",
+            "error-correcting codes (Hamming, Reed-Solomon, LDPC, Turbo, Polar, fountain)",
+            "rate-distortion",
+            "Kolmogorov complexity",
+            "MDL",
+            "cross entropy",
+            "compression bounds"
+          ]
+        },
+        {
+          "name": "Signals and control",
+          "entries": [
+            "Fourier",
+            "sampling",
+            "filters",
+            "convolution",
+            "feedback",
+            "stability",
+            "PID",
+            "transfer functions",
+            "Kalman",
+            "spectral analysis",
+            "wavelets",
+            "z-transform",
+            "Laplace",
+            "control of autoscalers"
+          ]
+        },
+        {
+          "name": "Queueing and stochastic",
+          "entries": [
+            "arrival processes",
+            "service",
+            "Little",
+            "Kingman",
+            "Erlang",
+            "Markov chains",
+            "birth-death",
+            "networks of queues",
+            "simulation",
+            "heavy tails",
+            "renewal",
+            "fluid models",
+            "mean field",
+            "PASTA",
+            "self-similar traffic"
+          ]
+        },
+        {
+          "name": "Game theory and economics",
+          "entries": [
+            "Nash",
+            "mechanism design",
+            "auctions",
+            "incentives",
+            "principal-agent",
+            "matching markets",
+            "network effects",
+            "tragedy of the commons",
+            "signaling",
+            "public goods",
+            "bargaining",
+            "repeated games",
+            "social choice"
+          ]
+        },
+        {
+          "name": "Algebra and category",
+          "entries": [
+            "groups",
+            "rings",
+            "fields",
+            "finite fields",
+            "semigroups",
+            "monoids",
+            "semilattices",
+            "homomorphism",
+            "category theory",
+            "functors",
+            "monads",
+            "isomorphism",
+            "elliptic curves",
+            "lattices",
+            "universal algebra",
+            "Galois connections"
+          ]
+        },
+        {
+          "name": "Geometry and topology",
+          "entries": [
+            "coordinate systems",
+            "quaternions",
+            "projections",
+            "geodesy",
+            "manifolds",
+            "graph embedding",
+            "metric spaces",
+            "curvature",
+            "homogeneous coordinates",
+            "differential geometry",
+            "topological data analysis"
+          ]
+        },
+        {
+          "name": "Number systems and time",
+          "entries": [
+            "bases",
+            "big integers",
+            "rationals",
+            "decimals",
+            "modular arithmetic",
+            "calendars",
+            "epochs",
+            "units and measures",
+            "significant figures",
+            "dimensional analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Theory of computation",
+      "tier": 3,
+      "question": "What can be computed at all, and at what cost?",
+      "level": "senior",
+      "roles": [
+        "systems",
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Models",
+          "entries": [
+            "finite automata",
+            "pushdown",
+            "Turing machine",
+            "lambda calculus",
+            "RAM",
+            "circuits",
+            "cellular automata",
+            "quantum circuits",
+            "actor model",
+            "process calculi (CSP, CCS, pi)",
+            "Petri nets",
+            "register machines",
+            "tile systems"
+          ]
+        },
+        {
+          "name": "Languages",
+          "entries": [
+            "regular",
+            "context-free",
+            "context-sensitive",
+            "recursively enumerable",
+            "Chomsky hierarchy",
+            "pumping lemma",
+            "grammars",
+            "parsing theory",
+            "tree automata",
+            "omega automata",
+            "transducers",
+            "weighted automata"
+          ]
+        },
+        {
+          "name": "Computability",
+          "entries": [
+            "halting problem",
+            "Rice's theorem",
+            "reductions",
+            "oracle",
+            "recursion theorem",
+            "Godel incompleteness",
+            "undecidable problems in practice",
+            "Church-Turing thesis",
+            "Post correspondence",
+            "busy beaver",
+            "semi-decidability"
+          ]
+        },
+        {
+          "name": "Complexity",
+          "entries": [
+            "P",
+            "NP",
+            "co-NP",
+            "PSPACE",
+            "EXP",
+            "BPP",
+            "BQP",
+            "NC",
+            "L",
+            "NL",
+            "#P",
+            "IP",
+            "PCP",
+            "hierarchy theorems",
+            "fine-grained",
+            "parameterized",
+            "approximation hardness",
+            "circuit complexity",
+            "communication complexity",
+            "average-case",
+            "cell probe",
+            "polynomial hierarchy",
+            "proof complexity"
+          ]
+        },
+        {
+          "name": "Type theory",
+          "entries": [
+            "simply typed",
+            "System F",
+            "dependent",
+            "linear",
+            "Curry-Howard",
+            "homotopy",
+            "soundness",
+            "decidability",
+            "inference",
+            "gradual",
+            "refinement",
+            "effect systems",
+            "session types"
+          ]
+        },
+        {
+          "name": "Database theory",
+          "entries": [
+            "relational algebra",
+            "calculus",
+            "Datalog",
+            "query containment",
+            "acyclic joins",
+            "AGM bound",
+            "dependency theory",
+            "chase",
+            "CALM",
+            "incremental view maintenance",
+            "provenance semirings",
+            "data exchange",
+            "consistent query answering"
+          ]
+        },
+        {
+          "name": "Distributed theory",
+          "entries": [
+            "FLP",
+            "CAP",
+            "consensus hierarchy",
+            "failure detectors",
+            "lower bounds",
+            "knowledge",
+            "locality",
+            "communication complexity",
+            "Byzantine bounds",
+            "topology of computation",
+            "timestamps",
+            "LOCAL and CONGEST models"
+          ]
+        },
+        {
+          "name": "Learning theory",
+          "entries": [
+            "PAC",
+            "VC dimension",
+            "Rademacher",
+            "no free lunch",
+            "online learning",
+            "regret",
+            "bias-variance",
+            "computational hardness",
+            "statistical query",
+            "sample complexity",
+            "algorithmic stability"
+          ]
+        },
+        {
+          "name": "Cryptographic theory",
+          "entries": [
+            "one-way functions",
+            "pseudorandomness",
+            "provable security",
+            "reductions",
+            "random oracle",
+            "hardness assumptions (RSA, DLP, LWE)",
+            "simulation",
+            "zero knowledge",
+            "UC framework",
+            "indistinguishability",
+            "obfuscation",
+            "game-based proofs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Quantum and unconventional computing",
+      "tier": 4,
+      "question": "What lies beyond the classical machine?",
+      "level": "principal",
+      "roles": [
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Quantum basics",
+          "entries": [
+            "qubit",
+            "superposition",
+            "entanglement",
+            "gates",
+            "measurement",
+            "no-cloning",
+            "decoherence",
+            "Bloch sphere",
+            "density matrix",
+            "teleportation"
+          ]
+        },
+        {
+          "name": "Algorithms",
+          "entries": [
+            "Deutsch-Jozsa",
+            "Grover",
+            "Shor",
+            "QFT",
+            "phase estimation",
+            "VQE",
+            "QAOA",
+            "HHL",
+            "simulation",
+            "amplitude amplification",
+            "quantum walks",
+            "block encoding"
+          ]
+        },
+        {
+          "name": "Systems",
+          "entries": [
+            "error correction",
+            "surface code",
+            "fault tolerance",
+            "transpilation",
+            "hybrid",
+            "Qiskit",
+            "Cirq",
+            "annealing",
+            "benchmarking",
+            "resource estimation",
+            "logical qubits",
+            "decoder systems",
+            "cloud access"
+          ]
+        },
+        {
+          "name": "Quantum security",
+          "entries": [
+            "Shor impact",
+            "PQC migration",
+            "QKD",
+            "quantum random",
+            "harvest now",
+            "timeline risk",
+            "hybrid exchange"
+          ]
+        },
+        {
+          "name": "Unconventional",
+          "entries": [
+            "neuromorphic",
+            "analog",
+            "optical",
+            "DNA",
+            "reversible",
+            "in-memory",
+            "approximate",
+            "probabilistic",
+            "stochastic",
+            "memristor",
+            "thermodynamic",
+            "biological",
+            "membrane",
+            "reservoir"
+          ]
+        }
+      ]
+    }
+  ]
+}

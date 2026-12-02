@@ -1,0 +1,105 @@
+{
+  "tiers": [
+    "Every system",
+    "Growing systems",
+    "Planet scale",
+    "Specialist"
+  ],
+  "layers": [
+    {
+      "name": "Method",
+      "sections": [
+        "problem-solving-and-design-method",
+        "system-catalogue",
+        "problem-atlas"
+      ]
+    },
+    {
+      "name": "Purpose",
+      "sections": [
+        "product-business-and-economics",
+        "people-teams-and-leadership",
+        "law-ethics-and-governance"
+      ]
+    },
+    {
+      "name": "Experience",
+      "sections": [
+        "experience-and-interface-design",
+        "web-client-engineering",
+        "mobile-and-desktop-engineering",
+        "embedded-iot-and-robotics",
+        "graphics-media-games-and-simulation"
+      ]
+    },
+    {
+      "name": "Shape",
+      "sections": [
+        "code-and-design-craft",
+        "software-architecture",
+        "domain-and-data-modeling",
+        "apis-contracts-and-integration",
+        "application-building-blocks"
+      ]
+    },
+    {
+      "name": "Data",
+      "sections": [
+        "databases",
+        "storage-systems",
+        "caching",
+        "messaging-streams-and-workflows",
+        "data-engineering-and-analytics"
+      ]
+    },
+    {
+      "name": "Intelligence",
+      "sections": [
+        "search-and-recommendation",
+        "machine-learning-systems",
+        "llm-applications-and-agents"
+      ]
+    },
+    {
+      "name": "Distribution",
+      "sections": [
+        "distributed-systems",
+        "scalability-and-performance",
+        "reliability-and-resilience",
+        "networking"
+      ]
+    },
+    {
+      "name": "Operation",
+      "sections": [
+        "cloud-infrastructure-and-platform",
+        "delivery-and-release",
+        "observability-and-operations"
+      ]
+    },
+    {
+      "name": "Assurance",
+      "sections": [
+        "security",
+        "testing-and-correctness"
+      ]
+    },
+    {
+      "name": "Machine",
+      "sections": [
+        "concurrency-and-parallelism",
+        "languages-compilers-and-runtimes",
+        "operating-systems",
+        "computer-architecture-and-hardware"
+      ]
+    },
+    {
+      "name": "Bedrock",
+      "sections": [
+        "algorithms-and-data-structures",
+        "mathematics-and-theory",
+        "limits-open-problems-and-frontiers"
+      ]
+    }
+  ]
+}

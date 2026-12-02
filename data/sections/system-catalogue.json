@@ -1,0 +1,2040 @@
+{
+  "name": "System catalogue",
+  "about": "Every archetype of system, and the knowledge each one forces you to learn.",
+  "domains": [
+    {
+      "name": "Small and everyday systems",
+      "tier": 1,
+      "question": "What do most people actually build?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "pm",
+        "ba",
+        "designer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Content and presence",
+          "entries": [
+            "static site",
+            "blog",
+            "CMS",
+            "portfolio",
+            "documentation site",
+            "landing page",
+            "headless CMS",
+            "wiki",
+            "newsletter"
+          ]
+        },
+        {
+          "name": "Internal tools",
+          "entries": [
+            "admin panel",
+            "CRUD app",
+            "approval workflow",
+            "reporting dashboard",
+            "spreadsheet replacement",
+            "back office",
+            "inventory tracker",
+            "helpdesk"
+          ]
+        },
+        {
+          "name": "Developer artifacts",
+          "entries": [
+            "CLI tool",
+            "library",
+            "SDK",
+            "browser extension",
+            "editor plugin",
+            "linter",
+            "code generator",
+            "bot",
+            "cron job",
+            "script"
+          ]
+        },
+        {
+          "name": "Small products",
+          "entries": [
+            "todo",
+            "notes",
+            "booking",
+            "form builder",
+            "survey",
+            "expense tracker",
+            "link in bio",
+            "personal finance",
+            "habit tracker",
+            "recipe app"
+          ]
+        },
+        {
+          "name": "Single-machine systems",
+          "entries": [
+            "monolith plus SQLite",
+            "desktop app",
+            "local-first app",
+            "self-hosted service",
+            "home automation",
+            "game",
+            "batch ETL script"
+          ]
+        },
+        {
+          "name": "Automation",
+          "entries": [
+            "web scraper",
+            "scheduled report",
+            "webhook relay",
+            "file sync",
+            "email parser",
+            "data import/export",
+            "RPA",
+            "chat bot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic service designs",
+      "tier": 2,
+      "question": "Which designs teach one core idea each?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Identity of things",
+          "entries": [
+            "URL shortener",
+            "unique ID generator",
+            "pastebin",
+            "QR service",
+            "namespace service",
+            "feature flag service",
+            "config service",
+            "secrets service"
+          ]
+        },
+        {
+          "name": "Traffic control",
+          "entries": [
+            "rate limiter",
+            "API gateway",
+            "load balancer",
+            "CDN",
+            "reverse proxy",
+            "WAF",
+            "DNS server",
+            "service mesh",
+            "DDoS scrubber"
+          ]
+        },
+        {
+          "name": "Storage designs",
+          "entries": [
+            "key-value store",
+            "blob store",
+            "distributed file system",
+            "time-series database",
+            "document store",
+            "graph store",
+            "log store",
+            "metadata store",
+            "block store",
+            "vector database"
+          ]
+        },
+        {
+          "name": "Compute designs",
+          "entries": [
+            "job scheduler",
+            "distributed cron",
+            "task queue",
+            "serverless platform",
+            "container orchestrator",
+            "CI runner farm",
+            "code execution sandbox",
+            "online judge",
+            "build cache",
+            "notebook service"
+          ]
+        },
+        {
+          "name": "Messaging designs",
+          "entries": [
+            "pub/sub broker",
+            "message queue",
+            "event bus",
+            "webhook delivery",
+            "notification service",
+            "email platform",
+            "SMS gateway",
+            "push service",
+            "stream processor"
+          ]
+        },
+        {
+          "name": "Coordination designs",
+          "entries": [
+            "lock service",
+            "leader election service",
+            "service discovery",
+            "consensus log",
+            "lease manager",
+            "distributed counter",
+            "barrier",
+            "cluster membership"
+          ]
+        },
+        {
+          "name": "Read-heavy designs",
+          "entries": [
+            "news feed",
+            "timeline",
+            "leaderboard",
+            "autocomplete",
+            "trending topics",
+            "top-K",
+            "view counter",
+            "product page",
+            "search results"
+          ]
+        },
+        {
+          "name": "Write-heavy designs",
+          "entries": [
+            "metrics ingestion",
+            "click tracking",
+            "log pipeline",
+            "IoT telemetry",
+            "location updates",
+            "ad impressions",
+            "audit log",
+            "like counter"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Social and communication",
+      "tier": 2,
+      "question": "How do people talk to each other at scale?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "pm"
+      ],
+      "topics": [
+        {
+          "name": "Feeds",
+          "fields": [
+            "social",
+            "media"
+          ],
+          "entries": [
+            "fan-out on write",
+            "fan-out on read",
+            "hybrid fan-out",
+            "ranking",
+            "deduplication",
+            "pagination cursor",
+            "celebrity problem",
+            "feed cache",
+            "mixed content"
+          ]
+        },
+        {
+          "name": "Messaging",
+          "fields": [
+            "social",
+            "saas",
+            "telecom"
+          ],
+          "entries": [
+            "one-to-one chat",
+            "group chat",
+            "channels",
+            "presence",
+            "typing indicator",
+            "read receipts",
+            "offline delivery",
+            "multi-device sync",
+            "message ordering",
+            "end-to-end encryption",
+            "media messages",
+            "search in chat",
+            "retention"
+          ]
+        },
+        {
+          "name": "Real-time media",
+          "fields": [
+            "social",
+            "media",
+            "telecom",
+            "education",
+            "healthcare",
+            "saas"
+          ],
+          "entries": [
+            "voice call",
+            "video conference",
+            "SFU",
+            "MCU",
+            "live audio rooms",
+            "screen share",
+            "recording",
+            "transcription",
+            "noise suppression",
+            "simulcast"
+          ]
+        },
+        {
+          "name": "Social graph",
+          "fields": [
+            "social"
+          ],
+          "entries": [
+            "follow",
+            "friend",
+            "block",
+            "mute",
+            "mutuals",
+            "people you may know",
+            "graph partitioning",
+            "privacy filtering",
+            "degree of separation"
+          ]
+        },
+        {
+          "name": "User content",
+          "fields": [
+            "social",
+            "media",
+            "marketplace"
+          ],
+          "entries": [
+            "posts",
+            "comments threads",
+            "reactions",
+            "stories",
+            "polls",
+            "moderation",
+            "reports",
+            "spam detection",
+            "virality control",
+            "link preview"
+          ]
+        },
+        {
+          "name": "Email",
+          "fields": [
+            "saas",
+            "social",
+            "ads"
+          ],
+          "entries": [
+            "SMTP",
+            "IMAP",
+            "JMAP",
+            "MX",
+            "spam filtering",
+            "SPF/DKIM/DMARC",
+            "mailbox storage",
+            "threading",
+            "search",
+            "deliverability",
+            "bounce processing"
+          ]
+        },
+        {
+          "name": "Community",
+          "fields": [
+            "social",
+            "education",
+            "gaming",
+            "nonprofit"
+          ],
+          "entries": [
+            "forums",
+            "Q&A",
+            "voting",
+            "reputation",
+            "moderation queues",
+            "wikis",
+            "edit history",
+            "karma abuse",
+            "federation (ActivityPub, Matrix, AT Protocol)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Collaboration and productivity",
+      "tier": 2,
+      "question": "How do many people edit the same thing?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "pm"
+      ],
+      "fields": [
+        "saas"
+      ],
+      "topics": [
+        {
+          "name": "Documents",
+          "fields": [
+            "saas",
+            "education",
+            "legal"
+          ],
+          "entries": [
+            "collaborative text",
+            "operational transform",
+            "CRDT",
+            "cursors and presence",
+            "comments",
+            "suggestions",
+            "version history",
+            "offline merge",
+            "permissions",
+            "export"
+          ]
+        },
+        {
+          "name": "Spreadsheets",
+          "entries": [
+            "cell dependency graph",
+            "recalculation",
+            "formula engine",
+            "large grid virtualization",
+            "concurrent edit",
+            "pivot",
+            "import/export"
+          ]
+        },
+        {
+          "name": "Whiteboards and design tools",
+          "entries": [
+            "scene graph",
+            "canvas rendering",
+            "multiplayer cursors",
+            "vector editing",
+            "undo in shared state",
+            "snapping",
+            "asset library"
+          ]
+        },
+        {
+          "name": "Files",
+          "entries": [
+            "sync client",
+            "chunking",
+            "delta sync",
+            "conflict copies",
+            "dedup",
+            "sharing links",
+            "preview generation",
+            "versioning",
+            "selective sync",
+            "quota"
+          ]
+        },
+        {
+          "name": "Calendars",
+          "fields": [
+            "saas",
+            "hr"
+          ],
+          "entries": [
+            "recurrence rules",
+            "time zones",
+            "free/busy",
+            "invitations",
+            "reminders",
+            "conflict detection",
+            "CalDAV",
+            "resource booking"
+          ]
+        },
+        {
+          "name": "Project tools",
+          "entries": [
+            "issue tracker",
+            "workflow engine",
+            "custom fields",
+            "boards",
+            "automation rules",
+            "notifications",
+            "full text search",
+            "audit history"
+          ]
+        },
+        {
+          "name": "Source control hosting",
+          "fields": [
+            "devtools",
+            "saas"
+          ],
+          "entries": [
+            "git storage",
+            "pull requests",
+            "code search",
+            "diff",
+            "merge queue",
+            "permissions",
+            "webhooks",
+            "large files",
+            "CI integration"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Commerce and marketplaces",
+      "tier": 2,
+      "question": "How is something sold without overselling or losing money?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "pm",
+        "ba"
+      ],
+      "topics": [
+        {
+          "name": "Catalog",
+          "fields": [
+            "ecommerce",
+            "marketplace",
+            "travel"
+          ],
+          "entries": [
+            "product model",
+            "variants",
+            "attributes",
+            "taxonomy",
+            "search",
+            "facets",
+            "pricing",
+            "media",
+            "localization",
+            "bulk import",
+            "enrichment"
+          ]
+        },
+        {
+          "name": "Cart and checkout",
+          "fields": [
+            "ecommerce",
+            "marketplace",
+            "travel"
+          ],
+          "entries": [
+            "cart merge",
+            "reservation",
+            "price lock",
+            "tax",
+            "shipping quote",
+            "coupons",
+            "address validation",
+            "idempotent order",
+            "payment",
+            "abandonment"
+          ]
+        },
+        {
+          "name": "Inventory",
+          "fields": [
+            "ecommerce",
+            "marketplace",
+            "logistics",
+            "manufacturing"
+          ],
+          "entries": [
+            "stock ledger",
+            "reservations",
+            "oversell protection",
+            "multi-warehouse",
+            "safety stock",
+            "backorder",
+            "flash sale",
+            "reconciliation",
+            "lot and serial tracking"
+          ]
+        },
+        {
+          "name": "Order management",
+          "fields": [
+            "ecommerce",
+            "marketplace",
+            "logistics",
+            "mobility"
+          ],
+          "entries": [
+            "order state machine",
+            "saga",
+            "split shipment",
+            "returns",
+            "refunds",
+            "cancellations",
+            "invoices",
+            "fulfillment",
+            "notifications"
+          ]
+        },
+        {
+          "name": "Marketplace",
+          "fields": [
+            "marketplace",
+            "mobility",
+            "travel"
+          ],
+          "entries": [
+            "two-sided matching",
+            "seller onboarding",
+            "KYC",
+            "payouts",
+            "commissions",
+            "disputes",
+            "reviews",
+            "fraud",
+            "ranking",
+            "liquidity"
+          ]
+        },
+        {
+          "name": "Promotions",
+          "fields": [
+            "ecommerce",
+            "marketplace",
+            "travel",
+            "mobility",
+            "ads"
+          ],
+          "entries": [
+            "rules engine",
+            "stacking",
+            "eligibility",
+            "budget caps",
+            "referral",
+            "loyalty points",
+            "gift cards",
+            "coupon abuse"
+          ]
+        },
+        {
+          "name": "Auctions and tickets",
+          "fields": [
+            "marketplace",
+            "ecommerce",
+            "travel",
+            "media"
+          ],
+          "entries": [
+            "bidding",
+            "proxy bids",
+            "sniping",
+            "seat maps",
+            "seat hold",
+            "waiting room",
+            "fairness queue",
+            "bots",
+            "dynamic pricing"
+          ]
+        },
+        {
+          "name": "Booking",
+          "fields": [
+            "travel",
+            "healthcare",
+            "marketplace",
+            "mobility"
+          ],
+          "entries": [
+            "hotel availability",
+            "calendar overlap",
+            "overbooking",
+            "flight search",
+            "fare rules",
+            "cancellation policy",
+            "channel manager",
+            "GDS"
+          ]
+        },
+        {
+          "name": "Logistics",
+          "fields": [
+            "logistics",
+            "ecommerce",
+            "mobility",
+            "manufacturing"
+          ],
+          "entries": [
+            "warehouse management",
+            "routing",
+            "last mile",
+            "tracking",
+            "carriers",
+            "labels",
+            "delivery slot",
+            "dispatch",
+            "proof of delivery",
+            "returns flow"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Finance and payments",
+      "tier": 2,
+      "question": "How does money move correctly, exactly, and provably?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "pm",
+        "ba"
+      ],
+      "topics": [
+        {
+          "name": "Ledgers",
+          "fields": [
+            "banking",
+            "payments",
+            "trading",
+            "crypto",
+            "insurance",
+            "marketplace",
+            "ecommerce"
+          ],
+          "entries": [
+            "double entry",
+            "chart of accounts",
+            "immutability",
+            "journals",
+            "balances",
+            "reconciliation",
+            "holds",
+            "multi-currency",
+            "rounding",
+            "audit",
+            "closing periods"
+          ]
+        },
+        {
+          "name": "Payments",
+          "fields": [
+            "payments",
+            "banking",
+            "ecommerce",
+            "marketplace",
+            "mobility",
+            "travel"
+          ],
+          "entries": [
+            "authorization",
+            "capture",
+            "void",
+            "refund",
+            "chargeback",
+            "tokenization",
+            "3-D Secure",
+            "PSP routing",
+            "retries",
+            "idempotency keys",
+            "settlement",
+            "payouts",
+            "ACH",
+            "SEPA",
+            "SWIFT",
+            "ISO 8583",
+            "ISO 20022",
+            "RTP",
+            "wallets",
+            "QR payments"
+          ]
+        },
+        {
+          "name": "Billing",
+          "fields": [
+            "saas",
+            "payments",
+            "telecom",
+            "energy",
+            "devtools",
+            "ai"
+          ],
+          "entries": [
+            "subscriptions",
+            "proration",
+            "metering",
+            "invoicing",
+            "dunning",
+            "tax",
+            "revenue recognition",
+            "credits",
+            "usage aggregation",
+            "price versioning"
+          ]
+        },
+        {
+          "name": "Banking",
+          "fields": [
+            "banking"
+          ],
+          "entries": [
+            "core banking",
+            "accounts",
+            "interest",
+            "loans",
+            "KYC",
+            "AML",
+            "sanctions screening",
+            "statements",
+            "overdraft",
+            "open banking"
+          ]
+        },
+        {
+          "name": "Trading",
+          "fields": [
+            "trading",
+            "crypto"
+          ],
+          "entries": [
+            "order book",
+            "matching engine",
+            "market data feed",
+            "FIX",
+            "risk checks",
+            "low latency",
+            "sequencing",
+            "clearing",
+            "settlement",
+            "market surveillance",
+            "backtesting",
+            "smart order routing"
+          ]
+        },
+        {
+          "name": "Risk and fraud",
+          "fields": [
+            "banking",
+            "payments",
+            "insurance",
+            "ecommerce",
+            "marketplace",
+            "trading",
+            "crypto",
+            "ads",
+            "mobility"
+          ],
+          "entries": [
+            "rules",
+            "scoring",
+            "device fingerprint",
+            "velocity checks",
+            "graph analysis",
+            "case management",
+            "feedback loops",
+            "explainability",
+            "chargeback modeling"
+          ]
+        },
+        {
+          "name": "Insurance and lending",
+          "fields": [
+            "insurance",
+            "banking"
+          ],
+          "entries": [
+            "underwriting",
+            "policy admin",
+            "claims",
+            "actuarial models",
+            "credit scoring",
+            "collections",
+            "amortization",
+            "document handling"
+          ]
+        },
+        {
+          "name": "Crypto",
+          "fields": [
+            "crypto"
+          ],
+          "entries": [
+            "wallets",
+            "custody",
+            "exchange",
+            "smart contracts",
+            "bridges",
+            "staking",
+            "indexers",
+            "gas",
+            "key ceremony",
+            "MEV",
+            "stablecoins",
+            "rollups"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Location and mobility",
+      "tier": 2,
+      "question": "What changes when the data has coordinates and moves?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "pm"
+      ],
+      "topics": [
+        {
+          "name": "Maps",
+          "fields": [
+            "mobility",
+            "logistics",
+            "travel",
+            "automotive"
+          ],
+          "entries": [
+            "tiles",
+            "vector tiles",
+            "projections",
+            "geocoding",
+            "reverse geocoding",
+            "places search",
+            "offline maps",
+            "style rendering",
+            "map data updates"
+          ]
+        },
+        {
+          "name": "Routing",
+          "fields": [
+            "mobility",
+            "logistics",
+            "automotive",
+            "travel"
+          ],
+          "entries": [
+            "shortest path",
+            "contraction hierarchies",
+            "A*",
+            "traffic prediction",
+            "ETA",
+            "isochrones",
+            "multi-modal",
+            "turn costs",
+            "vehicle routing problem"
+          ]
+        },
+        {
+          "name": "Ride hailing and delivery",
+          "fields": [
+            "mobility",
+            "logistics"
+          ],
+          "entries": [
+            "matching",
+            "dispatch",
+            "surge pricing",
+            "location ingestion",
+            "geofencing",
+            "trip state machine",
+            "batching",
+            "driver incentives",
+            "fraud"
+          ]
+        },
+        {
+          "name": "Proximity",
+          "fields": [
+            "mobility",
+            "social",
+            "marketplace",
+            "travel"
+          ],
+          "entries": [
+            "geohash",
+            "quadtree",
+            "S2",
+            "H3",
+            "R-tree",
+            "kNN search",
+            "moving objects",
+            "nearby friends",
+            "density hot spots"
+          ]
+        },
+        {
+          "name": "Fleet and tracking",
+          "fields": [
+            "mobility",
+            "logistics",
+            "automotive",
+            "iot"
+          ],
+          "entries": [
+            "GPS noise",
+            "map matching",
+            "Kalman filter",
+            "telematics",
+            "trip segmentation",
+            "battery budget",
+            "offline buffers",
+            "geofence events"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Media and entertainment",
+      "tier": 2,
+      "question": "How is heavy content made, moved, and played?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "pm"
+      ],
+      "topics": [
+        {
+          "name": "Video on demand",
+          "fields": [
+            "media",
+            "education"
+          ],
+          "entries": [
+            "upload",
+            "transcoding ladder",
+            "HLS",
+            "DASH",
+            "ABR",
+            "DRM",
+            "CDN",
+            "thumbnails",
+            "subtitles",
+            "resume",
+            "watch history",
+            "per-title encoding",
+            "quality of experience"
+          ]
+        },
+        {
+          "name": "Live streaming",
+          "fields": [
+            "media",
+            "gaming",
+            "education",
+            "social"
+          ],
+          "entries": [
+            "ingest",
+            "RTMP",
+            "SRT",
+            "WebRTC",
+            "LL-HLS",
+            "chat",
+            "DVR",
+            "latency tiers",
+            "ad insertion",
+            "failover ingest",
+            "simulcast",
+            "moderation"
+          ]
+        },
+        {
+          "name": "Music and podcasts",
+          "fields": [
+            "media"
+          ],
+          "entries": [
+            "catalog",
+            "rights",
+            "gapless playback",
+            "offline DRM",
+            "playlists",
+            "recommendation",
+            "royalty accounting",
+            "RSS",
+            "audio fingerprinting"
+          ]
+        },
+        {
+          "name": "Images",
+          "fields": [
+            "social",
+            "media",
+            "ecommerce"
+          ],
+          "entries": [
+            "upload",
+            "resize",
+            "formats (JPEG, WebP, AVIF)",
+            "EXIF",
+            "CDN transforms",
+            "dedup",
+            "perceptual hash",
+            "face detection",
+            "albums",
+            "lazy load",
+            "placeholders"
+          ]
+        },
+        {
+          "name": "Games",
+          "fields": [
+            "gaming"
+          ],
+          "entries": [
+            "matchmaking",
+            "game server",
+            "lag compensation",
+            "client prediction",
+            "rollback netcode",
+            "inventory",
+            "economy",
+            "anti-cheat",
+            "leaderboards",
+            "live ops",
+            "persistence",
+            "sharded worlds"
+          ]
+        },
+        {
+          "name": "Publishing and news",
+          "fields": [
+            "media"
+          ],
+          "entries": [
+            "editorial workflow",
+            "paywall",
+            "personalization",
+            "breaking news spike",
+            "archive",
+            "syndication",
+            "comments",
+            "AMP-like caching"
+          ]
+        },
+        {
+          "name": "Ads",
+          "fields": [
+            "ads",
+            "media",
+            "social",
+            "search"
+          ],
+          "entries": [
+            "targeting",
+            "auction",
+            "real-time bidding",
+            "pacing",
+            "frequency cap",
+            "attribution",
+            "click fraud",
+            "brand safety",
+            "reporting",
+            "privacy constraints",
+            "creative serving"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Planet-scale systems",
+      "tier": 3,
+      "question": "What does it take to build Google?",
+      "level": "senior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Web search",
+          "fields": [
+            "search",
+            "ads"
+          ],
+          "entries": [
+            "crawler",
+            "frontier",
+            "politeness",
+            "dedup",
+            "parsing",
+            "inverted index",
+            "index serving",
+            "ranking",
+            "query understanding",
+            "freshness",
+            "spam",
+            "snippet",
+            "knowledge graph",
+            "caching",
+            "federation"
+          ]
+        },
+        {
+          "name": "Video platform",
+          "fields": [
+            "media",
+            "social"
+          ],
+          "entries": [
+            "upload pipeline",
+            "transcoding fleet",
+            "storage tiers",
+            "recommendation",
+            "view counting",
+            "copyright matching",
+            "monetization",
+            "global CDN",
+            "comments",
+            "live"
+          ]
+        },
+        {
+          "name": "Cloud provider",
+          "fields": [
+            "devtools",
+            "ai"
+          ],
+          "entries": [
+            "control plane",
+            "data plane",
+            "regions and zones",
+            "hypervisor",
+            "virtual network",
+            "block storage",
+            "object storage",
+            "IAM",
+            "metering",
+            "billing",
+            "quota",
+            "placement",
+            "hardware lifecycle",
+            "multi-tenancy"
+          ]
+        },
+        {
+          "name": "Global social network",
+          "fields": [
+            "social"
+          ],
+          "entries": [
+            "social graph store",
+            "feed",
+            "photo storage",
+            "edge network",
+            "privacy checks",
+            "messaging",
+            "ads",
+            "cache coherence across regions",
+            "moderation at scale"
+          ]
+        },
+        {
+          "name": "Global marketplace",
+          "fields": [
+            "marketplace",
+            "ecommerce"
+          ],
+          "entries": [
+            "search",
+            "recommendation",
+            "inventory",
+            "order pipeline",
+            "payments",
+            "logistics",
+            "seller platform",
+            "peak events",
+            "cell architecture"
+          ]
+        },
+        {
+          "name": "Global maps",
+          "fields": [
+            "mobility",
+            "logistics"
+          ],
+          "entries": [
+            "imagery pipeline",
+            "street data",
+            "tile serving",
+            "routing",
+            "traffic",
+            "places",
+            "contribution moderation",
+            "offline"
+          ]
+        },
+        {
+          "name": "Global mail and docs",
+          "fields": [
+            "saas"
+          ],
+          "entries": [
+            "mailbox storage",
+            "collaborative editing",
+            "search",
+            "spam",
+            "abuse",
+            "per-user sharding",
+            "data residency",
+            "account migration"
+          ]
+        },
+        {
+          "name": "AI platform",
+          "fields": [
+            "ai"
+          ],
+          "entries": [
+            "training cluster",
+            "inference fleet",
+            "model gateway",
+            "safety",
+            "data pipeline",
+            "GPU scheduling",
+            "KV cache tiering",
+            "evaluation",
+            "usage metering",
+            "rate limits"
+          ]
+        },
+        {
+          "name": "Global identity",
+          "entries": [
+            "accounts",
+            "SSO",
+            "risk-based auth",
+            "recovery",
+            "device trust",
+            "federation",
+            "consent",
+            "abuse",
+            "session fabric"
+          ]
+        },
+        {
+          "name": "Operating system and browser vendors",
+          "fields": [
+            "devtools"
+          ],
+          "entries": [
+            "update rollout",
+            "telemetry",
+            "compatibility",
+            "app store",
+            "crash reporting",
+            "sandboxing",
+            "extension ecosystem",
+            "staged release"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Landmark systems to study",
+      "tier": 3,
+      "question": "Which real designs should I know by heart?",
+      "level": "senior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Google lineage",
+          "entries": [
+            "GFS",
+            "Colossus",
+            "MapReduce",
+            "Bigtable",
+            "Chubby",
+            "Spanner",
+            "TrueTime",
+            "F1",
+            "Megastore",
+            "Percolator",
+            "Dremel",
+            "Borg",
+            "Omega",
+            "Zanzibar",
+            "Maglev",
+            "Andromeda",
+            "Jupiter",
+            "B4",
+            "Monarch",
+            "Dapper",
+            "Pregel",
+            "MillWheel",
+            "Dataflow",
+            "Piper",
+            "Blaze",
+            "Napa",
+            "Mesa",
+            "Photon"
+          ]
+        },
+        {
+          "name": "Amazon lineage",
+          "entries": [
+            "Dynamo",
+            "DynamoDB",
+            "S3",
+            "Aurora",
+            "Nitro",
+            "Firecracker",
+            "Physalia",
+            "Lambda",
+            "SQS",
+            "Kinesis",
+            "shuffle sharding",
+            "cell-based architecture",
+            "MemoryDB",
+            "Elastic Fabric Adapter",
+            "ShardStore"
+          ]
+        },
+        {
+          "name": "Meta lineage",
+          "entries": [
+            "TAO",
+            "Memcache at scale",
+            "Haystack",
+            "f4",
+            "Tectonic",
+            "Scuba",
+            "Gorilla",
+            "Cassandra",
+            "RocksDB",
+            "Presto",
+            "Scribe",
+            "Twine",
+            "Delos",
+            "ZippyDB",
+            "Katran",
+            "XFaaS",
+            "FOQS"
+          ]
+        },
+        {
+          "name": "Microsoft lineage",
+          "entries": [
+            "Azure Storage",
+            "Cosmos DB",
+            "Service Fabric",
+            "Orleans",
+            "Dryad",
+            "FaRM",
+            "Azure SQL Hyperscale",
+            "Socrates",
+            "TLA+ at Azure",
+            "Catapult"
+          ]
+        },
+        {
+          "name": "Open source pillars",
+          "entries": [
+            "Linux",
+            "PostgreSQL",
+            "MySQL InnoDB",
+            "SQLite",
+            "Redis",
+            "Kafka",
+            "ZooKeeper",
+            "etcd",
+            "Kubernetes",
+            "Nginx",
+            "Envoy",
+            "HAProxy",
+            "Elasticsearch",
+            "Lucene",
+            "Spark",
+            "Flink",
+            "Hadoop",
+            "Git",
+            "LLVM",
+            "Chromium",
+            "Ceph",
+            "ClickHouse",
+            "DuckDB",
+            "Cassandra",
+            "CockroachDB",
+            "TiDB",
+            "FoundationDB",
+            "Vitess",
+            "NATS",
+            "Pulsar",
+            "Temporal",
+            "Prometheus"
+          ]
+        },
+        {
+          "name": "Other landmark designs",
+          "entries": [
+            "LinkedIn Kafka and Samza",
+            "Twitter timeline",
+            "Netflix Chaos and Open Connect",
+            "Uber Ringpop, Schemaless, H3",
+            "WhatsApp on Erlang",
+            "Discord on Elixir and Scylla",
+            "Figma multiplayer",
+            "Dropbox Magic Pocket",
+            "Slack",
+            "Stripe idempotency",
+            "Cloudflare Workers",
+            "Akamai",
+            "BitTorrent",
+            "Bitcoin",
+            "Tor",
+            "Plan 9",
+            "Multics",
+            "Erlang/OTP",
+            "Tandem NonStop",
+            "LMAX Disruptor",
+            "TigerBeetle",
+            "Calvin",
+            "H-Store",
+            "C-Store",
+            "Raft",
+            "Viewstamped Replication"
+          ]
+        },
+        {
+          "name": "Essential papers",
+          "entries": [
+            "End-to-end arguments",
+            "Time, Clocks, and Ordering",
+            "Byzantine Generals",
+            "FLP",
+            "CAP proof",
+            "Paxos Made Simple",
+            "In Search of an Understandable Consensus Algorithm",
+            "Chain Replication",
+            "ARIES",
+            "Access Path Selection (System R)",
+            "LSM-tree",
+            "Hints for Computer System Design",
+            "The Tail at Scale",
+            "On Designing and Deploying Internet-Scale Services",
+            "A Note on Distributed Computing",
+            "Out of the Tar Pit",
+            "On the Criteria for Decomposing Systems",
+            "No Silver Bullet",
+            "Life beyond Distributed Transactions",
+            "What Every Programmer Should Know About Memory",
+            "Attention Is All You Need",
+            "Metastable Failures",
+            "Harvest, Yield",
+            "Crash-Only Software",
+            "Simple Testing Can Prevent Most Critical Failures",
+            "Scalability! But at what COST?",
+            "Reflections on Trusting Trust"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Industry verticals",
+      "tier": 4,
+      "question": "Which domains carry rules of their own?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "analyst",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba",
+        "designer",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Healthcare",
+          "fields": [
+            "healthcare"
+          ],
+          "entries": [
+            "EHR",
+            "HL7 v2",
+            "FHIR",
+            "DICOM",
+            "consent",
+            "HIPAA",
+            "clinical decision support",
+            "telemedicine",
+            "medical devices",
+            "pharmacy",
+            "claims",
+            "terminologies (ICD, SNOMED, LOINC)"
+          ]
+        },
+        {
+          "name": "Government and civic",
+          "fields": [
+            "government"
+          ],
+          "entries": [
+            "digital identity",
+            "tax",
+            "benefits",
+            "voting",
+            "land registry",
+            "court",
+            "census",
+            "public records",
+            "procurement",
+            "accessibility mandates"
+          ]
+        },
+        {
+          "name": "Education",
+          "fields": [
+            "education"
+          ],
+          "entries": [
+            "LMS",
+            "assessment",
+            "proctoring",
+            "SCORM/LTI",
+            "adaptive learning",
+            "grading",
+            "MOOC",
+            "student records",
+            "plagiarism detection"
+          ]
+        },
+        {
+          "name": "Manufacturing and industrial",
+          "fields": [
+            "manufacturing"
+          ],
+          "entries": [
+            "MES",
+            "PLM",
+            "SCADA",
+            "OPC UA",
+            "digital twin",
+            "PLC",
+            "quality control",
+            "predictive maintenance",
+            "industrial safety",
+            "IEC 62443",
+            "ERP"
+          ]
+        },
+        {
+          "name": "Energy and utilities",
+          "fields": [
+            "energy"
+          ],
+          "entries": [
+            "smart metering",
+            "grid management",
+            "demand response",
+            "SCADA",
+            "outage management",
+            "energy trading",
+            "EV charging (OCPP)",
+            "renewables forecasting"
+          ]
+        },
+        {
+          "name": "Automotive",
+          "fields": [
+            "automotive"
+          ],
+          "entries": [
+            "AUTOSAR",
+            "CAN",
+            "ADAS",
+            "autonomous driving stack",
+            "OTA",
+            "ISO 26262",
+            "V2X",
+            "infotainment",
+            "functional safety",
+            "SOTIF"
+          ]
+        },
+        {
+          "name": "Aerospace and defense",
+          "fields": [
+            "aerospace"
+          ],
+          "entries": [
+            "DO-178C",
+            "avionics",
+            "ARINC",
+            "satellite",
+            "ground station",
+            "telemetry",
+            "radiation tolerance",
+            "ATC",
+            "mission planning",
+            "air-gapped systems"
+          ]
+        },
+        {
+          "name": "Telecom",
+          "fields": [
+            "telecom"
+          ],
+          "entries": [
+            "5G core",
+            "RAN",
+            "SS7",
+            "SIP",
+            "IMS",
+            "OSS/BSS",
+            "charging",
+            "SMSC",
+            "number portability",
+            "eSIM",
+            "CDR processing",
+            "network slicing"
+          ]
+        },
+        {
+          "name": "Retail and hospitality",
+          "fields": [
+            "ecommerce",
+            "travel"
+          ],
+          "entries": [
+            "POS",
+            "offline transactions",
+            "loyalty",
+            "kitchen display",
+            "reservations",
+            "property management",
+            "electronic shelf labels",
+            "omnichannel"
+          ]
+        },
+        {
+          "name": "Agriculture, climate, science",
+          "fields": [
+            "science"
+          ],
+          "entries": [
+            "sensor networks",
+            "remote sensing",
+            "GIS",
+            "weather models",
+            "HPC",
+            "lab systems (LIMS)",
+            "genomics pipelines",
+            "simulation",
+            "reproducibility"
+          ]
+        },
+        {
+          "name": "Legal and real estate",
+          "fields": [
+            "legal"
+          ],
+          "entries": [
+            "contract management",
+            "e-signature",
+            "e-discovery",
+            "listing syndication",
+            "document assembly",
+            "evidence chain",
+            "retention"
+          ]
+        },
+        {
+          "name": "HR and enterprise",
+          "fields": [
+            "hr"
+          ],
+          "entries": [
+            "payroll",
+            "ATS",
+            "ERP",
+            "CRM",
+            "procurement",
+            "identity lifecycle",
+            "time tracking",
+            "compliance training",
+            "expense",
+            "master data"
+          ]
+        },
+        {
+          "name": "Media rights and creative",
+          "fields": [
+            "media",
+            "gaming"
+          ],
+          "entries": [
+            "DAM",
+            "rights management",
+            "rendering farm",
+            "editing pipelines",
+            "royalty",
+            "watermarking",
+            "color pipeline"
+          ]
+        },
+        {
+          "name": "Nonprofit and humanitarian",
+          "fields": [
+            "nonprofit"
+          ],
+          "entries": [
+            "donation",
+            "low connectivity",
+            "offline-first",
+            "data protection of vulnerable people",
+            "field data collection",
+            "multilingual",
+            "SMS/USSD"
+          ]
+        },
+        {
+          "name": "Security industry",
+          "fields": [
+            "cybersecurity"
+          ],
+          "entries": [
+            "SIEM",
+            "SOAR",
+            "EDR",
+            "threat intel",
+            "PAM",
+            "vulnerability management",
+            "forensics",
+            "deception",
+            "DLP",
+            "CASB"
+          ]
+        }
+      ]
+    }
+  ]
+}

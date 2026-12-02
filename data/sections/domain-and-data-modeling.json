@@ -1,0 +1,583 @@
+{
+  "name": "Domain and data modeling",
+  "about": "Getting the nouns, verbs, and rules right.",
+  "domains": [
+    {
+      "name": "Domain-driven design",
+      "tier": 1,
+      "question": "How does software speak the language of the business?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "ba"
+      ],
+      "topics": [
+        {
+          "name": "Strategic",
+          "entries": [
+            "subdomains (core, supporting, generic)",
+            "bounded context",
+            "ubiquitous language",
+            "context map",
+            "partnership",
+            "customer-supplier",
+            "conformist",
+            "anti-corruption layer",
+            "open host",
+            "published language",
+            "shared kernel",
+            "separate ways",
+            "big ball of mud"
+          ]
+        },
+        {
+          "name": "Tactical",
+          "entries": [
+            "entity",
+            "value object",
+            "aggregate",
+            "aggregate root",
+            "domain event",
+            "domain service",
+            "application service",
+            "repository",
+            "factory",
+            "module",
+            "policy",
+            "specification",
+            "invariants"
+          ]
+        },
+        {
+          "name": "Discovery",
+          "entries": [
+            "event storming (big picture, process, design)",
+            "domain storytelling",
+            "example mapping",
+            "event modeling",
+            "context mapping",
+            "bounded context canvas",
+            "knowledge crunching",
+            "Wardley map"
+          ]
+        },
+        {
+          "name": "Aggregate design",
+          "entries": [
+            "consistency boundary",
+            "small aggregates",
+            "reference by ID",
+            "eventual consistency between",
+            "invariants",
+            "concurrency",
+            "lifecycle",
+            "size trade-off"
+          ]
+        },
+        {
+          "name": "Rules and process",
+          "entries": [
+            "business rules engine",
+            "decision table",
+            "DMN",
+            "BPMN",
+            "saga",
+            "process manager",
+            "workflow",
+            "temporal policy",
+            "state machine",
+            "approval chain",
+            "calculation engine"
+          ]
+        },
+        {
+          "name": "Supple design",
+          "entries": [
+            "intention-revealing interfaces",
+            "side-effect-free functions",
+            "assertions",
+            "conceptual contours",
+            "standalone classes",
+            "closure of operations",
+            "declarative design"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relational modeling",
+      "tier": 1,
+      "question": "How do tables tell the truth?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "data",
+        "analyst",
+        "dba",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "ba"
+      ],
+      "topics": [
+        {
+          "name": "Foundations",
+          "entries": [
+            "relation",
+            "tuple",
+            "keys",
+            "functional dependency",
+            "relational algebra",
+            "relational calculus",
+            "closure",
+            "candidate key",
+            "referential integrity",
+            "null semantics",
+            "three-valued logic"
+          ]
+        },
+        {
+          "name": "Normalization",
+          "entries": [
+            "1NF",
+            "2NF",
+            "3NF",
+            "BCNF",
+            "4NF",
+            "5NF",
+            "6NF",
+            "DKNF",
+            "denormalization",
+            "redundancy trade-offs",
+            "update anomalies"
+          ]
+        },
+        {
+          "name": "Keys",
+          "entries": [
+            "surrogate",
+            "natural",
+            "composite",
+            "UUID",
+            "sequence",
+            "business key",
+            "foreign key",
+            "unique",
+            "partial unique",
+            "exclusion constraint",
+            "key migration"
+          ]
+        },
+        {
+          "name": "Constraints",
+          "entries": [
+            "not null",
+            "check",
+            "foreign key",
+            "cascade",
+            "deferrable",
+            "triggers",
+            "domain types",
+            "generated columns",
+            "assertion in database versus application"
+          ]
+        },
+        {
+          "name": "Common structures",
+          "entries": [
+            "many-to-many",
+            "self-reference",
+            "polymorphic association",
+            "inheritance mapping (single table, class table, concrete table)",
+            "EAV",
+            "closure table",
+            "adjacency list",
+            "nested set",
+            "materialized path",
+            "tags",
+            "settings",
+            "attachments"
+          ]
+        },
+        {
+          "name": "Time in data",
+          "entries": [
+            "valid time",
+            "transaction time",
+            "bitemporal",
+            "effective dating",
+            "history table",
+            "slowly changing dimensions (types 0 to 7)",
+            "audit columns",
+            "temporal tables",
+            "as-of query",
+            "period overlap"
+          ]
+        },
+        {
+          "name": "State and lifecycle",
+          "entries": [
+            "status column",
+            "state transition table",
+            "soft delete",
+            "archive",
+            "versioning",
+            "event log",
+            "draft versus published",
+            "tombstone",
+            "legal hold"
+          ]
+        },
+        {
+          "name": "Money, quantity, units",
+          "entries": [
+            "decimal",
+            "minor units",
+            "currency",
+            "exchange rate",
+            "unit of measure",
+            "rounding policy",
+            "allocation",
+            "tax rules",
+            "ledger entries"
+          ]
+        },
+        {
+          "name": "Identity and people",
+          "entries": [
+            "names",
+            "addresses",
+            "contact points",
+            "party model",
+            "roles",
+            "organizations",
+            "household",
+            "merge and split",
+            "duplicates",
+            "external identifiers"
+          ]
+        },
+        {
+          "name": "Permission modeling",
+          "entries": [
+            "ACL",
+            "RBAC tables",
+            "ABAC attributes",
+            "ReBAC tuples",
+            "ownership",
+            "sharing",
+            "hierarchy",
+            "delegation",
+            "inherited access"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Non-relational modeling",
+      "tier": 2,
+      "question": "How do I model when joins are gone?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "fullstack",
+        "data",
+        "dba",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Document",
+          "entries": [
+            "embedding versus referencing",
+            "one-to-few",
+            "one-to-many",
+            "one-to-squillions",
+            "schema versioning",
+            "polymorphic",
+            "bucket",
+            "outlier",
+            "computed",
+            "subset",
+            "extended reference",
+            "tree patterns"
+          ]
+        },
+        {
+          "name": "Key-value",
+          "entries": [
+            "key design",
+            "composite key",
+            "prefix",
+            "secondary index emulation",
+            "TTL",
+            "serialization",
+            "large values",
+            "namespacing"
+          ]
+        },
+        {
+          "name": "Wide column",
+          "entries": [
+            "partition key",
+            "clustering key",
+            "query-first",
+            "wide rows",
+            "bucketing",
+            "time bucket",
+            "tombstones",
+            "materialized view",
+            "denormalized tables",
+            "static columns"
+          ]
+        },
+        {
+          "name": "Single-table design",
+          "entries": [
+            "access patterns",
+            "overloaded keys",
+            "GSI",
+            "sparse index",
+            "adjacency list",
+            "write sharding",
+            "item collections",
+            "transactions"
+          ]
+        },
+        {
+          "name": "Graph",
+          "entries": [
+            "property graph",
+            "RDF",
+            "nodes",
+            "edges",
+            "supernodes",
+            "traversal",
+            "schema",
+            "hyperedge",
+            "ontology",
+            "reification",
+            "knowledge graph",
+            "temporal graph"
+          ]
+        },
+        {
+          "name": "Time series",
+          "entries": [
+            "metric",
+            "tags",
+            "cardinality",
+            "bucket",
+            "rollup",
+            "retention",
+            "downsampling",
+            "gap filling",
+            "out of order",
+            "histogram type"
+          ]
+        },
+        {
+          "name": "Search documents",
+          "entries": [
+            "analyzer",
+            "mapping",
+            "nested",
+            "parent-child",
+            "denormalization",
+            "keyword versus text",
+            "multi-field",
+            "boosting",
+            "synonyms",
+            "reindex alias"
+          ]
+        },
+        {
+          "name": "Vector",
+          "entries": [
+            "embedding dimension",
+            "chunk",
+            "metadata filter",
+            "namespace",
+            "hybrid keys",
+            "versioned embeddings",
+            "quantization",
+            "multi-vector"
+          ]
+        },
+        {
+          "name": "Spatial and spatio-temporal",
+          "entries": [
+            "geometry types",
+            "SRID",
+            "spatial index",
+            "trajectory",
+            "raster",
+            "tiles",
+            "topology",
+            "space partitioning",
+            "moving object"
+          ]
+        },
+        {
+          "name": "Event and log",
+          "entries": [
+            "event schema",
+            "envelope",
+            "correlation",
+            "causation",
+            "versioning",
+            "upcasting",
+            "snapshot",
+            "stream identity",
+            "compaction key",
+            "partition key"
+          ]
+        },
+        {
+          "name": "Analytical modeling",
+          "entries": [
+            "star",
+            "snowflake",
+            "fact table",
+            "grain",
+            "dimension",
+            "conformed dimension",
+            "factless fact",
+            "bridge",
+            "data vault",
+            "one big table",
+            "cube",
+            "activity schema",
+            "semantic layer"
+          ]
+        },
+        {
+          "name": "Semi-structured",
+          "entries": [
+            "JSON schema",
+            "Avro",
+            "Protobuf",
+            "XML schema",
+            "nested columnar",
+            "variant types",
+            "schema on read",
+            "schema inference",
+            "evolution rules"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Knowledge and semantics",
+      "tier": 2,
+      "question": "How does meaning survive across systems?",
+      "level": "senior",
+      "roles": [
+        "data",
+        "ai",
+        "research",
+        "enterprise",
+        "ba"
+      ],
+      "topics": [
+        {
+          "name": "Ontologies",
+          "entries": [
+            "RDF",
+            "RDFS",
+            "OWL",
+            "SKOS",
+            "SHACL",
+            "SPARQL",
+            "linked data",
+            "schema.org",
+            "description logic",
+            "reasoning",
+            "triple store"
+          ]
+        },
+        {
+          "name": "Taxonomies",
+          "entries": [
+            "controlled vocabulary",
+            "facets",
+            "thesaurus",
+            "classification",
+            "tagging",
+            "folksonomy",
+            "hierarchy governance",
+            "crosswalk"
+          ]
+        },
+        {
+          "name": "Identity resolution",
+          "entries": [
+            "entity resolution",
+            "blocking",
+            "matching",
+            "probabilistic linkage",
+            "survivorship",
+            "merge history",
+            "identifiers (DOI, ORCID, GTIN, LEI, ISIN)",
+            "golden record"
+          ]
+        },
+        {
+          "name": "Data contracts",
+          "entries": [
+            "schema",
+            "semantics",
+            "SLA",
+            "ownership",
+            "quality rules",
+            "versioning",
+            "enforcement",
+            "producer tests",
+            "change notice"
+          ]
+        },
+        {
+          "name": "Standards by industry",
+          "entries": [
+            "FHIR",
+            "FIX",
+            "ISO 20022",
+            "EDIFACT",
+            "X12",
+            "GTFS",
+            "NIEM",
+            "OpenTravel",
+            "GS1",
+            "iCalendar",
+            "vCard",
+            "XBRL",
+            "HL7",
+            "CityGML"
+          ]
+        },
+        {
+          "name": "Rules representation",
+          "entries": [
+            "production rules",
+            "decision trees",
+            "decision tables",
+            "Datalog",
+            "policy languages (Rego, Cedar)",
+            "constraint models",
+            "temporal logic",
+            "legal rules as code"
+          ]
+        }
+      ]
+    }
+  ]
+}

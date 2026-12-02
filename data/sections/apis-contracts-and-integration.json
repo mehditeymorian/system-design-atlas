@@ -1,0 +1,562 @@
+{
+  "name": "APIs, contracts and integration",
+  "about": "How separate things agree.",
+  "domains": [
+    {
+      "name": "API design",
+      "tier": 1,
+      "question": "What makes an interface a joy and not a trap?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Styles",
+          "entries": [
+            "REST",
+            "RPC",
+            "gRPC",
+            "GraphQL",
+            "SOAP",
+            "OData",
+            "JSON-RPC",
+            "tRPC",
+            "webhooks",
+            "WebSocket",
+            "SSE",
+            "AsyncAPI",
+            "hypermedia",
+            "file exchange",
+            "batch API",
+            "streaming API",
+            "MCP"
+          ]
+        },
+        {
+          "name": "REST design",
+          "entries": [
+            "resources",
+            "URI design",
+            "methods",
+            "status codes",
+            "idempotency",
+            "safe methods",
+            "content negotiation",
+            "HATEOAS",
+            "Richardson maturity",
+            "partial response",
+            "PATCH (merge, JSON patch)",
+            "conditional requests",
+            "ETag",
+            "long-running operations",
+            "bulk"
+          ]
+        },
+        {
+          "name": "GraphQL design",
+          "entries": [
+            "schema",
+            "resolvers",
+            "DataLoader",
+            "N+1",
+            "depth and cost limits",
+            "persisted queries",
+            "federation",
+            "subscriptions",
+            "pagination connections",
+            "nullability",
+            "errors",
+            "authorization at field level",
+            "directives"
+          ]
+        },
+        {
+          "name": "gRPC design",
+          "entries": [
+            "protobuf",
+            "unary",
+            "server stream",
+            "client stream",
+            "bidirectional",
+            "deadlines",
+            "metadata",
+            "interceptors",
+            "load balancing",
+            "reflection",
+            "gRPC-web",
+            "transcoding",
+            "status codes",
+            "keepalive"
+          ]
+        },
+        {
+          "name": "Behavior",
+          "entries": [
+            "pagination",
+            "filtering",
+            "sorting",
+            "field selection",
+            "search",
+            "rate limits",
+            "quotas",
+            "idempotency keys",
+            "retries",
+            "timeouts",
+            "async jobs",
+            "webhooks",
+            "error format (problem details)",
+            "localization",
+            "correlation ID",
+            "dry run"
+          ]
+        },
+        {
+          "name": "Evolution",
+          "entries": [
+            "versioning (URI, header, date)",
+            "backward compatibility",
+            "forward compatibility",
+            "additive change",
+            "deprecation",
+            "sunset header",
+            "tolerant reader",
+            "expand and contract",
+            "Hyrum's law",
+            "field presence",
+            "unknown fields"
+          ]
+        },
+        {
+          "name": "Documentation",
+          "entries": [
+            "OpenAPI",
+            "AsyncAPI",
+            "protobuf IDL",
+            "GraphQL SDL",
+            "examples",
+            "sandbox",
+            "SDK generation",
+            "changelog",
+            "style guide",
+            "linting",
+            "API catalog",
+            "mock server"
+          ]
+        },
+        {
+          "name": "Security",
+          "entries": [
+            "OAuth scopes",
+            "API keys",
+            "mTLS",
+            "signed requests",
+            "HMAC",
+            "replay protection",
+            "input validation",
+            "mass assignment",
+            "BOLA",
+            "BFLA",
+            "rate limit",
+            "CORS",
+            "payload limits",
+            "schema validation",
+            "OWASP API top ten"
+          ]
+        },
+        {
+          "name": "Governance",
+          "entries": [
+            "design-first",
+            "review",
+            "style rules",
+            "lifecycle",
+            "ownership",
+            "metrics",
+            "monetization",
+            "API as product",
+            "partner program",
+            "deprecation policy",
+            "breaking change detection"
+          ]
+        },
+        {
+          "name": "Library and SDK API",
+          "entries": [
+            "minimal surface",
+            "discoverability",
+            "naming",
+            "overloads",
+            "builder",
+            "async model",
+            "error types",
+            "thread-safety docs",
+            "stability",
+            "deprecation",
+            "examples",
+            "ABI compatibility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Serialization and formats",
+      "tier": 1,
+      "question": "How do bytes carry meaning?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "embedded",
+        "game",
+        "systems",
+        "data"
+      ],
+      "topics": [
+        {
+          "name": "Text formats",
+          "entries": [
+            "JSON",
+            "JSON5",
+            "NDJSON",
+            "YAML",
+            "TOML",
+            "XML",
+            "CSV",
+            "TSV",
+            "INI",
+            "HTML",
+            "Markdown",
+            "S-expressions",
+            "CSV dialects",
+            "JSON canonicalization"
+          ]
+        },
+        {
+          "name": "Binary formats",
+          "entries": [
+            "Protocol Buffers",
+            "Avro",
+            "Thrift",
+            "FlatBuffers",
+            "Cap'n Proto",
+            "MessagePack",
+            "CBOR",
+            "BSON",
+            "ASN.1",
+            "SBE",
+            "Ion",
+            "Arrow",
+            "bincode",
+            "varint",
+            "zigzag",
+            "TLV"
+          ]
+        },
+        {
+          "name": "Columnar and analytical formats",
+          "entries": [
+            "Parquet",
+            "ORC",
+            "Arrow",
+            "Iceberg",
+            "Delta",
+            "Hudi",
+            "Lance",
+            "Feather",
+            "row groups",
+            "dictionary encoding",
+            "RLE",
+            "bit packing",
+            "page index",
+            "statistics",
+            "nested encoding (Dremel)"
+          ]
+        },
+        {
+          "name": "Compression",
+          "entries": [
+            "gzip",
+            "deflate",
+            "Brotli",
+            "Zstandard",
+            "LZ4",
+            "Snappy",
+            "LZMA",
+            "dictionary training",
+            "delta",
+            "delta of delta",
+            "Gorilla",
+            "entropy coding",
+            "Huffman",
+            "arithmetic",
+            "ANS",
+            "BWT",
+            "content-defined chunking"
+          ]
+        },
+        {
+          "name": "Encoding",
+          "entries": [
+            "UTF-8",
+            "UTF-16",
+            "base64",
+            "base32",
+            "base58",
+            "hex",
+            "percent-encoding",
+            "quoted-printable",
+            "punycode",
+            "endianness",
+            "bit fields",
+            "varints"
+          ]
+        },
+        {
+          "name": "Schema evolution",
+          "entries": [
+            "reader and writer schema",
+            "default values",
+            "field IDs",
+            "reserved fields",
+            "compatibility modes",
+            "registry",
+            "unknown preservation",
+            "migration",
+            "union types"
+          ]
+        },
+        {
+          "name": "File formats",
+          "entries": [
+            "PDF",
+            "ZIP",
+            "tar",
+            "SQLite file",
+            "ELF",
+            "PE",
+            "Mach-O",
+            "DICOM",
+            "HDF5",
+            "NetCDF",
+            "FITS",
+            "GeoJSON",
+            "shapefile",
+            "office formats",
+            "EPUB",
+            "magic numbers",
+            "embedded metadata",
+            "format parsers safety"
+          ]
+        },
+        {
+          "name": "Integrity",
+          "entries": [
+            "CRC",
+            "Adler",
+            "xxHash",
+            "SHA",
+            "Merkle tree",
+            "canonical form",
+            "signatures",
+            "MAC",
+            "content addressing",
+            "length framing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Integration patterns",
+      "tier": 1,
+      "question": "How do systems built by strangers cooperate?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "data",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "ba"
+      ],
+      "topics": [
+        {
+          "name": "Integration styles",
+          "entries": [
+            "file transfer",
+            "shared database",
+            "RPC",
+            "messaging",
+            "API",
+            "event stream",
+            "CDC",
+            "embedded UI",
+            "iPaaS",
+            "screen scraping",
+            "RPA"
+          ]
+        },
+        {
+          "name": "Messaging patterns",
+          "entries": [
+            "message channel",
+            "point-to-point",
+            "publish-subscribe",
+            "dead letter",
+            "guaranteed delivery",
+            "channel adapter",
+            "message bus",
+            "request-reply",
+            "correlation ID",
+            "return address",
+            "message expiration",
+            "claim check",
+            "envelope wrapper"
+          ]
+        },
+        {
+          "name": "Routing",
+          "entries": [
+            "content-based router",
+            "filter",
+            "dynamic router",
+            "recipient list",
+            "splitter",
+            "aggregator",
+            "resequencer",
+            "scatter-gather",
+            "routing slip",
+            "process manager",
+            "message broker",
+            "composed processor"
+          ]
+        },
+        {
+          "name": "Transformation",
+          "entries": [
+            "translator",
+            "content enricher",
+            "content filter",
+            "normalizer",
+            "canonical data model",
+            "mapping",
+            "schema validation",
+            "lookup tables",
+            "unit conversion"
+          ]
+        },
+        {
+          "name": "Endpoints",
+          "entries": [
+            "messaging gateway",
+            "transactional client",
+            "polling consumer",
+            "event-driven consumer",
+            "competing consumers",
+            "idempotent receiver",
+            "selective consumer",
+            "durable subscriber",
+            "service activator"
+          ]
+        },
+        {
+          "name": "Management",
+          "entries": [
+            "control bus",
+            "detour",
+            "wire tap",
+            "message history",
+            "message store",
+            "smart proxy",
+            "test message",
+            "channel purger",
+            "replay",
+            "reconciliation"
+          ]
+        },
+        {
+          "name": "B2B",
+          "entries": [
+            "EDI",
+            "AS2",
+            "SFTP",
+            "partner onboarding",
+            "certificate exchange",
+            "acknowledgments",
+            "batch windows",
+            "partner testing",
+            "mapping",
+            "SLA monitoring",
+            "web scraping"
+          ]
+        },
+        {
+          "name": "Webhooks",
+          "entries": [
+            "signing",
+            "retries",
+            "ordering",
+            "idempotency",
+            "replay",
+            "endpoint verification",
+            "fan-out",
+            "dead letter",
+            "secret rotation",
+            "delivery logs",
+            "thin versus fat payload"
+          ]
+        },
+        {
+          "name": "Third-party resilience",
+          "entries": [
+            "sandbox versus production",
+            "rate limits",
+            "pagination",
+            "retries",
+            "caching",
+            "circuit breaker",
+            "vendor abstraction",
+            "version pinning",
+            "contract monitoring",
+            "fallback vendor",
+            "credential rotation",
+            "data sync conflicts"
+          ]
+        },
+        {
+          "name": "Legacy protocols",
+          "entries": [
+            "SOAP",
+            "WS-*",
+            "CORBA",
+            "DCOM",
+            "XML-RPC",
+            "FTP",
+            "NNTP",
+            "telnet",
+            "SNMP",
+            "LDAP",
+            "RADIUS",
+            "SMB",
+            "NFS",
+            "X.25",
+            "EDI VAN"
+          ]
+        }
+      ]
+    }
+  ]
+}

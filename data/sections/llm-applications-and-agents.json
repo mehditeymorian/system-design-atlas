@@ -1,0 +1,613 @@
+{
+  "name": "LLM applications and agents",
+  "about": "Building reliable things on probabilistic parts.",
+  "domains": [
+    {
+      "name": "LLM application design",
+      "tier": 1,
+      "question": "How do I build on top of a model?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "ml",
+        "ai",
+        "pm"
+      ],
+      "topics": [
+        {
+          "name": "Basics",
+          "entries": [
+            "tokens",
+            "context window",
+            "sampling",
+            "temperature",
+            "system prompt",
+            "few-shot",
+            "chain of thought",
+            "structured output",
+            "tool calling",
+            "streaming",
+            "stop conditions",
+            "multimodal input",
+            "reasoning effort",
+            "determinism limits",
+            "model selection"
+          ]
+        },
+        {
+          "name": "Prompt engineering",
+          "entries": [
+            "instructions",
+            "examples",
+            "role",
+            "delimiters",
+            "decomposition",
+            "output schema",
+            "self-check",
+            "prompt templates",
+            "versioning",
+            "evaluation",
+            "optimization",
+            "prompt caching",
+            "long-context placement"
+          ]
+        },
+        {
+          "name": "Context engineering",
+          "entries": [
+            "selection",
+            "ordering",
+            "compression",
+            "summarization",
+            "memory",
+            "state",
+            "scratchpad",
+            "tool result trimming",
+            "context rot",
+            "isolation",
+            "budget",
+            "just-in-time retrieval",
+            "progressive disclosure"
+          ]
+        },
+        {
+          "name": "RAG",
+          "entries": [
+            "ingestion",
+            "parsing",
+            "OCR",
+            "chunking",
+            "embedding",
+            "metadata",
+            "hybrid search",
+            "rerank",
+            "query rewriting",
+            "HyDE",
+            "multi-hop",
+            "GraphRAG",
+            "contextual retrieval",
+            "citation",
+            "freshness",
+            "permissions",
+            "agentic retrieval",
+            "failure analysis"
+          ]
+        },
+        {
+          "name": "Structured output",
+          "entries": [
+            "JSON schema",
+            "constrained decoding",
+            "grammar",
+            "validation",
+            "repair",
+            "retries",
+            "extraction",
+            "classification",
+            "confidence",
+            "typed interfaces",
+            "abstention"
+          ]
+        },
+        {
+          "name": "Fine-tuning",
+          "entries": [
+            "when to",
+            "dataset",
+            "LoRA",
+            "DPO",
+            "distillation",
+            "evaluation",
+            "hosting",
+            "drift",
+            "versus prompting",
+            "versus RAG",
+            "preference tuning",
+            "continued pretraining"
+          ]
+        },
+        {
+          "name": "Reliability",
+          "entries": [
+            "retries",
+            "fallback models",
+            "timeouts",
+            "idempotent tools",
+            "validation",
+            "guardrails",
+            "determinism limits",
+            "caching",
+            "rate limits",
+            "degradation",
+            "provider outages",
+            "model version pinning",
+            "output verification"
+          ]
+        },
+        {
+          "name": "UX",
+          "entries": [
+            "streaming",
+            "citations",
+            "uncertainty",
+            "edit",
+            "undo",
+            "feedback",
+            "human approval",
+            "latency masking",
+            "disclosure",
+            "failure messaging",
+            "progressive autonomy",
+            "interrupt and steer"
+          ]
+        },
+        {
+          "name": "Cost and latency",
+          "entries": [
+            "model routing",
+            "cascades",
+            "caching",
+            "batching",
+            "prompt length",
+            "output length",
+            "speculative decoding",
+            "small models",
+            "token budgets",
+            "batch API",
+            "TTFT",
+            "inter-token latency",
+            "unit economics"
+          ]
+        },
+        {
+          "name": "Multimodal apps",
+          "entries": [
+            "vision",
+            "documents",
+            "speech to speech",
+            "image generation",
+            "video",
+            "OCR pipelines",
+            "real-time voice",
+            "grounding",
+            "media provenance",
+            "latency budgets"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agents",
+      "tier": 1,
+      "question": "How do I let a model act?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "ml",
+        "ai"
+      ],
+      "topics": [
+        {
+          "name": "Patterns",
+          "entries": [
+            "workflow versus agent",
+            "ReAct",
+            "plan and execute",
+            "reflection",
+            "router",
+            "orchestrator-workers",
+            "evaluator-optimizer",
+            "prompt chaining",
+            "parallelization",
+            "tree search",
+            "code as action",
+            "multi-agent debate",
+            "handoff"
+          ]
+        },
+        {
+          "name": "Tools",
+          "entries": [
+            "design",
+            "schemas",
+            "descriptions",
+            "MCP",
+            "code execution",
+            "browser",
+            "computer use",
+            "search",
+            "file system",
+            "permissions",
+            "error messages",
+            "idempotency",
+            "result size",
+            "tool discovery",
+            "dry run",
+            "agent skills"
+          ]
+        },
+        {
+          "name": "Memory",
+          "entries": [
+            "short term",
+            "long term",
+            "episodic",
+            "semantic",
+            "procedural",
+            "summarization",
+            "retrieval",
+            "forgetting",
+            "scoping",
+            "conflict",
+            "shared memory",
+            "files as memory",
+            "privacy"
+          ]
+        },
+        {
+          "name": "State and durability",
+          "entries": [
+            "checkpoints",
+            "resume",
+            "long-running",
+            "background",
+            "human in the loop",
+            "durable execution",
+            "cancellation",
+            "compaction",
+            "artifact store",
+            "event-sourced sessions",
+            "replay",
+            "idempotent side effects"
+          ]
+        },
+        {
+          "name": "Multi-agent",
+          "entries": [
+            "roles",
+            "delegation",
+            "communication",
+            "shared state",
+            "A2A",
+            "coordination cost",
+            "conflict",
+            "verification",
+            "isolation",
+            "cost",
+            "context handoff",
+            "failure attribution"
+          ]
+        },
+        {
+          "name": "Safety",
+          "entries": [
+            "sandbox",
+            "least privilege",
+            "approval gates",
+            "prompt injection",
+            "data exfiltration",
+            "lethal trifecta",
+            "confused deputy",
+            "spend limits",
+            "audit",
+            "kill switch",
+            "egress control",
+            "action classification",
+            "reversible actions",
+            "provenance of instructions"
+          ]
+        },
+        {
+          "name": "Evaluation",
+          "entries": [
+            "task success",
+            "trajectory",
+            "tool accuracy",
+            "cost",
+            "latency",
+            "simulation",
+            "golden tasks",
+            "LLM judge",
+            "human review",
+            "regression",
+            "production sampling",
+            "error taxonomy",
+            "judge calibration"
+          ]
+        },
+        {
+          "name": "Agent infrastructure",
+          "entries": [
+            "sandboxes",
+            "microVMs",
+            "session routing",
+            "streaming",
+            "scheduling",
+            "quotas",
+            "tracing",
+            "credential brokering",
+            "browser fleets",
+            "warm pools",
+            "snapshot and fork",
+            "metering"
+          ]
+        },
+        {
+          "name": "Coding agents",
+          "entries": [
+            "repository context",
+            "search",
+            "edit formats",
+            "test loop",
+            "review",
+            "planning",
+            "subagents",
+            "worktrees",
+            "CI integration",
+            "instructions files",
+            "spec-driven",
+            "verification",
+            "benchmark design"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LLM operations and safety",
+      "tier": 2,
+      "question": "How do I run it and trust it?",
+      "level": "mid",
+      "roles": [
+        "ml",
+        "ai",
+        "sre",
+        "security",
+        "pm"
+      ],
+      "topics": [
+        {
+          "name": "Evaluation practice",
+          "entries": [
+            "eval sets",
+            "rubrics",
+            "graders",
+            "pairwise",
+            "calibration",
+            "drift",
+            "online metrics",
+            "feedback capture",
+            "error analysis",
+            "regression gate",
+            "synthetic tests",
+            "contamination",
+            "statistical power"
+          ]
+        },
+        {
+          "name": "Observability",
+          "entries": [
+            "traces",
+            "spans",
+            "token usage",
+            "prompts",
+            "versions",
+            "tool calls",
+            "latency",
+            "cost",
+            "quality sampling",
+            "PII redaction",
+            "session replay",
+            "OpenTelemetry GenAI conventions"
+          ]
+        },
+        {
+          "name": "Gateway",
+          "entries": [
+            "routing",
+            "fallback",
+            "rate limit",
+            "key management",
+            "caching",
+            "logging",
+            "policy",
+            "budget",
+            "multi-provider",
+            "quotas",
+            "residency",
+            "load balancing",
+            "spend attribution"
+          ]
+        },
+        {
+          "name": "Guardrails",
+          "entries": [
+            "input filters",
+            "output filters",
+            "PII",
+            "jailbreak",
+            "topic control",
+            "grounding",
+            "toxicity",
+            "schema",
+            "allowlists",
+            "moderation",
+            "prompt shields",
+            "canary tokens",
+            "abuse monitoring"
+          ]
+        },
+        {
+          "name": "Threats",
+          "entries": [
+            "direct injection",
+            "indirect injection",
+            "data poisoning",
+            "model theft",
+            "excessive agency",
+            "insecure output handling",
+            "denial of wallet",
+            "leakage",
+            "supply chain",
+            "OWASP LLM top ten",
+            "tool poisoning",
+            "memory poisoning"
+          ]
+        },
+        {
+          "name": "Alignment and responsibility",
+          "entries": [
+            "bias",
+            "hallucination",
+            "over-reliance",
+            "transparency",
+            "model cards",
+            "system cards",
+            "red team",
+            "incident response",
+            "watermarking",
+            "provenance (C2PA)",
+            "copyright",
+            "human oversight",
+            "disclosure"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inference infrastructure",
+      "tier": 3,
+      "question": "How are models served to millions?",
+      "level": "senior",
+      "roles": [
+        "systems",
+        "ml",
+        "ai",
+        "sre",
+        "cloud"
+      ],
+      "topics": [
+        {
+          "name": "Engines",
+          "entries": [
+            "vLLM",
+            "SGLang",
+            "TensorRT-LLM",
+            "llama.cpp",
+            "Triton",
+            "TGI",
+            "MLX",
+            "LMDeploy",
+            "ONNX Runtime",
+            "runtime compilation"
+          ]
+        },
+        {
+          "name": "Techniques",
+          "entries": [
+            "KV cache",
+            "continuous batching",
+            "paged attention",
+            "prefix caching",
+            "speculative decoding",
+            "chunked prefill",
+            "disaggregated prefill/decode",
+            "quantization (INT8, INT4, FP8, AWQ, GPTQ)",
+            "FlashAttention",
+            "MQA",
+            "GQA",
+            "MLA",
+            "LoRA multiplexing",
+            "sliding window",
+            "KV offload"
+          ]
+        },
+        {
+          "name": "Scheduling",
+          "entries": [
+            "prefill/decode balance",
+            "priority",
+            "preemption",
+            "SLO-aware",
+            "fairness",
+            "KV-aware routing",
+            "autoscaling",
+            "cold start",
+            "multi-tenant",
+            "admission",
+            "request shaping",
+            "batch backfill"
+          ]
+        },
+        {
+          "name": "Metrics",
+          "entries": [
+            "TTFT",
+            "TPOT",
+            "throughput",
+            "goodput",
+            "GPU utilization",
+            "KV usage",
+            "cost per token",
+            "queue time",
+            "cache hit rate",
+            "acceptance rate"
+          ]
+        },
+        {
+          "name": "Hardware",
+          "entries": [
+            "GPU memory bandwidth",
+            "TPU",
+            "Trainium and Inferentia",
+            "LPU",
+            "wafer scale",
+            "NPUs",
+            "interconnect",
+            "tensor parallelism",
+            "MIG",
+            "thermal",
+            "heterogenous fleets"
+          ]
+        },
+        {
+          "name": "Reliability",
+          "entries": [
+            "model rollout",
+            "canary",
+            "version pinning",
+            "fallback",
+            "regional failover",
+            "capacity reservation",
+            "load shedding",
+            "output determinism",
+            "numerical nondeterminism",
+            "silent quality regressions",
+            "warmup"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "name": "Distributed systems",
+  "about": "Many machines, no shared clock, partial failure.",
+  "domains": [
+    {
+      "name": "Foundations",
+      "tier": 2,
+      "question": "What fundamentally changes when there is more than one computer?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "systems",
+        "data",
+        "sre",
+        "cloud",
+        "dba",
+        "blockchain",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Fallacies",
+          "entries": [
+            "reliable network",
+            "zero latency",
+            "infinite bandwidth",
+            "secure network",
+            "stable topology",
+            "one administrator",
+            "zero transport cost",
+            "homogeneous network"
+          ]
+        },
+        {
+          "name": "System models",
+          "entries": [
+            "synchronous",
+            "partially synchronous",
+            "asynchronous",
+            "crash-stop",
+            "crash-recovery",
+            "omission",
+            "Byzantine",
+            "fail-slow",
+            "message passing",
+            "shared memory",
+            "fair-loss links",
+            "reliable links",
+            "authenticated links"
+          ]
+        },
+        {
+          "name": "Properties",
+          "entries": [
+            "safety",
+            "liveness",
+            "fairness",
+            "termination",
+            "agreement",
+            "validity",
+            "integrity",
+            "linearizability point",
+            "wait-freedom",
+            "self-stabilization"
+          ]
+        },
+        {
+          "name": "Impossibility",
+          "entries": [
+            "FLP",
+            "CAP",
+            "PACELC",
+            "Two Generals",
+            "Byzantine bounds (3f+1)",
+            "consensus number",
+            "CALM",
+            "SNOW",
+            "COPS bounds",
+            "coordination avoidance limits",
+            "exactly-once delivery impossibility"
+          ]
+        },
+        {
+          "name": "Time",
+          "entries": [
+            "physical clocks",
+            "NTP",
+            "PTP",
+            "drift",
+            "skew",
+            "TrueTime",
+            "monotonic",
+            "leap smear",
+            "Lamport clocks",
+            "vector clocks",
+            "hybrid logical clocks",
+            "interval tree clocks",
+            "dotted version vectors",
+            "matrix clocks",
+            "happened-before",
+            "causality"
+          ]
+        },
+        {
+          "name": "Failure",
+          "entries": [
+            "partial failure",
+            "gray failure",
+            "fail-slow",
+            "correlated failure",
+            "network partition",
+            "asymmetric partition",
+            "process pause",
+            "clock jump",
+            "disk corruption",
+            "silent data corruption",
+            "Byzantine",
+            "common-mode"
+          ]
+        },
+        {
+          "name": "Knowledge",
+          "entries": [
+            "common knowledge",
+            "epistemic logic",
+            "failure detectors (P, S, Omega)",
+            "phi accrual",
+            "heartbeats",
+            "gossip",
+            "SWIM",
+            "end-to-end argument",
+            "unreliable failure detection"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Consistency models",
+      "tier": 2,
+      "question": "What exactly may a reader observe?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "systems",
+        "data",
+        "sre",
+        "cloud",
+        "dba",
+        "blockchain",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Strong",
+          "entries": [
+            "linearizability",
+            "sequential",
+            "strict serializability",
+            "serializability",
+            "external consistency",
+            "atomic registers",
+            "regular and safe registers"
+          ]
+        },
+        {
+          "name": "Intermediate",
+          "entries": [
+            "causal",
+            "causal+",
+            "PRAM",
+            "processor",
+            "snapshot isolation",
+            "parallel snapshot isolation",
+            "prefix",
+            "bounded staleness",
+            "timeline",
+            "fork consistency"
+          ]
+        },
+        {
+          "name": "Weak",
+          "entries": [
+            "eventual",
+            "strong eventual",
+            "read committed",
+            "read uncommitted",
+            "quiescent",
+            "release",
+            "entry consistency",
+            "weak isolation"
+          ]
+        },
+        {
+          "name": "Session guarantees",
+          "entries": [
+            "read-your-writes",
+            "monotonic reads",
+            "monotonic writes",
+            "writes follow reads",
+            "session tokens",
+            "sticky sessions"
+          ]
+        },
+        {
+          "name": "Reasoning tools",
+          "entries": [
+            "histories",
+            "anomalies",
+            "dependency graphs",
+            "Adya",
+            "client-centric",
+            "invariant confluence",
+            "CALM",
+            "visibility and arbitration",
+            "testing with checkers"
+          ]
+        },
+        {
+          "name": "Choosing",
+          "entries": [
+            "business invariants",
+            "staleness tolerance",
+            "per-operation consistency",
+            "tunable quorum",
+            "mixed consistency",
+            "escrow",
+            "red-blue consistency",
+            "UX compensation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Consensus and coordination",
+      "tier": 3,
+      "question": "How do machines agree?",
+      "level": "senior",
+      "roles": [
+        "backend",
+        "systems",
+        "research",
+        "dba",
+        "blockchain",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Consensus algorithms",
+          "entries": [
+            "Paxos",
+            "Multi-Paxos",
+            "Raft",
+            "Viewstamped Replication",
+            "Zab",
+            "EPaxos",
+            "Fast Paxos",
+            "Flexible Paxos",
+            "Mencius",
+            "Generalized Paxos",
+            "CASPaxos",
+            "Accord",
+            "leaderless",
+            "witness",
+            "Compartmentalized Paxos"
+          ]
+        },
+        {
+          "name": "Raft depth",
+          "entries": [
+            "election",
+            "log replication",
+            "commit rule",
+            "safety",
+            "membership change",
+            "joint consensus",
+            "snapshots",
+            "pre-vote",
+            "lease reads",
+            "read index",
+            "learners",
+            "batching",
+            "pipelining",
+            "multi-raft",
+            "leadership transfer",
+            "parallel apply"
+          ]
+        },
+        {
+          "name": "Byzantine",
+          "entries": [
+            "PBFT",
+            "Tendermint",
+            "HotStuff",
+            "SBFT",
+            "DAG-based (Narwhal, Bullshark)",
+            "Nakamoto",
+            "proof of stake",
+            "threshold signatures",
+            "view change",
+            "accountable safety",
+            "trusted components"
+          ]
+        },
+        {
+          "name": "State machine replication",
+          "entries": [
+            "deterministic execution",
+            "log",
+            "snapshots",
+            "total order broadcast",
+            "atomic broadcast",
+            "primary-backup",
+            "chain replication",
+            "CRAQ",
+            "virtual consensus (Delos)",
+            "reconfiguration"
+          ]
+        },
+        {
+          "name": "Coordination services",
+          "entries": [
+            "ZooKeeper",
+            "etcd",
+            "Consul",
+            "Chubby",
+            "watches",
+            "ephemeral nodes",
+            "leases",
+            "fencing tokens",
+            "sessions",
+            "locks",
+            "barriers",
+            "queues",
+            "herd effect",
+            "config store"
+          ]
+        },
+        {
+          "name": "Leader election",
+          "entries": [
+            "bully",
+            "ring",
+            "lease-based",
+            "consensus-based",
+            "sticky leadership",
+            "fencing",
+            "split brain",
+            "term/epoch",
+            "leader placement",
+            "leaderless alternatives"
+          ]
+        },
+        {
+          "name": "Distributed locks",
+          "entries": [
+            "lease",
+            "fencing",
+            "Redlock debate",
+            "advisory",
+            "lock ordering",
+            "deadlock",
+            "optimistic alternatives",
+            "reentrancy",
+            "lock loss",
+            "correctness versus efficiency locks"
+          ]
+        },
+        {
+          "name": "Membership and discovery",
+          "entries": [
+            "gossip",
+            "SWIM",
+            "static",
+            "DNS",
+            "registry",
+            "health",
+            "virtual nodes",
+            "view synchrony",
+            "split-brain resolver",
+            "quorum membership",
+            "consistent core"
+          ]
+        },
+        {
+          "name": "Clock-based coordination",
+          "entries": [
+            "leases",
+            "commit wait",
+            "timestamp oracle",
+            "snapshot reads",
+            "bounded uncertainty",
+            "clock fault detection",
+            "epochs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Replicated data and convergence",
+      "tier": 3,
+      "question": "How do copies agree without asking permission?",
+      "level": "senior",
+      "roles": [
+        "backend",
+        "frontend",
+        "systems",
+        "research",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "CRDT",
+          "entries": [
+            "G-counter",
+            "PN-counter",
+            "G-set",
+            "2P-set",
+            "OR-set",
+            "LWW register",
+            "MV register",
+            "sequence CRDT (RGA, Logoot, YATA, Fugue)",
+            "maps",
+            "delta CRDT",
+            "op-based",
+            "state-based",
+            "pure op",
+            "tombstone GC",
+            "moves",
+            "undo",
+            "JSON CRDT",
+            "Automerge",
+            "Yjs",
+            "Peritext"
+          ]
+        },
+        {
+          "name": "Operational transformation",
+          "entries": [
+            "transform functions",
+            "TP1",
+            "TP2",
+            "central server",
+            "intention preservation",
+            "Jupiter",
+            "undo",
+            "rich text",
+            "comparison with CRDT"
+          ]
+        },
+        {
+          "name": "Anti-entropy",
+          "entries": [
+            "gossip push",
+            "pull",
+            "push-pull",
+            "Merkle trees",
+            "read repair",
+            "hinted handoff",
+            "set reconciliation",
+            "invertible Bloom lookup tables",
+            "rateless",
+            "delta sync"
+          ]
+        },
+        {
+          "name": "Conflict resolution",
+          "entries": [
+            "LWW",
+            "version vectors",
+            "siblings",
+            "merge functions",
+            "semantic merge",
+            "human merge",
+            "intent logs",
+            "compensation",
+            "three-way merge"
+          ]
+        },
+        {
+          "name": "Coordination avoidance",
+          "entries": [
+            "commutativity",
+            "monotonicity",
+            "CALM",
+            "invariant confluence",
+            "escrow",
+            "bounded counters",
+            "reservation",
+            "Bloom language",
+            "local-first"
+          ]
+        },
+        {
+          "name": "Sync engines",
+          "entries": [
+            "changesets",
+            "server reconciliation",
+            "optimistic mutation",
+            "rebasing",
+            "partial replication",
+            "permission-aware sync",
+            "offline queue",
+            "schema evolution",
+            "causal order",
+            "Replicache-style",
+            "log-based",
+            "query-based sync"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Distributed patterns",
+      "tier": 2,
+      "question": "Which shapes recur in distributed design?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "data",
+        "sre",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Data flow",
+          "entries": [
+            "scatter-gather",
+            "fan-out/fan-in",
+            "map-reduce",
+            "pipeline",
+            "work stealing",
+            "work pulling",
+            "dispatcher",
+            "splitter",
+            "saga",
+            "choreography",
+            "claim check"
+          ]
+        },
+        {
+          "name": "Request handling",
+          "entries": [
+            "request coalescing",
+            "hedging",
+            "tied requests",
+            "request collapsing",
+            "batching",
+            "pipelining",
+            "deadlines",
+            "cancellation propagation",
+            "idempotency",
+            "correlation",
+            "priority propagation"
+          ]
+        },
+        {
+          "name": "Structure",
+          "entries": [
+            "sidecar",
+            "ambassador",
+            "adapter",
+            "leader/follower",
+            "sharded services",
+            "cell",
+            "bulkhead",
+            "control plane/data plane",
+            "operator",
+            "gateway aggregation",
+            "BFF",
+            "anti-corruption layer",
+            "strangler"
+          ]
+        },
+        {
+          "name": "State patterns",
+          "entries": [
+            "WAL",
+            "segmented log",
+            "low watermark",
+            "high watermark",
+            "lease",
+            "fencing",
+            "generation clock",
+            "quorum",
+            "heartbeat",
+            "gossip",
+            "versioned value",
+            "singular update queue",
+            "request pipeline",
+            "request batch",
+            "consistent core",
+            "state watch",
+            "paxos",
+            "fixed partitions",
+            "key-range partitions",
+            "emergent leader",
+            "clock-bound wait",
+            "follower reads"
+          ]
+        },
+        {
+          "name": "Placement",
+          "entries": [
+            "consistent hashing",
+            "rendezvous",
+            "bounded loads",
+            "maglev hashing",
+            "CRUSH",
+            "jump",
+            "directory",
+            "locality aware",
+            "power of two choices",
+            "shuffle sharding",
+            "anti-affinity",
+            "weighted"
+          ]
+        },
+        {
+          "name": "Identity",
+          "entries": [
+            "UUID",
+            "Snowflake",
+            "ULID",
+            "KSUID",
+            "ticket",
+            "sequence block",
+            "content hash",
+            "opaque",
+            "sortable",
+            "collision",
+            "leak of information"
+          ]
+        },
+        {
+          "name": "Peer-to-peer",
+          "entries": [
+            "DHT",
+            "Chord",
+            "Kademlia",
+            "Pastry",
+            "gossip overlays",
+            "BitTorrent",
+            "NAT traversal",
+            "hole punching",
+            "super peers",
+            "churn",
+            "sybil",
+            "eclipse",
+            "incentive",
+            "libp2p",
+            "unstructured overlays"
+          ]
+        },
+        {
+          "name": "Actor systems",
+          "entries": [
+            "location transparency",
+            "supervision",
+            "virtual actors (Orleans, Durable Objects)",
+            "persistence",
+            "clustering",
+            "mailbox",
+            "passivation",
+            "single activation",
+            "Erlang/OTP",
+            "Akka/Pekko"
+          ]
+        },
+        {
+          "name": "Edge and geo",
+          "entries": [
+            "edge compute",
+            "geo-routing",
+            "regional sharding",
+            "data gravity",
+            "home region",
+            "global tables",
+            "request forwarding",
+            "follower reads",
+            "multi-leader",
+            "edge KV",
+            "CDN workers"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blockchain and decentralized systems",
+      "tier": 4,
+      "question": "What if no one is in charge?",
+      "level": "junior",
+      "roles": [
+        "research",
+        "blockchain"
+      ],
+      "fields": [
+        "crypto"
+      ],
+      "topics": [
+        {
+          "name": "Foundations",
+          "entries": [
+            "hash chain",
+            "Merkle tree",
+            "UTXO",
+            "account model",
+            "mempool",
+            "fork choice",
+            "finality",
+            "light client",
+            "signatures",
+            "addresses",
+            "wallets",
+            "genesis",
+            "state trie"
+          ]
+        },
+        {
+          "name": "Consensus and incentives",
+          "entries": [
+            "PoW",
+            "PoS",
+            "PoA",
+            "BFT",
+            "slashing",
+            "MEV",
+            "PBS",
+            "fees",
+            "validator economics",
+            "nothing at stake",
+            "long-range",
+            "liveness",
+            "censorship resistance",
+            "restaking"
+          ]
+        },
+        {
+          "name": "Smart contracts",
+          "entries": [
+            "EVM",
+            "Solidity",
+            "Vyper",
+            "Rust contracts",
+            "Move",
+            "gas",
+            "upgradeability",
+            "proxies",
+            "reentrancy",
+            "oracle",
+            "access control",
+            "formal verification",
+            "audits",
+            "events",
+            "account abstraction",
+            "storage layout"
+          ]
+        },
+        {
+          "name": "Scaling",
+          "entries": [
+            "rollups (optimistic, ZK)",
+            "data availability",
+            "sharding",
+            "state channels",
+            "sidechains",
+            "bridges",
+            "blobs",
+            "sequencers",
+            "app chains",
+            "parallel execution",
+            "state expiry"
+          ]
+        },
+        {
+          "name": "Cryptography",
+          "entries": [
+            "ZK-SNARK",
+            "ZK-STARK",
+            "commitments",
+            "BLS",
+            "threshold",
+            "MPC wallets",
+            "VRF",
+            "VDF",
+            "Verkle",
+            "polynomial commitments",
+            "recursive proofs"
+          ]
+        },
+        {
+          "name": "Applications",
+          "entries": [
+            "DeFi",
+            "AMM",
+            "lending",
+            "stablecoins",
+            "NFT",
+            "DAO",
+            "identity",
+            "supply chain",
+            "CBDC",
+            "tokenization",
+            "decentralized storage (IPFS, Filecoin, Arweave)",
+            "naming (ENS)"
+          ]
+        },
+        {
+          "name": "Engineering",
+          "entries": [
+            "node operation",
+            "indexers",
+            "RPC",
+            "reorg handling",
+            "nonce management",
+            "key custody",
+            "HSM",
+            "monitoring",
+            "testnets",
+            "exploit response",
+            "simulation",
+            "confirmations policy"
+          ]
+        },
+        {
+          "name": "Decision",
+          "entries": [
+            "when a database is enough",
+            "trust model",
+            "governance",
+            "regulation",
+            "privacy",
+            "cost",
+            "upgrade",
+            "oracle trust"
+          ]
+        }
+      ]
+    }
+  ]
+}

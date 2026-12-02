@@ -1,0 +1,989 @@
+{
+  "name": "Security",
+  "about": "Assume someone is trying.",
+  "domains": [
+    {
+      "name": "Security foundations",
+      "tier": 1,
+      "question": "How do I think like a defender and an attacker?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "tpm"
+      ],
+      "topics": [
+        {
+          "name": "Principles",
+          "entries": [
+            "CIA triad",
+            "least privilege",
+            "defense in depth",
+            "fail secure",
+            "complete mediation",
+            "economy of mechanism",
+            "open design",
+            "separation of privilege",
+            "least common mechanism",
+            "psychological acceptability",
+            "zero trust",
+            "secure by default",
+            "attack surface reduction",
+            "trust boundaries",
+            "assume breach"
+          ]
+        },
+        {
+          "name": "Threat modeling",
+          "entries": [
+            "STRIDE",
+            "DREAD",
+            "PASTA",
+            "LINDDUN",
+            "attack trees",
+            "kill chain",
+            "MITRE ATT&CK",
+            "D3FEND",
+            "abuse cases",
+            "data-flow diagrams",
+            "threat actors",
+            "trust boundaries",
+            "risk rating",
+            "security requirements"
+          ]
+        },
+        {
+          "name": "Risk",
+          "entries": [
+            "assets",
+            "threats",
+            "vulnerabilities",
+            "likelihood",
+            "impact",
+            "CVSS",
+            "EPSS",
+            "KEV",
+            "risk register",
+            "acceptance",
+            "FAIR",
+            "residual risk",
+            "compensating control"
+          ]
+        },
+        {
+          "name": "Attack classes",
+          "entries": [
+            "spoofing",
+            "tampering",
+            "repudiation",
+            "disclosure",
+            "denial of service",
+            "elevation",
+            "supply chain",
+            "social engineering",
+            "physical",
+            "side channel",
+            "insider",
+            "business logic",
+            "automation abuse"
+          ]
+        },
+        {
+          "name": "Security models",
+          "entries": [
+            "Bell-LaPadula",
+            "Biba",
+            "Clark-Wilson",
+            "Brewer-Nash",
+            "capability",
+            "reference monitor",
+            "information flow",
+            "noninterference",
+            "lattice",
+            "take-grant"
+          ]
+        },
+        {
+          "name": "Secure development",
+          "entries": [
+            "SSDLC",
+            "secure design review",
+            "secure coding",
+            "SAST",
+            "DAST",
+            "IAST",
+            "SCA",
+            "secret scanning",
+            "fuzzing",
+            "pen test",
+            "bug bounty",
+            "security champions",
+            "ASVS",
+            "SAMM",
+            "BSIMM",
+            "memory-safe languages",
+            "vulnerability disclosure"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Application security",
+      "tier": 1,
+      "question": "What can go wrong in the code I write?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "security",
+        "qa",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Injection",
+          "entries": [
+            "SQL",
+            "NoSQL",
+            "command",
+            "LDAP",
+            "XPath",
+            "template",
+            "header",
+            "log",
+            "CRLF",
+            "expression language",
+            "ORM",
+            "prompt",
+            "CSV formula",
+            "argument injection"
+          ]
+        },
+        {
+          "name": "Web attacks",
+          "entries": [
+            "XSS (stored, reflected, DOM)",
+            "CSRF",
+            "clickjacking",
+            "SSRF",
+            "open redirect",
+            "CORS misconfig",
+            "request smuggling",
+            "cache poisoning",
+            "prototype pollution",
+            "path traversal",
+            "file upload",
+            "XXE",
+            "deserialization",
+            "DOM clobbering",
+            "web cache deception",
+            "subdomain takeover",
+            "host header",
+            "tabnabbing",
+            "XS-Leaks"
+          ]
+        },
+        {
+          "name": "Access control flaws",
+          "entries": [
+            "IDOR",
+            "BOLA",
+            "BFLA",
+            "mass assignment",
+            "privilege escalation",
+            "forced browsing",
+            "tenant breakout",
+            "JWT flaws",
+            "OAuth flaws",
+            "race condition (TOCTOU)",
+            "insecure defaults",
+            "confused deputy"
+          ]
+        },
+        {
+          "name": "Memory safety",
+          "entries": [
+            "buffer overflow",
+            "use after free",
+            "double free",
+            "format string",
+            "integer overflow",
+            "type confusion",
+            "ROP",
+            "ASLR",
+            "DEP",
+            "CFI",
+            "stack canaries",
+            "sanitizers",
+            "pointer authentication",
+            "MTE",
+            "heap exploitation"
+          ]
+        },
+        {
+          "name": "Cryptographic misuse",
+          "entries": [
+            "ECB",
+            "nonce reuse",
+            "weak random",
+            "hardcoded keys",
+            "padding oracle",
+            "timing leaks",
+            "length extension",
+            "unauthenticated encryption",
+            "key reuse",
+            "downgrade",
+            "rolling your own"
+          ]
+        },
+        {
+          "name": "Business logic abuse",
+          "entries": [
+            "race on balance",
+            "coupon stacking",
+            "workflow bypass",
+            "price tampering",
+            "inventory hoarding",
+            "refund fraud",
+            "enumeration",
+            "rate abuse",
+            "referral",
+            "negative quantities"
+          ]
+        },
+        {
+          "name": "Input and output",
+          "entries": [
+            "validation",
+            "canonicalization",
+            "encoding",
+            "parameterization",
+            "allowlist",
+            "size limits",
+            "content type",
+            "sanitizer",
+            "safe parsers",
+            "ReDoS",
+            "zip bomb",
+            "XML bombs",
+            "Unicode tricks",
+            "schema validation"
+          ]
+        },
+        {
+          "name": "API and mobile",
+          "entries": [
+            "OWASP API",
+            "MASVS",
+            "key leakage",
+            "certificate pinning",
+            "deep links",
+            "WebView",
+            "insecure storage",
+            "reverse engineering",
+            "replay",
+            "rate limiting",
+            "attestation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Applied cryptography",
+      "tier": 1,
+      "question": "Which primitive do I use and how do I not break it?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "embedded",
+        "systems",
+        "security",
+        "blockchain"
+      ],
+      "topics": [
+        {
+          "name": "Symmetric",
+          "entries": [
+            "AES-GCM",
+            "ChaCha20-Poly1305",
+            "AES-CTR",
+            "AES-SIV",
+            "modes",
+            "nonce",
+            "AEAD",
+            "key size",
+            "misuse resistance",
+            "XTS",
+            "format-preserving"
+          ]
+        },
+        {
+          "name": "Hashing and MAC",
+          "entries": [
+            "SHA-2",
+            "SHA-3",
+            "BLAKE3",
+            "HMAC",
+            "KMAC",
+            "Poly1305",
+            "SipHash",
+            "password hashing (Argon2id, scrypt, bcrypt)",
+            "salts",
+            "peppers",
+            "KDF (HKDF)",
+            "Merkle trees"
+          ]
+        },
+        {
+          "name": "Asymmetric",
+          "entries": [
+            "RSA",
+            "ECDSA",
+            "Ed25519",
+            "X25519",
+            "Diffie-Hellman",
+            "OAEP",
+            "PSS",
+            "key exchange",
+            "signatures",
+            "curve choice",
+            "blind signatures"
+          ]
+        },
+        {
+          "name": "Post-quantum",
+          "entries": [
+            "ML-KEM",
+            "ML-DSA",
+            "SLH-DSA",
+            "FN-DSA",
+            "HQC",
+            "hybrid",
+            "crypto agility",
+            "harvest now decrypt later",
+            "migration inventory",
+            "stateful hash signatures"
+          ]
+        },
+        {
+          "name": "Key management",
+          "entries": [
+            "generation",
+            "storage",
+            "rotation",
+            "revocation",
+            "HSM",
+            "KMS",
+            "envelope encryption",
+            "key hierarchy",
+            "BYOK",
+            "HYOK",
+            "escrow",
+            "threshold",
+            "ceremony",
+            "destruction",
+            "key versioning"
+          ]
+        },
+        {
+          "name": "Protocols",
+          "entries": [
+            "TLS",
+            "SSH",
+            "Signal (X3DH, double ratchet)",
+            "MLS",
+            "Noise",
+            "WireGuard",
+            "IPsec",
+            "Kerberos",
+            "OPAQUE",
+            "SRP",
+            "PAKE",
+            "PGP",
+            "S/MIME",
+            "age",
+            "secret handshakes"
+          ]
+        },
+        {
+          "name": "PKI",
+          "entries": [
+            "CA",
+            "intermediate",
+            "CSR",
+            "chain",
+            "revocation",
+            "OCSP",
+            "CT",
+            "ACME",
+            "internal CA",
+            "SPIFFE",
+            "code signing",
+            "time stamping",
+            "short-lived certificates",
+            "CAA"
+          ]
+        },
+        {
+          "name": "Advanced",
+          "entries": [
+            "ZK proofs",
+            "MPC",
+            "homomorphic",
+            "threshold signatures",
+            "secret sharing",
+            "PSI",
+            "PIR",
+            "ORAM",
+            "commitment",
+            "VRF",
+            "verifiable delay",
+            "functional encryption",
+            "searchable encryption",
+            "attribute-based"
+          ]
+        },
+        {
+          "name": "Randomness",
+          "entries": [
+            "CSPRNG",
+            "entropy",
+            "seeding",
+            "DRBG",
+            "TRNG",
+            "predictability",
+            "VM snapshots",
+            "nonce strategy",
+            "early boot entropy"
+          ]
+        },
+        {
+          "name": "Encryption placement",
+          "entries": [
+            "in transit",
+            "at rest",
+            "in use",
+            "field-level",
+            "end-to-end",
+            "client-side",
+            "searchable",
+            "tokenization",
+            "disk",
+            "database TDE",
+            "backup",
+            "key per tenant",
+            "crypto-shredding"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Infrastructure and cloud security",
+      "tier": 2,
+      "question": "How do I protect the ground itself?",
+      "level": "mid",
+      "roles": [
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "security"
+      ],
+      "topics": [
+        {
+          "name": "Cloud",
+          "entries": [
+            "IAM",
+            "least privilege",
+            "role assumption",
+            "metadata service",
+            "public buckets",
+            "security groups",
+            "CSPM",
+            "CIEM",
+            "CNAPP",
+            "workload identity",
+            "account isolation",
+            "logging",
+            "KMS",
+            "guardrails",
+            "shared responsibility",
+            "privilege paths"
+          ]
+        },
+        {
+          "name": "Containers and Kubernetes",
+          "entries": [
+            "image scanning",
+            "signing",
+            "admission",
+            "pod security",
+            "RBAC",
+            "secrets",
+            "network policy",
+            "runtime detection",
+            "escape",
+            "seccomp",
+            "AppArmor",
+            "SELinux",
+            "gVisor",
+            "supply chain",
+            "node isolation"
+          ]
+        },
+        {
+          "name": "Host",
+          "entries": [
+            "hardening",
+            "patching",
+            "EDR",
+            "file integrity",
+            "secure boot",
+            "TPM",
+            "disk encryption",
+            "least services",
+            "sudo",
+            "logs",
+            "CIS benchmark",
+            "kernel hardening",
+            "immutable OS",
+            "eBPF security"
+          ]
+        },
+        {
+          "name": "Network",
+          "entries": [
+            "firewall",
+            "IDS",
+            "IPS",
+            "WAF",
+            "DDoS protection",
+            "segmentation",
+            "VPN",
+            "zero trust",
+            "egress control",
+            "DNS security",
+            "TLS inspection",
+            "NAC",
+            "honeypots",
+            "bastion",
+            "rate limiting at edge"
+          ]
+        },
+        {
+          "name": "DDoS",
+          "entries": [
+            "volumetric",
+            "protocol",
+            "application",
+            "amplification",
+            "anycast",
+            "scrubbing",
+            "rate limit",
+            "SYN cookies",
+            "proof of work",
+            "CDN",
+            "autoscale risk",
+            "economic denial",
+            "carpet bombing",
+            "HTTP/2 rapid reset"
+          ]
+        },
+        {
+          "name": "Identity infrastructure",
+          "entries": [
+            "directory",
+            "SSO",
+            "PAM",
+            "JIT",
+            "service accounts",
+            "key rotation",
+            "conditional access",
+            "session",
+            "federation",
+            "break glass",
+            "tiering",
+            "phishing-resistant MFA",
+            "token theft defense"
+          ]
+        },
+        {
+          "name": "Hardware and confidential",
+          "entries": [
+            "TEE",
+            "SGX",
+            "SEV",
+            "TDX",
+            "Nitro Enclaves",
+            "TrustZone",
+            "attestation",
+            "secure element",
+            "side channels",
+            "Spectre",
+            "Meltdown",
+            "Rowhammer",
+            "supply chain implants",
+            "CHERI"
+          ]
+        },
+        {
+          "name": "Endpoint and corporate",
+          "entries": [
+            "MDM",
+            "EDR",
+            "email security",
+            "DLP",
+            "phishing",
+            "BYOD",
+            "patching",
+            "browser security",
+            "USB control",
+            "asset inventory",
+            "offboarding",
+            "secure enclave credentials"
+          ]
+        },
+        {
+          "name": "Email and domain",
+          "entries": [
+            "SPF",
+            "DKIM",
+            "DMARC",
+            "BIMI",
+            "MTA-STS",
+            "DNSSEC",
+            "CAA",
+            "lookalike domains",
+            "domain expiry",
+            "registrar lock",
+            "dangling DNS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Security operations",
+      "tier": 2,
+      "question": "How do I detect, respond, and recover?",
+      "level": "mid",
+      "roles": [
+        "sre",
+        "security"
+      ],
+      "topics": [
+        {
+          "name": "Detection",
+          "entries": [
+            "SIEM",
+            "EDR",
+            "XDR",
+            "NDR",
+            "UEBA",
+            "detection engineering",
+            "rules as code",
+            "threat hunting",
+            "canaries",
+            "deception",
+            "log sources",
+            "correlation",
+            "alert triage",
+            "ATT&CK coverage",
+            "Sigma",
+            "YARA"
+          ]
+        },
+        {
+          "name": "Response",
+          "entries": [
+            "containment",
+            "eradication",
+            "recovery",
+            "forensics",
+            "evidence",
+            "timeline",
+            "comms",
+            "legal",
+            "disclosure",
+            "ransomware",
+            "tabletop",
+            "runbooks",
+            "retainer",
+            "credential reset at scale",
+            "regulator notification"
+          ]
+        },
+        {
+          "name": "Vulnerability management",
+          "entries": [
+            "inventory",
+            "scanning",
+            "prioritization",
+            "patch",
+            "SLA",
+            "exceptions",
+            "SBOM",
+            "CVE",
+            "EPSS",
+            "zero-day response",
+            "attack surface management",
+            "reachability analysis"
+          ]
+        },
+        {
+          "name": "Offensive",
+          "entries": [
+            "pen test",
+            "red team",
+            "purple team",
+            "recon",
+            "exploitation",
+            "privilege escalation",
+            "lateral movement",
+            "persistence",
+            "C2 concepts",
+            "reporting",
+            "rules of engagement",
+            "CTF",
+            "bug bounty",
+            "adversary emulation"
+          ]
+        },
+        {
+          "name": "Forensics and reverse engineering",
+          "entries": [
+            "disk",
+            "memory",
+            "network",
+            "malware analysis",
+            "disassembly",
+            "debugging",
+            "sandboxing",
+            "decompilers",
+            "obfuscation",
+            "firmware analysis",
+            "chain of custody",
+            "timeline tools"
+          ]
+        },
+        {
+          "name": "Threat intelligence",
+          "entries": [
+            "IOC",
+            "TTP",
+            "feeds",
+            "actors",
+            "STIX/TAXII",
+            "diamond model",
+            "pyramid of pain",
+            "sharing",
+            "attribution limits",
+            "ISACs"
+          ]
+        },
+        {
+          "name": "Governance",
+          "entries": [
+            "policy",
+            "awareness",
+            "phishing simulation",
+            "vendor risk",
+            "metrics",
+            "audit",
+            "insurance",
+            "insider threat",
+            "board reporting",
+            "security architecture review",
+            "exceptions"
+          ]
+        },
+        {
+          "name": "Fraud and abuse operations",
+          "entries": [
+            "account takeover",
+            "bots",
+            "scraping",
+            "fake accounts",
+            "device intelligence",
+            "behavioral biometrics",
+            "challenge",
+            "link analysis",
+            "review tooling",
+            "labels",
+            "adversarial adaptation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Secure system design",
+      "tier": 3,
+      "question": "How do I make whole classes of attack impossible?",
+      "level": "senior",
+      "roles": [
+        "systems",
+        "security",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Isolation",
+          "entries": [
+            "process",
+            "VM",
+            "container",
+            "microVM",
+            "sandbox",
+            "WASM",
+            "seccomp",
+            "capabilities",
+            "site isolation",
+            "privilege separation",
+            "broker",
+            "multi-tenant isolation",
+            "language-based isolation",
+            "air gap",
+            "unikernel",
+            "enclave"
+          ]
+        },
+        {
+          "name": "Untrusted code execution",
+          "entries": [
+            "sandbox design",
+            "syscall filtering",
+            "resource limits",
+            "network egress",
+            "filesystem",
+            "time limits",
+            "escape detection",
+            "gVisor",
+            "Firecracker",
+            "isolates",
+            "side channels",
+            "warm pool hygiene"
+          ]
+        },
+        {
+          "name": "Authorization systems",
+          "entries": [
+            "Zanzibar design",
+            "consistency",
+            "caching",
+            "policy distribution",
+            "list endpoints",
+            "delegation",
+            "audit",
+            "explainability",
+            "scale",
+            "local evaluation",
+            "relationship graph",
+            "negative rules"
+          ]
+        },
+        {
+          "name": "Secure communication",
+          "entries": [
+            "E2EE messaging",
+            "group keys",
+            "key transparency",
+            "metadata protection",
+            "forward secrecy",
+            "post-compromise",
+            "backup",
+            "multi-device",
+            "abuse reporting under E2EE",
+            "sealed sender"
+          ]
+        },
+        {
+          "name": "Tamper evidence",
+          "entries": [
+            "append-only log",
+            "Merkle log",
+            "transparency log",
+            "signed audit",
+            "WORM",
+            "remote attestation",
+            "code transparency",
+            "witness cosigning",
+            "hash chaining",
+            "trusted timestamp"
+          ]
+        },
+        {
+          "name": "Trust bootstrapping",
+          "entries": [
+            "root of trust",
+            "secure introduction",
+            "TOFU",
+            "enrollment",
+            "device identity",
+            "provisioning",
+            "recovery",
+            "secret zero",
+            "attested enrollment",
+            "key ceremony"
+          ]
+        },
+        {
+          "name": "Resilience to compromise",
+          "entries": [
+            "segmentation",
+            "key compartmentalization",
+            "rotation",
+            "short-lived credentials",
+            "two-person rule",
+            "blast radius",
+            "recovery plan",
+            "immutable backup",
+            "crypto agility",
+            "canary credentials"
+          ]
+        },
+        {
+          "name": "Anonymous and private systems",
+          "entries": [
+            "Tor",
+            "mixnets",
+            "private relay",
+            "OHTTP",
+            "blind signatures",
+            "privacy pass",
+            "anonymous credentials",
+            "PIR",
+            "differential privacy",
+            "metadata resistance",
+            "cover traffic"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "name": "Delivery and release",
+  "about": "Getting change to users quickly without hurting them.",
+  "domains": [
+    {
+      "name": "Build and continuous integration",
+      "tier": 1,
+      "question": "How does source become a trustworthy artifact?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain"
+      ],
+      "topics": [
+        {
+          "name": "Build systems",
+          "entries": [
+            "Make",
+            "CMake",
+            "Gradle",
+            "Maven",
+            "Bazel",
+            "Buck2",
+            "Pants",
+            "Nx",
+            "Turborepo",
+            "Cargo",
+            "npm",
+            "Ninja",
+            "hermetic",
+            "incremental",
+            "remote cache",
+            "remote execution",
+            "reproducible",
+            "build graph",
+            "toolchains"
+          ]
+        },
+        {
+          "name": "CI pipelines",
+          "entries": [
+            "triggers",
+            "stages",
+            "matrix",
+            "caching",
+            "parallelism",
+            "affected tests",
+            "artifacts",
+            "secrets",
+            "runners",
+            "ephemeral",
+            "monorepo",
+            "merge queue",
+            "flaky handling",
+            "cost",
+            "pipeline as code",
+            "required checks",
+            "local reproducibility"
+          ]
+        },
+        {
+          "name": "Artifacts",
+          "entries": [
+            "registry",
+            "versioning",
+            "immutability",
+            "promotion",
+            "provenance",
+            "signing",
+            "SBOM",
+            "retention",
+            "container",
+            "package",
+            "multi-arch",
+            "metadata",
+            "build once deploy many"
+          ]
+        },
+        {
+          "name": "Supply chain",
+          "entries": [
+            "SLSA",
+            "Sigstore",
+            "in-toto",
+            "dependency pinning",
+            "lock files",
+            "vulnerability scan",
+            "typosquatting",
+            "dependency confusion",
+            "reproducible builds",
+            "hardened runners",
+            "OIDC deploy",
+            "VEX",
+            "trusted publishing",
+            "maintainer compromise"
+          ]
+        },
+        {
+          "name": "Platforms",
+          "entries": [
+            "GitHub Actions",
+            "GitLab CI",
+            "Jenkins",
+            "CircleCI",
+            "Buildkite",
+            "Tekton",
+            "Argo Workflows",
+            "TeamCity",
+            "Azure DevOps",
+            "Dagger",
+            "Drone"
+          ]
+        },
+        {
+          "name": "Quality gates",
+          "entries": [
+            "lint",
+            "types",
+            "unit",
+            "integration",
+            "coverage",
+            "security",
+            "license",
+            "performance",
+            "size",
+            "accessibility",
+            "contract",
+            "migration checks",
+            "review approvals"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deployment strategies",
+      "tier": 1,
+      "question": "How does a new version meet users?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "frontend",
+        "mobile",
+        "sre",
+        "devops"
+      ],
+      "topics": [
+        {
+          "name": "Strategies",
+          "entries": [
+            "recreate",
+            "rolling",
+            "blue/green",
+            "canary",
+            "shadow",
+            "A/B",
+            "ring",
+            "feature flag",
+            "dark launch",
+            "immutable",
+            "in-place",
+            "progressive delivery",
+            "region by region",
+            "wave",
+            "dogfood"
+          ]
+        },
+        {
+          "name": "Safety",
+          "entries": [
+            "automated analysis",
+            "health gates",
+            "rollback",
+            "roll forward",
+            "bake time",
+            "blast radius",
+            "freeze",
+            "version skew",
+            "schema compatibility",
+            "session draining",
+            "kill switch",
+            "emergency path",
+            "deploy locks"
+          ]
+        },
+        {
+          "name": "Database deploys",
+          "entries": [
+            "migrations",
+            "expand/contract",
+            "backfill",
+            "gated",
+            "backward compatible",
+            "rollback limits",
+            "online schema change",
+            "data fixes",
+            "order of code and schema"
+          ]
+        },
+        {
+          "name": "Client releases",
+          "entries": [
+            "mobile phased",
+            "desktop auto-update",
+            "forced upgrade",
+            "compatibility windows",
+            "API support",
+            "web cache busting",
+            "service worker update",
+            "firmware OTA",
+            "store review lead time"
+          ]
+        },
+        {
+          "name": "Release management",
+          "entries": [
+            "versioning",
+            "changelog",
+            "release trains",
+            "LTS",
+            "backports",
+            "cherry picks",
+            "release notes",
+            "approvals",
+            "calendar",
+            "hotfix",
+            "communication",
+            "release branches",
+            "deprecations"
+          ]
+        },
+        {
+          "name": "Deployment topologies",
+          "entries": [
+            "single tenant",
+            "multi-tenant",
+            "cell",
+            "region",
+            "on-prem customer",
+            "air-gapped",
+            "edge",
+            "hybrid",
+            "appliance",
+            "BYOC",
+            "marketplace image"
+          ]
+        },
+        {
+          "name": "Progressive delivery tooling",
+          "entries": [
+            "Argo Rollouts",
+            "Flagger",
+            "Spinnaker",
+            "LaunchDarkly",
+            "Unleash",
+            "service mesh split",
+            "gateway split",
+            "experiment linkage",
+            "automated verdicts"
+          ]
+        },
+        {
+          "name": "Launch",
+          "entries": [
+            "launch checklist",
+            "capacity",
+            "comms",
+            "support readiness",
+            "rollback plan",
+            "war room",
+            "marketing sync",
+            "legal",
+            "gradual exposure",
+            "status page",
+            "post-launch review"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "name": "Web client engineering",
+  "about": "Everything between the URL bar and the pixel.",
+  "domains": [
+    {
+      "name": "Browser and platform",
+      "tier": 1,
+      "question": "What machine am I programming?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "frontend",
+        "fullstack",
+        "security",
+        "qa",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Rendering pipeline",
+          "entries": [
+            "parsing",
+            "DOM",
+            "CSSOM",
+            "style",
+            "layout",
+            "paint",
+            "composite",
+            "layers",
+            "reflow triggers",
+            "GPU rasterization",
+            "frame budget",
+            "preload scanner"
+          ]
+        },
+        {
+          "name": "JavaScript runtime",
+          "entries": [
+            "event loop",
+            "tasks",
+            "microtasks",
+            "rendering steps",
+            "V8 tiers",
+            "hidden classes",
+            "GC",
+            "closures",
+            "prototypes",
+            "modules",
+            "workers",
+            "SharedArrayBuffer",
+            "WASM",
+            "AbortController"
+          ]
+        },
+        {
+          "name": "Networking",
+          "entries": [
+            "fetch",
+            "streams",
+            "preload",
+            "prefetch",
+            "preconnect",
+            "priority hints",
+            "early hints",
+            "speculation rules",
+            "service worker",
+            "cache API",
+            "WebSocket",
+            "SSE",
+            "WebTransport",
+            "WebRTC",
+            "HTTP cache",
+            "beacon"
+          ]
+        },
+        {
+          "name": "Storage",
+          "entries": [
+            "cookies",
+            "localStorage",
+            "sessionStorage",
+            "IndexedDB",
+            "OPFS",
+            "Cache Storage",
+            "quota",
+            "eviction",
+            "partitioning",
+            "storage access",
+            "SQLite in WASM"
+          ]
+        },
+        {
+          "name": "Platform APIs",
+          "entries": [
+            "Intersection Observer",
+            "Resize Observer",
+            "Mutation Observer",
+            "History",
+            "Navigation",
+            "View Transitions",
+            "Web Components",
+            "Shadow DOM",
+            "Canvas",
+            "WebGL",
+            "WebGPU",
+            "WebAudio",
+            "WebCodecs",
+            "clipboard",
+            "drag and drop",
+            "file system",
+            "notifications",
+            "payment",
+            "WebAuthn",
+            "geolocation",
+            "WebUSB",
+            "WebNN",
+            "popover",
+            "dialog",
+            "Temporal",
+            "Intl"
+          ]
+        },
+        {
+          "name": "Security model",
+          "entries": [
+            "same origin",
+            "site isolation",
+            "CORS",
+            "CORP",
+            "COEP",
+            "COOP",
+            "CSP",
+            "SRI",
+            "Trusted Types",
+            "sandboxed iframe",
+            "SameSite cookies",
+            "permissions policy",
+            "mixed content",
+            "referrer policy"
+          ]
+        },
+        {
+          "name": "CSS",
+          "entries": [
+            "cascade",
+            "specificity",
+            "layers",
+            "box model",
+            "flex",
+            "grid",
+            "subgrid",
+            "container queries",
+            "custom properties",
+            "logical properties",
+            "positioning",
+            "stacking context",
+            "containment",
+            ":has",
+            "nesting",
+            "anchor positioning",
+            "scroll-driven animation",
+            "media queries",
+            "print"
+          ]
+        },
+        {
+          "name": "HTML",
+          "entries": [
+            "semantics",
+            "forms",
+            "media",
+            "responsive images",
+            "template",
+            "dialog",
+            "details",
+            "metadata",
+            "structured data",
+            "inert",
+            "lazy loading",
+            "iframe"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frontend architecture",
+      "tier": 1,
+      "question": "How is a large interface organized?",
+      "level": "mid",
+      "roles": [
+        "frontend",
+        "fullstack",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Rendering strategies",
+          "entries": [
+            "static",
+            "SSG",
+            "SSR",
+            "CSR",
+            "ISR",
+            "streaming SSR",
+            "islands",
+            "resumability",
+            "server components",
+            "partial prerendering",
+            "edge rendering",
+            "hydration",
+            "MPA",
+            "SPA",
+            "progressive enhancement",
+            "HTMX style"
+          ]
+        },
+        {
+          "name": "State",
+          "entries": [
+            "local",
+            "server state",
+            "global",
+            "URL state",
+            "form state",
+            "derived state",
+            "reactive signals",
+            "immutable",
+            "atoms",
+            "Redux/Flux",
+            "state machines",
+            "normalized cache",
+            "optimistic update",
+            "undo",
+            "CRDT state"
+          ]
+        },
+        {
+          "name": "Component design",
+          "entries": [
+            "composition",
+            "headless",
+            "controlled versus uncontrolled",
+            "slots",
+            "render props",
+            "compound",
+            "container and presentational",
+            "hooks",
+            "error boundaries",
+            "suspense",
+            "portals",
+            "virtualization"
+          ]
+        },
+        {
+          "name": "Frameworks",
+          "entries": [
+            "React",
+            "Vue",
+            "Svelte",
+            "Solid",
+            "Angular",
+            "Qwik",
+            "Lit",
+            "Preact",
+            "Astro",
+            "Next",
+            "Nuxt",
+            "SvelteKit",
+            "Remix",
+            "HTMX",
+            "Alpine",
+            "Web Components",
+            "Elm"
+          ]
+        },
+        {
+          "name": "Data fetching",
+          "entries": [
+            "REST",
+            "GraphQL client",
+            "tRPC",
+            "caching",
+            "invalidation",
+            "prefetch",
+            "waterfalls",
+            "batching",
+            "pagination",
+            "real-time subscriptions",
+            "stale while revalidate",
+            "BFF"
+          ]
+        },
+        {
+          "name": "Micro-frontends",
+          "entries": [
+            "module federation",
+            "iframes",
+            "web components",
+            "build-time composition",
+            "edge composition",
+            "shared dependencies",
+            "design consistency",
+            "routing",
+            "team ownership"
+          ]
+        },
+        {
+          "name": "Styling architecture",
+          "entries": [
+            "CSS modules",
+            "utility-first",
+            "CSS-in-JS",
+            "BEM",
+            "layers",
+            "tokens",
+            "theming",
+            "critical CSS",
+            "scoping",
+            "zero-runtime"
+          ]
+        },
+        {
+          "name": "Build tooling",
+          "entries": [
+            "bundlers (Vite, webpack, esbuild, Rollup, Rspack, Turbopack)",
+            "transpilers",
+            "tree shaking",
+            "code splitting",
+            "source maps",
+            "HMR",
+            "minification",
+            "polyfills",
+            "browserslist",
+            "monorepo",
+            "package managers",
+            "import maps"
+          ]
+        },
+        {
+          "name": "Type systems",
+          "entries": [
+            "TypeScript",
+            "generics",
+            "discriminated unions",
+            "schema validation",
+            "codegen",
+            "strictness",
+            "declaration files",
+            "variance",
+            "branded types"
+          ]
+        },
+        {
+          "name": "Testing",
+          "entries": [
+            "unit",
+            "component",
+            "interaction",
+            "visual regression",
+            "end to end",
+            "accessibility",
+            "contract",
+            "mock service",
+            "flaky control",
+            "cross-browser",
+            "storybook"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frontend performance",
+      "tier": 1,
+      "question": "How does it feel instant?",
+      "level": "mid",
+      "roles": [
+        "frontend",
+        "fullstack"
+      ],
+      "topics": [
+        {
+          "name": "Metrics",
+          "entries": [
+            "LCP",
+            "INP",
+            "CLS",
+            "TTFB",
+            "FCP",
+            "TBT",
+            "long tasks",
+            "RUM",
+            "lab versus field",
+            "performance budgets",
+            "percentile tracking"
+          ]
+        },
+        {
+          "name": "Loading",
+          "entries": [
+            "critical path",
+            "code split",
+            "lazy load",
+            "image optimization",
+            "font strategy",
+            "compression",
+            "caching headers",
+            "CDN",
+            "HTTP/3",
+            "resource hints",
+            "third-party control",
+            "bundle analysis"
+          ]
+        },
+        {
+          "name": "Runtime",
+          "entries": [
+            "rendering cost",
+            "memoization",
+            "virtualization",
+            "debouncing",
+            "throttling",
+            "workers",
+            "layout thrash",
+            "passive listeners",
+            "memory leaks",
+            "requestIdleCallback",
+            "scheduler",
+            "content-visibility"
+          ]
+        },
+        {
+          "name": "Media",
+          "entries": [
+            "responsive images",
+            "AVIF/WebP",
+            "placeholders",
+            "adaptive streaming",
+            "video poster",
+            "sprite",
+            "SVG optimization",
+            "lazy decode"
+          ]
+        },
+        {
+          "name": "Real-time rendering",
+          "entries": [
+            "requestAnimationFrame",
+            "canvas batching",
+            "WebGL instancing",
+            "offscreen canvas",
+            "frame pacing",
+            "dirty rectangles",
+            "level of detail"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Web product concerns",
+      "tier": 2,
+      "question": "What else does a production web client need?",
+      "level": "mid",
+      "roles": [
+        "frontend",
+        "fullstack",
+        "pm"
+      ],
+      "topics": [
+        {
+          "name": "SEO and discovery",
+          "entries": [
+            "crawlability",
+            "sitemap",
+            "canonical",
+            "structured data",
+            "metadata",
+            "Open Graph",
+            "rendering for bots",
+            "Core Web Vitals",
+            "robots",
+            "AI crawlers",
+            "llms.txt",
+            "internal linking"
+          ]
+        },
+        {
+          "name": "Analytics",
+          "entries": [
+            "event taxonomy",
+            "tag manager",
+            "consent",
+            "attribution",
+            "session",
+            "funnels",
+            "server-side tracking",
+            "privacy-preserving measurement",
+            "bot filtering"
+          ]
+        },
+        {
+          "name": "Authentication in the browser",
+          "entries": [
+            "session cookies",
+            "tokens",
+            "BFF",
+            "silent refresh",
+            "passkeys",
+            "OAuth PKCE",
+            "logout",
+            "multi-tab sync",
+            "CSRF",
+            "storage risk"
+          ]
+        },
+        {
+          "name": "Offline and PWA",
+          "entries": [
+            "service worker strategies",
+            "background sync",
+            "install",
+            "push",
+            "update flow",
+            "conflict resolution",
+            "cache versioning",
+            "offline UX"
+          ]
+        },
+        {
+          "name": "Real-time UI",
+          "entries": [
+            "presence",
+            "live cursors",
+            "subscriptions",
+            "reconnection",
+            "backoff",
+            "ordering",
+            "missed event recovery",
+            "tab coordination"
+          ]
+        },
+        {
+          "name": "Rich editing",
+          "entries": [
+            "contenteditable",
+            "ProseMirror-style models",
+            "selection",
+            "IME",
+            "paste sanitization",
+            "markdown",
+            "collaborative editing",
+            "undo stack"
+          ]
+        },
+        {
+          "name": "Frontend observability",
+          "entries": [
+            "error tracking",
+            "source maps",
+            "session replay",
+            "RUM",
+            "breadcrumb",
+            "release health",
+            "user feedback",
+            "log sampling"
+          ]
+        },
+        {
+          "name": "Email and document rendering",
+          "entries": [
+            "HTML email constraints",
+            "PDF generation",
+            "print CSS",
+            "dark mode email",
+            "attachments",
+            "previews"
+          ]
+        },
+        {
+          "name": "Browser extensions",
+          "entries": [
+            "manifest v3",
+            "content scripts",
+            "background worker",
+            "permissions",
+            "messaging",
+            "stores",
+            "isolated worlds"
+          ]
+        }
+      ]
+    }
+  ]
+}

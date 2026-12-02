@@ -1,0 +1,506 @@
+{
+  "name": "Embedded, IoT and robotics",
+  "about": "Software with mass, voltage, and deadlines.",
+  "domains": [
+    {
+      "name": "Embedded systems",
+      "tier": 4,
+      "question": "How do I program a thing with no operating system?",
+      "level": "junior",
+      "roles": [
+        "embedded"
+      ],
+      "fields": [
+        "iot",
+        "automotive",
+        "aerospace",
+        "manufacturing",
+        "energy",
+        "healthcare",
+        "telecom"
+      ],
+      "topics": [
+        {
+          "name": "Microcontrollers",
+          "entries": [
+            "ARM Cortex-M",
+            "RISC-V",
+            "AVR",
+            "ESP32",
+            "GPIO",
+            "timers",
+            "PWM",
+            "ADC",
+            "DAC",
+            "DMA",
+            "interrupts",
+            "watchdog",
+            "memory map",
+            "registers",
+            "bootloader"
+          ]
+        },
+        {
+          "name": "Buses and peripherals",
+          "entries": [
+            "I2C",
+            "SPI",
+            "UART",
+            "CAN",
+            "LIN",
+            "USB",
+            "I2S",
+            "1-Wire",
+            "RS-485",
+            "Modbus",
+            "SDIO",
+            "MIPI",
+            "JTAG",
+            "SWD"
+          ]
+        },
+        {
+          "name": "Firmware architecture",
+          "entries": [
+            "super loop",
+            "interrupt driven",
+            "RTOS tasks",
+            "state machines",
+            "HAL",
+            "driver layers",
+            "event-driven",
+            "cooperative scheduler",
+            "ISR discipline",
+            "ring buffer"
+          ]
+        },
+        {
+          "name": "Real-time",
+          "entries": [
+            "hard versus soft",
+            "worst-case execution time",
+            "rate monotonic",
+            "earliest deadline first",
+            "priority inversion",
+            "priority inheritance",
+            "jitter",
+            "determinism",
+            "response time analysis",
+            "mixed criticality"
+          ]
+        },
+        {
+          "name": "RTOS",
+          "entries": [
+            "FreeRTOS",
+            "Zephyr",
+            "QNX",
+            "VxWorks",
+            "RTEMS",
+            "ThreadX",
+            "NuttX",
+            "RT-Linux",
+            "seL4",
+            "AUTOSAR OS"
+          ]
+        },
+        {
+          "name": "Constraints",
+          "entries": [
+            "RAM budget",
+            "flash wear",
+            "stack depth",
+            "power",
+            "brownout",
+            "fixed point",
+            "code size",
+            "endianness",
+            "static allocation",
+            "MISRA C",
+            "volatile",
+            "memory barriers"
+          ]
+        },
+        {
+          "name": "Power",
+          "entries": [
+            "sleep modes",
+            "duty cycling",
+            "energy harvesting",
+            "battery models",
+            "wake sources",
+            "current profiling",
+            "low-power radio",
+            "power budget"
+          ]
+        },
+        {
+          "name": "Debugging",
+          "entries": [
+            "logic analyzer",
+            "oscilloscope",
+            "JTAG",
+            "semihosting",
+            "fault handlers",
+            "trace",
+            "HIL",
+            "emulators (QEMU, Renode)",
+            "printf cost",
+            "unit test on host"
+          ]
+        },
+        {
+          "name": "Embedded Linux",
+          "entries": [
+            "device tree",
+            "U-Boot",
+            "Buildroot",
+            "Yocto",
+            "kernel modules",
+            "rootfs",
+            "init",
+            "A/B partitions",
+            "secure boot",
+            "cross compile",
+            "board support package"
+          ]
+        },
+        {
+          "name": "Calibration and physics",
+          "entries": [
+            "sensor noise",
+            "drift",
+            "offset",
+            "filtering",
+            "debounce",
+            "unit conversion",
+            "temperature compensation",
+            "tolerance",
+            "clock drift",
+            "tuning knobs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IoT systems",
+      "tier": 4,
+      "question": "How do millions of things talk safely?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "embedded",
+        "cloud",
+        "architect"
+      ],
+      "fields": [
+        "iot",
+        "manufacturing",
+        "energy",
+        "automotive",
+        "logistics",
+        "healthcare",
+        "science"
+      ],
+      "topics": [
+        {
+          "name": "Connectivity",
+          "entries": [
+            "Wi-Fi",
+            "BLE",
+            "Zigbee",
+            "Thread",
+            "Matter",
+            "Z-Wave",
+            "LoRaWAN",
+            "NB-IoT",
+            "LTE-M",
+            "Sigfox",
+            "6LoWPAN",
+            "satellite IoT",
+            "mesh"
+          ]
+        },
+        {
+          "name": "Protocols",
+          "entries": [
+            "MQTT",
+            "MQTT-SN",
+            "CoAP",
+            "LwM2M",
+            "AMQP",
+            "OPC UA",
+            "Sparkplug",
+            "HTTP",
+            "DDS",
+            "retained messages",
+            "QoS levels",
+            "last will"
+          ]
+        },
+        {
+          "name": "Device management",
+          "entries": [
+            "provisioning",
+            "identity",
+            "certificate",
+            "shadow/twin",
+            "configuration",
+            "inventory",
+            "health",
+            "remote commands",
+            "decommission",
+            "fleet segmentation"
+          ]
+        },
+        {
+          "name": "OTA",
+          "entries": [
+            "A/B update",
+            "delta",
+            "signing",
+            "rollback",
+            "staged rollout",
+            "anti-rollback",
+            "power-loss safety",
+            "dependency",
+            "brick recovery",
+            "campaign management"
+          ]
+        },
+        {
+          "name": "Edge",
+          "entries": [
+            "gateway",
+            "local inference",
+            "buffering",
+            "store and forward",
+            "edge rules",
+            "offline autonomy",
+            "time sync",
+            "edge orchestration",
+            "digital twin"
+          ]
+        },
+        {
+          "name": "Telemetry pipeline",
+          "entries": [
+            "ingestion",
+            "time-series",
+            "downsampling",
+            "alerting",
+            "anomaly detection",
+            "dead-band",
+            "batching",
+            "schema evolution",
+            "late data",
+            "deduplication"
+          ]
+        },
+        {
+          "name": "IoT security",
+          "entries": [
+            "secure element",
+            "TPM",
+            "secure boot",
+            "unique keys",
+            "supply chain",
+            "side channel",
+            "physical tamper",
+            "network segmentation",
+            "ETSI EN 303 645",
+            "SBOM",
+            "lifecycle support"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Robotics and control",
+      "tier": 4,
+      "question": "How does software move matter without breaking it?",
+      "level": "mid",
+      "roles": [
+        "embedded",
+        "research"
+      ],
+      "fields": [
+        "automotive",
+        "aerospace",
+        "manufacturing",
+        "logistics",
+        "iot"
+      ],
+      "topics": [
+        {
+          "name": "Control theory",
+          "entries": [
+            "PID",
+            "feedforward",
+            "state space",
+            "stability",
+            "LQR",
+            "MPC",
+            "adaptive control",
+            "transfer functions",
+            "Bode",
+            "Nyquist",
+            "sampling",
+            "windup",
+            "control barrier functions"
+          ]
+        },
+        {
+          "name": "State estimation",
+          "entries": [
+            "Kalman filter",
+            "EKF",
+            "UKF",
+            "particle filter",
+            "sensor fusion",
+            "SLAM",
+            "odometry",
+            "IMU integration",
+            "observability",
+            "factor graphs"
+          ]
+        },
+        {
+          "name": "Perception",
+          "entries": [
+            "camera models",
+            "calibration",
+            "lidar",
+            "radar",
+            "depth",
+            "object detection",
+            "segmentation",
+            "tracking",
+            "point clouds",
+            "stereo",
+            "optical flow"
+          ]
+        },
+        {
+          "name": "Planning",
+          "entries": [
+            "configuration space",
+            "A*",
+            "D*",
+            "RRT",
+            "PRM",
+            "trajectory optimization",
+            "behavior trees",
+            "task planning",
+            "collision checking",
+            "multi-agent planning"
+          ]
+        },
+        {
+          "name": "Kinematics and dynamics",
+          "entries": [
+            "forward",
+            "inverse",
+            "Jacobian",
+            "rigid body",
+            "quaternions",
+            "transforms",
+            "contact",
+            "friction",
+            "actuator models"
+          ]
+        },
+        {
+          "name": "Frameworks",
+          "entries": [
+            "ROS 2",
+            "DDS",
+            "Gazebo",
+            "Isaac",
+            "MuJoCo",
+            "MoveIt",
+            "Nav2",
+            "simulation",
+            "sim to real",
+            "hardware in the loop",
+            "bag replay"
+          ]
+        },
+        {
+          "name": "Autonomous vehicles",
+          "fields": [
+            "automotive",
+            "mobility",
+            "logistics"
+          ],
+          "entries": [
+            "localization",
+            "HD maps",
+            "prediction",
+            "planning",
+            "safety driver",
+            "disengagement",
+            "scenario simulation",
+            "data engine",
+            "ODD",
+            "redundancy",
+            "teleoperation"
+          ]
+        },
+        {
+          "name": "Drones and space",
+          "fields": [
+            "aerospace",
+            "logistics",
+            "science"
+          ],
+          "entries": [
+            "flight controller",
+            "attitude control",
+            "telemetry",
+            "MAVLink",
+            "orbital mechanics",
+            "radiation",
+            "ground segment",
+            "delay-tolerant networking",
+            "autonomy"
+          ]
+        },
+        {
+          "name": "Functional safety",
+          "entries": [
+            "hazard analysis",
+            "safe state",
+            "watchdog",
+            "redundancy",
+            "diverse implementation",
+            "safety PLC",
+            "interlocks",
+            "FMEDA",
+            "STPA",
+            "human robot safety"
+          ]
+        },
+        {
+          "name": "Industrial automation",
+          "fields": [
+            "manufacturing",
+            "energy"
+          ],
+          "entries": [
+            "PLC languages",
+            "ladder logic",
+            "fieldbus",
+            "EtherCAT",
+            "PROFINET",
+            "HMI",
+            "historian",
+            "batch control",
+            "ISA-95",
+            "digital twin"
+          ]
+        }
+      ]
+    }
+  ]
+}

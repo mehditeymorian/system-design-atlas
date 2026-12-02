@@ -1,0 +1,914 @@
+{
+  "name": "Databases",
+  "about": "Remembering correctly, forever, under concurrency.",
+  "domains": [
+    {
+      "name": "Using databases well",
+      "tier": 1,
+      "question": "What must every engineer know to use one safely?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "data",
+        "analyst",
+        "ml",
+        "dba",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "SQL",
+          "entries": [
+            "select",
+            "joins (inner, outer, semi, anti, lateral)",
+            "grouping",
+            "window functions",
+            "CTE",
+            "recursive CTE",
+            "set operations",
+            "grouping sets",
+            "pivot",
+            "upsert",
+            "merge",
+            "returning",
+            "JSON operators",
+            "full text",
+            "stored procedures",
+            "triggers",
+            "views",
+            "dynamic SQL",
+            "prepared statements"
+          ]
+        },
+        {
+          "name": "Indexing",
+          "entries": [
+            "B-tree",
+            "hash",
+            "composite order",
+            "covering",
+            "partial",
+            "expression",
+            "GIN",
+            "GiST",
+            "BRIN",
+            "bitmap",
+            "full text",
+            "spatial",
+            "vector",
+            "clustered",
+            "index-only scan",
+            "selectivity",
+            "write cost",
+            "unused index",
+            "index skip scan"
+          ]
+        },
+        {
+          "name": "Query tuning",
+          "entries": [
+            "explain plan",
+            "statistics",
+            "cardinality estimates",
+            "join order",
+            "sargability",
+            "parameter sniffing",
+            "hints",
+            "pagination",
+            "batching",
+            "N+1",
+            "temp tables",
+            "materialization",
+            "plan cache",
+            "partition pruning"
+          ]
+        },
+        {
+          "name": "Transactions",
+          "entries": [
+            "ACID",
+            "isolation levels",
+            "dirty read",
+            "non-repeatable read",
+            "phantom",
+            "write skew",
+            "lost update",
+            "read skew",
+            "serializable",
+            "snapshot",
+            "savepoints",
+            "deadlocks",
+            "retry logic",
+            "long transactions",
+            "nested transaction"
+          ]
+        },
+        {
+          "name": "Locking",
+          "entries": [
+            "row",
+            "page",
+            "table",
+            "intent",
+            "gap",
+            "next-key",
+            "predicate",
+            "advisory",
+            "optimistic",
+            "pessimistic",
+            "select for update",
+            "skip locked",
+            "nowait",
+            "lock escalation",
+            "metadata lock"
+          ]
+        },
+        {
+          "name": "Access layers",
+          "entries": [
+            "ORM",
+            "query builder",
+            "raw SQL",
+            "migrations",
+            "connection pool",
+            "prepared statements",
+            "lazy loading",
+            "batch insert",
+            "COPY",
+            "read replica routing",
+            "transaction scope",
+            "schema drift",
+            "repository"
+          ]
+        },
+        {
+          "name": "Schema change",
+          "entries": [
+            "online DDL",
+            "expand/contract",
+            "backfill",
+            "concurrent index",
+            "default columns",
+            "constraint validation",
+            "lock timeout",
+            "rollback",
+            "ghost table tools (gh-ost, pt-osc, pgroll)"
+          ]
+        },
+        {
+          "name": "Operations",
+          "entries": [
+            "backup",
+            "PITR",
+            "vacuum",
+            "analyze",
+            "bloat",
+            "replication lag",
+            "failover",
+            "connection limits",
+            "monitoring",
+            "upgrade",
+            "capacity",
+            "parameter tuning",
+            "archiving",
+            "slow query log"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Database families",
+      "tier": 2,
+      "question": "Which kind of database fits this data and these queries?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "fullstack",
+        "data",
+        "dba",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Relational",
+          "entries": [
+            "PostgreSQL",
+            "MySQL",
+            "MariaDB",
+            "SQL Server",
+            "Oracle",
+            "DB2",
+            "SQLite",
+            "Aurora",
+            "AlloyDB",
+            "Neon",
+            "PlanetScale"
+          ]
+        },
+        {
+          "name": "Distributed SQL",
+          "entries": [
+            "Spanner",
+            "CockroachDB",
+            "TiDB",
+            "YugabyteDB",
+            "Vitess",
+            "Citus",
+            "FoundationDB layers",
+            "Aurora DSQL",
+            "OceanBase",
+            "HTAP systems"
+          ]
+        },
+        {
+          "name": "Document",
+          "entries": [
+            "MongoDB",
+            "Couchbase",
+            "Firestore",
+            "DocumentDB",
+            "RavenDB",
+            "CouchDB",
+            "JSONB in Postgres"
+          ]
+        },
+        {
+          "name": "Key-value",
+          "entries": [
+            "Redis",
+            "Valkey",
+            "Memcached",
+            "DynamoDB",
+            "RocksDB",
+            "LevelDB",
+            "LMDB",
+            "Badger",
+            "etcd",
+            "Riak",
+            "Aerospike",
+            "FoundationDB",
+            "TiKV"
+          ]
+        },
+        {
+          "name": "Wide column",
+          "entries": [
+            "Cassandra",
+            "ScyllaDB",
+            "HBase",
+            "Bigtable",
+            "Accumulo"
+          ]
+        },
+        {
+          "name": "Graph",
+          "entries": [
+            "Neo4j",
+            "JanusGraph",
+            "Neptune",
+            "Dgraph",
+            "TigerGraph",
+            "Memgraph",
+            "NebulaGraph",
+            "Kuzu",
+            "Cypher",
+            "Gremlin",
+            "SPARQL",
+            "GQL"
+          ]
+        },
+        {
+          "name": "Time series",
+          "entries": [
+            "InfluxDB",
+            "TimescaleDB",
+            "Prometheus",
+            "VictoriaMetrics",
+            "QuestDB",
+            "TDengine",
+            "M3",
+            "kdb+"
+          ]
+        },
+        {
+          "name": "Analytical",
+          "entries": [
+            "ClickHouse",
+            "DuckDB",
+            "BigQuery",
+            "Snowflake",
+            "Redshift",
+            "Druid",
+            "Pinot",
+            "StarRocks",
+            "Doris",
+            "Vertica",
+            "Greenplum",
+            "Databricks SQL",
+            "Trino",
+            "Synapse"
+          ]
+        },
+        {
+          "name": "Search",
+          "entries": [
+            "Elasticsearch",
+            "OpenSearch",
+            "Solr",
+            "Lucene",
+            "Meilisearch",
+            "Typesense",
+            "Vespa",
+            "Tantivy",
+            "Quickwit",
+            "Sphinx"
+          ]
+        },
+        {
+          "name": "Vector",
+          "entries": [
+            "pgvector",
+            "Milvus",
+            "Qdrant",
+            "Weaviate",
+            "Pinecone",
+            "LanceDB",
+            "Chroma",
+            "FAISS",
+            "Vespa",
+            "Turbopuffer"
+          ]
+        },
+        {
+          "name": "Spatial",
+          "entries": [
+            "PostGIS",
+            "SpatiaLite",
+            "GeoMesa",
+            "Oracle Spatial",
+            "Tile38",
+            "H3 tables",
+            "spatial joins",
+            "raster stores"
+          ]
+        },
+        {
+          "name": "Ledger and immutable",
+          "entries": [
+            "TigerBeetle",
+            "immudb",
+            "Datomic",
+            "XTDB",
+            "Dolt",
+            "ledger tables",
+            "event stores (EventStoreDB/Kurrent)",
+            "append-only logs"
+          ]
+        },
+        {
+          "name": "Embedded and edge",
+          "entries": [
+            "SQLite",
+            "DuckDB",
+            "LMDB",
+            "Realm",
+            "ObjectBox",
+            "libSQL/Turso",
+            "PouchDB",
+            "PGlite",
+            "Berkeley DB"
+          ]
+        },
+        {
+          "name": "In-memory",
+          "entries": [
+            "VoltDB",
+            "SAP HANA",
+            "MemSQL/SingleStore",
+            "Hazelcast",
+            "Ignite",
+            "Redis",
+            "Tarantool",
+            "Dragonfly"
+          ]
+        },
+        {
+          "name": "Multi-model and others",
+          "entries": [
+            "ArangoDB",
+            "Cosmos DB",
+            "SurrealDB",
+            "array databases (SciDB, TileDB)",
+            "object databases",
+            "XML databases",
+            "deductive databases",
+            "stream databases (Materialize, RisingWave)"
+          ]
+        },
+        {
+          "name": "Polyglot selection",
+          "entries": [
+            "access pattern",
+            "consistency",
+            "scale",
+            "query flexibility",
+            "operations burden",
+            "cost",
+            "ecosystem",
+            "failure model",
+            "migration path",
+            "benchmark honesty (TPC, YCSB, Jepsen reports)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Database internals",
+      "tier": 3,
+      "question": "How would I build one?",
+      "level": "senior",
+      "roles": [
+        "systems",
+        "research",
+        "dba"
+      ],
+      "topics": [
+        {
+          "name": "Storage engines",
+          "entries": [
+            "B+ tree",
+            "LSM tree",
+            "heap files",
+            "log-structured",
+            "slotted page",
+            "copy-on-write B-tree",
+            "Bw-tree",
+            "fractal tree",
+            "append-only",
+            "PAX",
+            "columnar",
+            "hybrid",
+            "clustered",
+            "hash index",
+            "WiscKey"
+          ]
+        },
+        {
+          "name": "Buffer management",
+          "entries": [
+            "buffer pool",
+            "page replacement",
+            "pinning",
+            "dirty pages",
+            "mmap trade-off",
+            "O_DIRECT",
+            "prefetch",
+            "clock sweep",
+            "double buffering",
+            "NUMA",
+            "pointer swizzling"
+          ]
+        },
+        {
+          "name": "Durability",
+          "entries": [
+            "WAL",
+            "ARIES",
+            "redo",
+            "undo",
+            "checkpoint",
+            "fsync",
+            "group commit",
+            "torn pages",
+            "full page write",
+            "shadow paging",
+            "crash recovery",
+            "logical versus physical log",
+            "steal and no-force"
+          ]
+        },
+        {
+          "name": "LSM details",
+          "entries": [
+            "memtable",
+            "SSTable",
+            "compaction (leveled, tiered, FIFO)",
+            "Bloom filters",
+            "write/read/space amplification (RUM)",
+            "tombstones",
+            "block cache",
+            "merge operators",
+            "range filters",
+            "write stalls"
+          ]
+        },
+        {
+          "name": "Concurrency control",
+          "entries": [
+            "2PL",
+            "MVCC",
+            "OCC",
+            "timestamp ordering",
+            "SSI",
+            "predicate locks",
+            "deadlock detection",
+            "wait-die",
+            "version GC",
+            "snapshot",
+            "HOT",
+            "epoch",
+            "Silo",
+            "Hekaton",
+            "latch versus lock",
+            "lock-free index"
+          ]
+        },
+        {
+          "name": "Query processing",
+          "entries": [
+            "parser",
+            "binder",
+            "rewriter",
+            "optimizer",
+            "cost model",
+            "cardinality",
+            "join enumeration",
+            "Volcano",
+            "Cascades",
+            "vectorized",
+            "compiled (push)",
+            "morsel-driven parallelism",
+            "adaptive execution",
+            "subquery decorrelation",
+            "late materialization"
+          ]
+        },
+        {
+          "name": "Operators",
+          "entries": [
+            "scan",
+            "filter",
+            "hash join",
+            "sort-merge join",
+            "nested loop",
+            "index join",
+            "worst-case optimal join",
+            "hash aggregate",
+            "external sort",
+            "spill",
+            "exchange",
+            "top-N",
+            "window",
+            "semi-join reduction",
+            "runtime filters"
+          ]
+        },
+        {
+          "name": "Columnar execution",
+          "entries": [
+            "encoding",
+            "zone maps",
+            "SIMD",
+            "late materialization",
+            "data skipping",
+            "dictionary",
+            "bit packing",
+            "segment elimination",
+            "sparse index",
+            "vector batches"
+          ]
+        },
+        {
+          "name": "Distributed query",
+          "entries": [
+            "shuffle",
+            "broadcast",
+            "colocated join",
+            "partition pruning",
+            "two-phase aggregate",
+            "exchange",
+            "pushdown",
+            "distributed optimizer",
+            "straggler",
+            "skew join",
+            "cost of network"
+          ]
+        },
+        {
+          "name": "Catalog and system",
+          "entries": [
+            "system catalog",
+            "DDL transactionality",
+            "statistics",
+            "extension",
+            "type system",
+            "wire protocol",
+            "session",
+            "memory contexts",
+            "scheduler",
+            "admission control",
+            "resource groups",
+            "parallel workers"
+          ]
+        },
+        {
+          "name": "Modern directions",
+          "entries": [
+            "disaggregated storage",
+            "serverless database",
+            "HTAP",
+            "learned indexes",
+            "self-driving tuning",
+            "GPU databases",
+            "persistent memory",
+            "NVMe-native",
+            "CXL",
+            "zero-copy clones and branching",
+            "object-store native"
+          ]
+        },
+        {
+          "name": "Correctness testing",
+          "entries": [
+            "Jepsen",
+            "Elle",
+            "SQLancer",
+            "deterministic simulation",
+            "crash injection",
+            "fuzzing",
+            "metamorphic tests",
+            "isolation checkers",
+            "TLA+ models",
+            "consistency oracle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Transactions across boundaries",
+      "tier": 2,
+      "question": "How do several stores change together or not at all?",
+      "level": "senior",
+      "roles": [
+        "backend",
+        "dba",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Atomic commit",
+          "entries": [
+            "2PC",
+            "3PC",
+            "Paxos commit",
+            "coordinator failure",
+            "heuristic decisions",
+            "XA",
+            "presumed abort",
+            "in-doubt",
+            "parallel commit"
+          ]
+        },
+        {
+          "name": "Distributed transactions",
+          "entries": [
+            "Percolator",
+            "Spanner",
+            "Calvin",
+            "deterministic",
+            "TrueTime",
+            "hybrid logical clocks",
+            "timestamp oracle",
+            "OCC across shards",
+            "snapshot isolation",
+            "commit wait",
+            "interactive versus one-shot"
+          ]
+        },
+        {
+          "name": "Long-lived",
+          "entries": [
+            "saga",
+            "TCC",
+            "compensation",
+            "reservation",
+            "process manager",
+            "semantic lock",
+            "countermeasures",
+            "pivot transaction",
+            "isolation anomalies in sagas"
+          ]
+        },
+        {
+          "name": "Messaging consistency",
+          "entries": [
+            "outbox",
+            "inbox",
+            "CDC",
+            "listen to yourself",
+            "idempotent consumers",
+            "transactional messaging",
+            "exactly-once processing",
+            "dual-write problem"
+          ]
+        },
+        {
+          "name": "Weak isolation choices",
+          "entries": [
+            "read committed pitfalls",
+            "write skew fixes",
+            "materialize conflicts",
+            "escrow",
+            "commutative operations",
+            "invariants confluence",
+            "application-level locks"
+          ]
+        },
+        {
+          "name": "Guarantee mapping",
+          "entries": [
+            "linearizability",
+            "strict serializability",
+            "serializable",
+            "snapshot",
+            "causal",
+            "session",
+            "PRAM",
+            "monotonic",
+            "external consistency",
+            "transaction versus consistency models"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Replication and partitioning of data",
+      "tier": 2,
+      "question": "How is data copied and divided?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "data",
+        "sre",
+        "cloud",
+        "dba",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Replication topologies",
+          "entries": [
+            "single leader",
+            "multi-leader",
+            "leaderless",
+            "chain",
+            "tree",
+            "synchronous",
+            "semi-sync",
+            "async",
+            "quorum",
+            "witness",
+            "learners",
+            "erasure coded"
+          ]
+        },
+        {
+          "name": "Replication mechanics",
+          "entries": [
+            "statement",
+            "row",
+            "WAL shipping",
+            "logical",
+            "trigger",
+            "CDC",
+            "GTID",
+            "replication slots",
+            "cascading",
+            "delayed replica",
+            "filtering",
+            "bidirectional loops"
+          ]
+        },
+        {
+          "name": "Lag effects",
+          "entries": [
+            "read-your-writes",
+            "monotonic reads",
+            "consistent prefix",
+            "stale reads",
+            "causal tokens",
+            "lag-aware routing",
+            "bounded staleness",
+            "follower reads"
+          ]
+        },
+        {
+          "name": "Conflict handling",
+          "entries": [
+            "LWW",
+            "version vectors",
+            "CRDT",
+            "merge function",
+            "custom resolver",
+            "avoidance",
+            "siblings",
+            "intent preservation",
+            "conflict tables"
+          ]
+        },
+        {
+          "name": "Failover",
+          "entries": [
+            "detection",
+            "promotion",
+            "fencing",
+            "split brain",
+            "data loss window",
+            "rejoin",
+            "pg_rewind",
+            "STONITH",
+            "automatic versus manual",
+            "connection rerouting",
+            "planned switchover"
+          ]
+        },
+        {
+          "name": "Partitioning",
+          "entries": [
+            "range",
+            "hash",
+            "list",
+            "composite",
+            "consistent hashing",
+            "rendezvous",
+            "jump hash",
+            "virtual nodes",
+            "directory",
+            "geo",
+            "tenant",
+            "functional",
+            "vertical",
+            "hypertables"
+          ]
+        },
+        {
+          "name": "Rebalancing",
+          "entries": [
+            "fixed partitions",
+            "dynamic splitting",
+            "proportional",
+            "live migration",
+            "throttling",
+            "routing tables",
+            "hot shard splitting",
+            "merge",
+            "resharding",
+            "dual routing"
+          ]
+        },
+        {
+          "name": "Secondary indexes",
+          "entries": [
+            "local",
+            "global",
+            "async global",
+            "scatter-gather",
+            "term partitioning",
+            "covering",
+            "consistency of index",
+            "backfill"
+          ]
+        },
+        {
+          "name": "Cross-partition work",
+          "entries": [
+            "scatter-gather",
+            "fan-out limits",
+            "distributed joins",
+            "sequence generation",
+            "unique across shards",
+            "transactions",
+            "aggregated reports",
+            "foreign key loss"
+          ]
+        },
+        {
+          "name": "Quorums",
+          "entries": [
+            "N/R/W",
+            "sloppy quorum",
+            "hinted handoff",
+            "read repair",
+            "anti-entropy",
+            "Merkle trees",
+            "flexible quorum",
+            "witness",
+            "quorum leases"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "name": "Product, business and economics",
+  "about": "Why the system deserves to exist and how it pays for itself.",
+  "domains": [
+    {
+      "name": "Product discovery",
+      "tier": 1,
+      "question": "What is worth building?",
+      "level": "junior",
+      "roles": [
+        "analyst",
+        "ds",
+        "architect",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba",
+        "designer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "User understanding",
+          "entries": [
+            "personas",
+            "jobs to be done",
+            "interviews",
+            "diary studies",
+            "contextual inquiry",
+            "journey maps",
+            "empathy maps",
+            "usability tests",
+            "support ticket mining"
+          ]
+        },
+        {
+          "name": "Opportunity",
+          "entries": [
+            "market sizing (TAM, SAM, SOM)",
+            "competitor analysis",
+            "positioning",
+            "differentiation",
+            "opportunity solution tree",
+            "problem validation",
+            "willingness to pay"
+          ]
+        },
+        {
+          "name": "Validation",
+          "entries": [
+            "prototype",
+            "fake door",
+            "concierge",
+            "Wizard of Oz",
+            "landing page test",
+            "beta",
+            "dogfooding",
+            "pilot",
+            "pretotyping"
+          ]
+        },
+        {
+          "name": "Strategy",
+          "entries": [
+            "vision",
+            "roadmap",
+            "north star metric",
+            "OKRs",
+            "moats",
+            "network effects",
+            "platform strategy",
+            "ecosystem",
+            "product-market fit",
+            "lifecycle"
+          ]
+        },
+        {
+          "name": "Metrics",
+          "entries": [
+            "activation",
+            "retention",
+            "engagement",
+            "conversion",
+            "churn",
+            "NPS",
+            "LTV",
+            "CAC",
+            "HEART",
+            "AARRR",
+            "guardrails",
+            "leading and lagging indicators",
+            "Goodhart's law"
+          ]
+        },
+        {
+          "name": "Experimentation",
+          "entries": [
+            "A/B test",
+            "sample size",
+            "power",
+            "sequential testing",
+            "CUPED",
+            "interference",
+            "holdout",
+            "novelty effect",
+            "multi-armed bandit",
+            "switchback",
+            "sample ratio mismatch",
+            "experiment platform"
+          ]
+        },
+        {
+          "name": "Growth",
+          "entries": [
+            "funnels",
+            "onboarding",
+            "referral loops",
+            "SEO",
+            "notifications",
+            "lifecycle messaging",
+            "pricing pages",
+            "virality coefficient",
+            "activation moments"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Business models and monetization",
+      "tier": 1,
+      "question": "How does value become money?",
+      "level": "mid",
+      "roles": [
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba",
+        "designer"
+      ],
+      "topics": [
+        {
+          "name": "Models",
+          "entries": [
+            "subscription",
+            "usage-based",
+            "freemium",
+            "ads",
+            "marketplace fee",
+            "license",
+            "open core",
+            "hardware plus service",
+            "API product",
+            "data product",
+            "enterprise contract",
+            "transaction fee"
+          ]
+        },
+        {
+          "name": "Pricing",
+          "entries": [
+            "value metric",
+            "packaging",
+            "tiers",
+            "seat versus usage",
+            "discounting",
+            "price experiments",
+            "grandfathering",
+            "regional pricing",
+            "metering accuracy",
+            "entitlements"
+          ]
+        },
+        {
+          "name": "Unit economics",
+          "entries": [
+            "gross margin",
+            "contribution margin",
+            "cost per tenant",
+            "cost per request",
+            "payback period",
+            "break-even",
+            "marginal cost",
+            "cohort analysis"
+          ]
+        },
+        {
+          "name": "Contracts",
+          "entries": [
+            "SLA",
+            "SLO",
+            "SLI",
+            "penalties",
+            "support tiers",
+            "MSA",
+            "DPA",
+            "procurement",
+            "exit clauses",
+            "escrow",
+            "indemnity"
+          ]
+        },
+        {
+          "name": "Enterprise readiness",
+          "entries": [
+            "SSO",
+            "SCIM",
+            "audit logs",
+            "RBAC",
+            "data residency",
+            "on-prem option",
+            "security questionnaires",
+            "sandbox",
+            "change notices",
+            "admin console"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Technology economics",
+      "tier": 1,
+      "question": "What does each choice really cost over time?",
+      "level": "senior",
+      "roles": [
+        "sre",
+        "devops",
+        "cloud",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm"
+      ],
+      "topics": [
+        {
+          "name": "Build, buy, borrow",
+          "entries": [
+            "total cost of ownership",
+            "vendor lock-in",
+            "switching cost",
+            "core versus context",
+            "open source adoption",
+            "maintenance burden",
+            "integration cost",
+            "escrow"
+          ]
+        },
+        {
+          "name": "Technical debt",
+          "entries": [
+            "deliberate versus accidental",
+            "interest",
+            "debt register",
+            "refactoring budget",
+            "bankruptcy",
+            "code health metrics",
+            "hot spot analysis"
+          ]
+        },
+        {
+          "name": "FinOps",
+          "entries": [
+            "allocation",
+            "tagging",
+            "showback",
+            "chargeback",
+            "budgets",
+            "anomaly detection",
+            "reserved capacity",
+            "savings plans",
+            "spot",
+            "rightsizing",
+            "unit cost",
+            "forecasting",
+            "commitment planning",
+            "egress control"
+          ]
+        },
+        {
+          "name": "Investment",
+          "entries": [
+            "ROI",
+            "NPV",
+            "real options",
+            "cost of delay",
+            "risk-adjusted value",
+            "portfolio",
+            "capex versus opex",
+            "sunk cost discipline"
+          ]
+        },
+        {
+          "name": "Vendor management",
+          "entries": [
+            "evaluation",
+            "RFP",
+            "due diligence",
+            "concentration risk",
+            "exit plan",
+            "SLA monitoring",
+            "contract negotiation",
+            "supply chain risk"
+          ]
+        },
+        {
+          "name": "Sustainability",
+          "entries": [
+            "carbon per request",
+            "energy proportionality",
+            "PUE",
+            "carbon-aware scheduling",
+            "hardware lifespan",
+            "embodied carbon",
+            "efficient code",
+            "water use",
+            "reporting"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Architecture for the enterprise",
+      "tier": 2,
+      "question": "How do hundreds of systems fit one company?",
+      "level": "staff",
+      "roles": [
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto",
+        "tpm",
+        "ba"
+      ],
+      "topics": [
+        {
+          "name": "Enterprise architecture",
+          "entries": [
+            "TOGAF",
+            "Zachman",
+            "capability model",
+            "business architecture",
+            "information architecture",
+            "application portfolio",
+            "technology reference model",
+            "target state",
+            "roadmap",
+            "governance"
+          ]
+        },
+        {
+          "name": "Integration landscape",
+          "entries": [
+            "ERP",
+            "CRM",
+            "HRIS",
+            "MDM",
+            "iPaaS",
+            "ESB",
+            "file exchange",
+            "B2B EDI",
+            "API management",
+            "event backbone",
+            "identity hub"
+          ]
+        },
+        {
+          "name": "Portfolio",
+          "entries": [
+            "application rationalization",
+            "TIME model",
+            "lifecycle",
+            "consolidation",
+            "mergers and acquisitions integration",
+            "divestiture",
+            "legacy modernization"
+          ]
+        },
+        {
+          "name": "Master data",
+          "entries": [
+            "golden record",
+            "stewardship",
+            "matching",
+            "survivorship",
+            "hierarchies",
+            "reference data",
+            "data contracts",
+            "ownership"
+          ]
+        },
+        {
+          "name": "Governance",
+          "entries": [
+            "standards",
+            "tech radar",
+            "review boards",
+            "paved road",
+            "exception process",
+            "policy as code",
+            "compliance mapping",
+            "architecture principles"
+          ]
+        },
+        {
+          "name": "Continuity",
+          "entries": [
+            "business impact analysis",
+            "RTO",
+            "RPO",
+            "continuity plan",
+            "crisis communication",
+            "critical vendor list",
+            "tabletop exercises",
+            "operational resilience"
+          ]
+        }
+      ]
+    }
+  ]
+}

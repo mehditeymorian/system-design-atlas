@@ -1,0 +1,599 @@
+{
+  "name": "People, teams and leadership",
+  "about": "Systems are built by humans; their structure becomes your structure.",
+  "domains": [
+    {
+      "name": "Organization design",
+      "tier": 1,
+      "question": "How does the shape of teams shape the software?",
+      "level": "staff",
+      "roles": [
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "tpm"
+      ],
+      "topics": [
+        {
+          "name": "Laws",
+          "entries": [
+            "Conway's law",
+            "inverse Conway maneuver",
+            "Brooks's law",
+            "Dunbar's number",
+            "Parkinson's law",
+            "Hofstadter's law",
+            "Larman's laws",
+            "Hyrum's law",
+            "Postel's law",
+            "Goodhart's law",
+            "Lehman's laws"
+          ]
+        },
+        {
+          "name": "Team types",
+          "entries": [
+            "stream-aligned",
+            "platform",
+            "enabling",
+            "complicated subsystem",
+            "SRE",
+            "data",
+            "security",
+            "DevEx",
+            "tiger team",
+            "SWAT",
+            "embedded specialists"
+          ]
+        },
+        {
+          "name": "Interaction modes",
+          "entries": [
+            "collaboration",
+            "X-as-a-service",
+            "facilitating",
+            "team API",
+            "on-call boundary",
+            "dependency contracts",
+            "office hours",
+            "embedded engineer"
+          ]
+        },
+        {
+          "name": "Ownership",
+          "entries": [
+            "code owners",
+            "service catalog",
+            "RACI",
+            "you build it you run it",
+            "orphan services",
+            "bus factor",
+            "operational readiness",
+            "handover"
+          ]
+        },
+        {
+          "name": "Cognitive load",
+          "entries": [
+            "domain load",
+            "tooling load",
+            "team topology sizing",
+            "context switching",
+            "documentation",
+            "golden paths",
+            "paved road"
+          ]
+        },
+        {
+          "name": "Scaling organizations",
+          "entries": [
+            "two-pizza teams",
+            "tribes and guilds",
+            "matrix",
+            "functional",
+            "product lines",
+            "remote-first",
+            "follow the sun",
+            "inner source",
+            "federated governance"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Engineering leadership",
+      "tier": 1,
+      "question": "How do I get a group of people to the right outcome?",
+      "level": "senior",
+      "roles": [
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm"
+      ],
+      "topics": [
+        {
+          "name": "Technical leadership",
+          "entries": [
+            "staff engineer archetypes",
+            "technical vision",
+            "technical strategy",
+            "influence without authority",
+            "sponsorship",
+            "glue work",
+            "mentorship",
+            "setting standards"
+          ]
+        },
+        {
+          "name": "Decision making",
+          "entries": [
+            "DACI",
+            "RAPID",
+            "consent",
+            "disagree and commit",
+            "decision latency",
+            "escalation",
+            "reversible decisions",
+            "advice process",
+            "writing culture"
+          ]
+        },
+        {
+          "name": "Communication",
+          "entries": [
+            "design docs",
+            "executive summary",
+            "storytelling",
+            "diagrams",
+            "audience adaptation",
+            "status reporting",
+            "meeting design",
+            "async first",
+            "active listening",
+            "feedback"
+          ]
+        },
+        {
+          "name": "Conflict and negotiation",
+          "entries": [
+            "interest-based negotiation",
+            "trade-off framing",
+            "stakeholder mapping",
+            "saying no",
+            "crucial conversations",
+            "mediation",
+            "BATNA",
+            "alignment"
+          ]
+        },
+        {
+          "name": "People",
+          "entries": [
+            "hiring",
+            "interviewing",
+            "leveling",
+            "onboarding",
+            "coaching",
+            "performance",
+            "motivation",
+            "burnout prevention",
+            "psychological safety",
+            "diversity",
+            "succession"
+          ]
+        },
+        {
+          "name": "Culture",
+          "entries": [
+            "blamelessness",
+            "learning organization",
+            "just culture",
+            "curiosity",
+            "ownership",
+            "craftsmanship",
+            "generative culture (Westrum)",
+            "normalization of deviance"
+          ]
+        },
+        {
+          "name": "Facilitation",
+          "entries": [
+            "workshops",
+            "event storming",
+            "retrospectives",
+            "brainstorm",
+            "pre-mortem",
+            "decision meetings",
+            "remote facilitation",
+            "architecture kata"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Delivery process",
+      "tier": 1,
+      "question": "How does work flow from idea to running system?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "analyst",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba",
+        "designer",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Methods",
+          "entries": [
+            "Scrum",
+            "Kanban",
+            "XP",
+            "Lean",
+            "Shape Up",
+            "SAFe",
+            "waterfall",
+            "spiral",
+            "V-model",
+            "dual track",
+            "DSDM",
+            "hybrid"
+          ]
+        },
+        {
+          "name": "Flow",
+          "entries": [
+            "WIP limits",
+            "cycle time",
+            "lead time",
+            "throughput",
+            "cumulative flow",
+            "Little's law",
+            "batch size",
+            "bottleneck",
+            "queue management",
+            "flow efficiency"
+          ]
+        },
+        {
+          "name": "Planning",
+          "entries": [
+            "epics",
+            "story slicing",
+            "dependency map",
+            "milestones",
+            "critical path",
+            "buffers",
+            "risk burn-down",
+            "release planning",
+            "roadmaps",
+            "capacity"
+          ]
+        },
+        {
+          "name": "Estimation",
+          "entries": [
+            "relative sizing",
+            "three-point",
+            "PERT",
+            "Monte Carlo forecast",
+            "reference class forecasting",
+            "no estimates",
+            "cone of uncertainty"
+          ]
+        },
+        {
+          "name": "Engineering practices",
+          "entries": [
+            "pair programming",
+            "mob programming",
+            "code review",
+            "TDD",
+            "trunk-based",
+            "refactoring",
+            "continuous integration",
+            "definition of done",
+            "collective ownership"
+          ]
+        },
+        {
+          "name": "Measurement",
+          "entries": [
+            "DORA metrics",
+            "SPACE",
+            "DevEx",
+            "flow metrics",
+            "quality metrics",
+            "metric misuse",
+            "balanced scorecard",
+            "team health checks"
+          ]
+        },
+        {
+          "name": "Risk",
+          "entries": [
+            "risk register",
+            "probability and impact",
+            "mitigation",
+            "contingency",
+            "early warning",
+            "assumptions tracking",
+            "kill criteria",
+            "dependency risk"
+          ]
+        },
+        {
+          "name": "Project recovery",
+          "entries": [
+            "triage",
+            "scope cut",
+            "replan",
+            "stakeholder reset",
+            "death march avoidance",
+            "technical spike",
+            "team restructure"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Knowledge and documentation",
+      "tier": 1,
+      "question": "How does understanding survive people leaving?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "analyst",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba",
+        "designer",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Doc types",
+          "entries": [
+            "tutorial",
+            "how-to",
+            "reference",
+            "explanation (Diátaxis)",
+            "runbook",
+            "playbook",
+            "README",
+            "ADR",
+            "postmortem",
+            "API docs",
+            "changelog",
+            "onboarding guide",
+            "glossary"
+          ]
+        },
+        {
+          "name": "Practices",
+          "entries": [
+            "docs as code",
+            "ownership",
+            "freshness",
+            "search",
+            "single source of truth",
+            "examples",
+            "diagrams",
+            "review",
+            "deprecation",
+            "doc tests"
+          ]
+        },
+        {
+          "name": "Knowledge transfer",
+          "entries": [
+            "pairing",
+            "rotations",
+            "brown bags",
+            "communities of practice",
+            "recorded sessions",
+            "shadowing",
+            "internal talks",
+            "book clubs"
+          ]
+        },
+        {
+          "name": "Technical writing",
+          "entries": [
+            "structure",
+            "plain language",
+            "audience",
+            "inverted pyramid",
+            "editing",
+            "naming",
+            "examples first",
+            "accessibility",
+            "localization"
+          ]
+        },
+        {
+          "name": "Career craft",
+          "entries": [
+            "deliberate practice",
+            "reading papers",
+            "reading source code",
+            "side projects",
+            "teaching",
+            "open source contribution",
+            "portfolio",
+            "staying current",
+            "unlearning"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Open source and community",
+      "tier": 2,
+      "question": "How does software survive outside one company?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "cto",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Project design",
+          "entries": [
+            "scope",
+            "license",
+            "governance",
+            "code of conduct",
+            "contribution guide",
+            "roadmap",
+            "issue templates",
+            "maintainership",
+            "steering",
+            "foundations"
+          ]
+        },
+        {
+          "name": "Maintenance",
+          "entries": [
+            "triage",
+            "review",
+            "releases",
+            "deprecation",
+            "security policy",
+            "backports",
+            "bus factor",
+            "burnout",
+            "succession",
+            "automation",
+            "bots"
+          ]
+        },
+        {
+          "name": "Community",
+          "entries": [
+            "newcomers",
+            "documentation",
+            "forums",
+            "events",
+            "recognition",
+            "conflict handling",
+            "localization",
+            "ambassadors",
+            "ecosystem plugins"
+          ]
+        },
+        {
+          "name": "Sustainability",
+          "entries": [
+            "sponsorship",
+            "open core",
+            "dual licensing",
+            "hosting revenue",
+            "grants",
+            "consulting",
+            "foundation funding",
+            "relicensing risk",
+            "forks"
+          ]
+        },
+        {
+          "name": "Consumption",
+          "entries": [
+            "evaluation",
+            "health metrics",
+            "license review",
+            "vulnerability tracking",
+            "upstreaming patches",
+            "forking cost",
+            "inventory",
+            "open source program office"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "name": "Storage systems",
+  "about": "Where bytes rest, from a disk block to an exabyte.",
+  "domains": [
+    {
+      "name": "Storage fundamentals",
+      "tier": 2,
+      "question": "Which storage do I choose?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "data",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Types",
+          "entries": [
+            "block",
+            "file",
+            "object",
+            "key-value",
+            "archival",
+            "ephemeral",
+            "memory",
+            "tape",
+            "content-addressed",
+            "append log",
+            "shared disk",
+            "computational"
+          ]
+        },
+        {
+          "name": "Media",
+          "entries": [
+            "HDD",
+            "SSD",
+            "NVMe",
+            "SMR",
+            "QLC",
+            "persistent memory",
+            "tape",
+            "optical",
+            "DNA research",
+            "RAM",
+            "flash endurance",
+            "ZNS",
+            "write amplification"
+          ]
+        },
+        {
+          "name": "Redundancy",
+          "entries": [
+            "RAID 0/1/5/6/10",
+            "erasure coding",
+            "Reed-Solomon",
+            "LRC",
+            "replication",
+            "parity",
+            "declustered",
+            "rebuild time",
+            "URE",
+            "durability math"
+          ]
+        },
+        {
+          "name": "Interfaces",
+          "entries": [
+            "POSIX",
+            "NFS",
+            "SMB",
+            "iSCSI",
+            "NVMe-oF",
+            "S3 API",
+            "FUSE",
+            "HDFS",
+            "CSI",
+            "Fibre Channel",
+            "io_uring"
+          ]
+        },
+        {
+          "name": "Data protection",
+          "entries": [
+            "backup (full, incremental, differential)",
+            "snapshot",
+            "CDP",
+            "3-2-1",
+            "immutability",
+            "air gap",
+            "restore testing",
+            "retention",
+            "replication is not backup",
+            "encryption",
+            "dedup",
+            "object lock"
+          ]
+        },
+        {
+          "name": "Lifecycle",
+          "entries": [
+            "tiering",
+            "archival",
+            "expiration",
+            "versioning",
+            "legal hold",
+            "cold retrieval",
+            "compaction",
+            "garbage collection",
+            "cost model",
+            "access logs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "File systems and object stores",
+      "tier": 3,
+      "question": "How would I build one?",
+      "level": "senior",
+      "roles": [
+        "systems",
+        "research",
+        "cloud",
+        "dba"
+      ],
+      "topics": [
+        {
+          "name": "File systems",
+          "entries": [
+            "ext4",
+            "XFS",
+            "Btrfs",
+            "ZFS",
+            "APFS",
+            "NTFS",
+            "F2FS",
+            "inode",
+            "extent",
+            "journaling",
+            "copy on write",
+            "checksums",
+            "snapshots",
+            "dedup",
+            "allocation",
+            "directories",
+            "B-tree metadata",
+            "fsck",
+            "log-structured FS",
+            "crash consistency"
+          ]
+        },
+        {
+          "name": "Distributed file systems",
+          "entries": [
+            "GFS",
+            "HDFS",
+            "Colossus",
+            "Ceph",
+            "GlusterFS",
+            "Lustre",
+            "GPFS",
+            "JuiceFS",
+            "SeaweedFS",
+            "metadata server",
+            "chunk placement",
+            "lease",
+            "append",
+            "block reports",
+            "client caching",
+            "small-file problem"
+          ]
+        },
+        {
+          "name": "Object stores",
+          "entries": [
+            "S3",
+            "GCS",
+            "Azure Blob",
+            "MinIO",
+            "Ceph RGW",
+            "Haystack",
+            "f4",
+            "Ambry",
+            "Tectonic",
+            "metadata index",
+            "placement",
+            "multipart",
+            "listing",
+            "consistency",
+            "conditional writes",
+            "lifecycle",
+            "versioning",
+            "erasure code",
+            "repair",
+            "durability audits",
+            "object tagging"
+          ]
+        },
+        {
+          "name": "Content addressing",
+          "entries": [
+            "hash naming",
+            "Merkle DAG",
+            "IPFS",
+            "git",
+            "dedup",
+            "chunking",
+            "garbage collection",
+            "CAS proofs",
+            "casync",
+            "OCI layers"
+          ]
+        },
+        {
+          "name": "Block services",
+          "entries": [
+            "EBS-like design",
+            "volume replication",
+            "snapshots",
+            "thin provisioning",
+            "placement",
+            "IOPS limits",
+            "burst credits",
+            "multi-attach",
+            "quorum writes",
+            "chunk servers"
+          ]
+        },
+        {
+          "name": "Sync and share",
+          "entries": [
+            "delta sync",
+            "rsync",
+            "rolling hash",
+            "block dedup",
+            "conflict",
+            "metadata journal",
+            "notification",
+            "LAN sync",
+            "placeholder files",
+            "selective sync",
+            "resumable"
+          ]
+        },
+        {
+          "name": "Tape and archive",
+          "entries": [
+            "cold storage fleet",
+            "retrieval scheduling",
+            "media refresh",
+            "format longevity",
+            "fixity checks",
+            "digital preservation",
+            "WORM"
+          ]
+        }
+      ]
+    }
+  ]
+}

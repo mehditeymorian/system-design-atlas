@@ -1,0 +1,483 @@
+{
+  "name": "Reliability and resilience",
+  "about": "Failing small, failing safe, coming back.",
+  "domains": [
+    {
+      "name": "Reliability concepts",
+      "tier": 1,
+      "question": "How reliable should it be, and how do I know?",
+      "level": "junior",
+      "roles": [
+        "backend",
+        "sre",
+        "devops",
+        "architect",
+        "em"
+      ],
+      "topics": [
+        {
+          "name": "Vocabulary",
+          "entries": [
+            "fault",
+            "error",
+            "failure",
+            "hazard",
+            "availability",
+            "reliability",
+            "durability",
+            "maintainability",
+            "safety",
+            "resilience",
+            "robustness",
+            "antifragility",
+            "MTBF",
+            "MTTR",
+            "MTTD",
+            "MTTA",
+            "RTO",
+            "RPO",
+            "blast radius"
+          ]
+        },
+        {
+          "name": "Service levels",
+          "entries": [
+            "SLI",
+            "SLO",
+            "SLA",
+            "error budget",
+            "burn rate",
+            "multi-window alerts",
+            "user journeys",
+            "critical user journey",
+            "request versus window based",
+            "composite SLO",
+            "freshness SLO",
+            "error budget policy"
+          ]
+        },
+        {
+          "name": "Availability math",
+          "entries": [
+            "serial",
+            "parallel",
+            "nines",
+            "dependency math",
+            "redundancy",
+            "correlated failure",
+            "quorum",
+            "Markov",
+            "reliability block diagrams",
+            "k of n",
+            "durability calculation",
+            "hidden dependency ceiling"
+          ]
+        },
+        {
+          "name": "Failure domains",
+          "entries": [
+            "process",
+            "host",
+            "rack",
+            "zone",
+            "region",
+            "provider",
+            "software version",
+            "config",
+            "certificate",
+            "DNS",
+            "time",
+            "human",
+            "deployment wave",
+            "shared library",
+            "data pattern",
+            "power",
+            "tenant"
+          ]
+        },
+        {
+          "name": "Redundancy",
+          "entries": [
+            "active-active",
+            "active-passive",
+            "N+1",
+            "2N",
+            "warm",
+            "cold",
+            "pilot light",
+            "hot standby",
+            "diversity",
+            "static stability",
+            "spare capacity",
+            "independent backup"
+          ]
+        },
+        {
+          "name": "Human factors",
+          "entries": [
+            "normal accidents",
+            "Swiss cheese",
+            "drift into failure",
+            "safety I and II",
+            "resilience engineering",
+            "alert fatigue",
+            "automation irony",
+            "mental models",
+            "HRO",
+            "sharp end and blunt end",
+            "hindsight bias"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resilience patterns",
+      "tier": 1,
+      "question": "How does one failure not become all failures?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "sre",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Timeouts",
+          "entries": [
+            "connect",
+            "request",
+            "idle",
+            "deadlines",
+            "propagation",
+            "budgets",
+            "adaptive",
+            "percentiles",
+            "timeout hierarchy",
+            "cancellation",
+            "stuck detection"
+          ]
+        },
+        {
+          "name": "Retries",
+          "entries": [
+            "exponential backoff",
+            "jitter (full, equal, decorrelated)",
+            "retry budget",
+            "retryable classification",
+            "idempotency",
+            "hedging",
+            "retry amplification",
+            "layered retries",
+            "server hints (Retry-After)",
+            "token bucket"
+          ]
+        },
+        {
+          "name": "Isolation",
+          "entries": [
+            "bulkhead",
+            "pools",
+            "cells",
+            "shuffle sharding",
+            "process isolation",
+            "quotas",
+            "priorities",
+            "separate control plane",
+            "tenant isolation",
+            "crash-only",
+            "compartmentalization",
+            "dedicated queues"
+          ]
+        },
+        {
+          "name": "Circuit breaking",
+          "entries": [
+            "states",
+            "thresholds",
+            "half-open",
+            "per-endpoint",
+            "fallback",
+            "outlier detection",
+            "trade-offs",
+            "partial outage",
+            "client versus proxy breakers"
+          ]
+        },
+        {
+          "name": "Load management",
+          "entries": [
+            "rate limiting",
+            "load shedding",
+            "admission control",
+            "adaptive concurrency (AIMD, Vegas, gradient)",
+            "CoDel",
+            "LIFO under overload",
+            "priority",
+            "criticality",
+            "backpressure",
+            "brownout",
+            "queue limits",
+            "cost-based",
+            "client throttling",
+            "fair queueing"
+          ]
+        },
+        {
+          "name": "Degradation",
+          "entries": [
+            "feature shedding",
+            "stale data",
+            "static fallback",
+            "read-only mode",
+            "queue for later",
+            "reduced quality",
+            "default responses",
+            "progressive",
+            "maintenance mode",
+            "optional dependencies",
+            "cached page"
+          ]
+        },
+        {
+          "name": "Self-healing",
+          "entries": [
+            "health checks (shallow, deep)",
+            "liveness",
+            "readiness",
+            "startup",
+            "restart",
+            "replacement",
+            "reconciliation",
+            "leader failover",
+            "watchdog",
+            "supervision trees",
+            "automatic rollback",
+            "checkpoints",
+            "escalation"
+          ]
+        },
+        {
+          "name": "Safe operations",
+          "entries": [
+            "idempotency",
+            "dry run",
+            "confirmations",
+            "rate-limited automation",
+            "two-person rule",
+            "undo",
+            "soft delete",
+            "constant work",
+            "limits on blast",
+            "operation guard",
+            "safety interlock"
+          ]
+        },
+        {
+          "name": "Startup and shutdown",
+          "entries": [
+            "graceful shutdown",
+            "draining",
+            "warmup",
+            "dependency order",
+            "readiness gating",
+            "SIGTERM",
+            "slow start",
+            "crash recovery",
+            "resumable work",
+            "connection close",
+            "preStop hooks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Disaster recovery and continuity",
+      "tier": 2,
+      "question": "What if the region is gone?",
+      "level": "senior",
+      "roles": [
+        "sre",
+        "cloud",
+        "dba",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Strategies",
+          "entries": [
+            "backup and restore",
+            "pilot light",
+            "warm standby",
+            "multi-site active-active",
+            "cold site",
+            "cross-cloud",
+            "evacuation",
+            "cell failover",
+            "degraded operation"
+          ]
+        },
+        {
+          "name": "Data recovery",
+          "entries": [
+            "PITR",
+            "snapshots",
+            "replication",
+            "delayed replicas",
+            "immutable backup",
+            "integrity checks",
+            "corruption rollback",
+            "partial restore",
+            "tenant restore",
+            "ransomware",
+            "restore speed",
+            "backup of metadata and keys"
+          ]
+        },
+        {
+          "name": "Failover",
+          "entries": [
+            "DNS",
+            "anycast",
+            "global LB",
+            "database promotion",
+            "fencing",
+            "split brain",
+            "failback",
+            "traffic drain",
+            "capacity in survivors",
+            "automatic versus manual",
+            "data reconciliation"
+          ]
+        },
+        {
+          "name": "Testing",
+          "entries": [
+            "game days",
+            "restore drills",
+            "region evacuation",
+            "tabletop",
+            "chaos",
+            "backup verification",
+            "RTO measurement",
+            "dependency failure test",
+            "black start exercise"
+          ]
+        },
+        {
+          "name": "Planning",
+          "entries": [
+            "BIA",
+            "runbooks",
+            "contact trees",
+            "dependency map",
+            "critical functions",
+            "alternate process",
+            "communication",
+            "vendor",
+            "escrow",
+            "legal notice",
+            "break-glass access",
+            "out-of-band tools"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chaos and resilience testing",
+      "tier": 2,
+      "question": "How do I prove it survives?",
+      "level": "senior",
+      "roles": [
+        "sre",
+        "qa"
+      ],
+      "topics": [
+        {
+          "name": "Chaos engineering",
+          "entries": [
+            "steady state",
+            "hypothesis",
+            "blast radius",
+            "abort conditions",
+            "fault injection",
+            "game day",
+            "automated",
+            "production versus staging",
+            "maturity",
+            "experiment catalog"
+          ]
+        },
+        {
+          "name": "Faults",
+          "entries": [
+            "kill process",
+            "network latency",
+            "loss",
+            "partition",
+            "DNS",
+            "CPU",
+            "memory",
+            "disk full",
+            "IO error",
+            "clock skew",
+            "dependency error",
+            "zone loss",
+            "certificate expiry",
+            "throttling",
+            "corrupt response",
+            "slow node"
+          ]
+        },
+        {
+          "name": "Tools and methods",
+          "entries": [
+            "Chaos Monkey",
+            "Litmus",
+            "Chaos Mesh",
+            "Toxiproxy",
+            "Gremlin",
+            "FIS",
+            "Jepsen",
+            "failpoints",
+            "deterministic simulation (FoundationDB, Antithesis, TigerBeetle)",
+            "lineage-driven fault injection",
+            "service mesh faults"
+          ]
+        },
+        {
+          "name": "Failure analysis",
+          "entries": [
+            "FMEA",
+            "FTA",
+            "STPA",
+            "HAZOP",
+            "bow-tie",
+            "pre-mortem",
+            "dependency analysis",
+            "single point of failure",
+            "correlated risk",
+            "resilience review",
+            "hidden coupling"
+          ]
+        },
+        {
+          "name": "Readiness",
+          "entries": [
+            "production readiness review",
+            "operational review",
+            "launch checklist",
+            "capacity test",
+            "rollback test",
+            "observability check",
+            "on-call readiness",
+            "dependency SLO check",
+            "kill switches"
+          ]
+        }
+      ]
+    }
+  ]
+}

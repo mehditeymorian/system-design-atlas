@@ -1,0 +1,673 @@
+{
+  "name": "Messaging, streams and workflows",
+  "about": "Moving work and facts through time.",
+  "domains": [
+    {
+      "name": "Messaging fundamentals",
+      "tier": 1,
+      "question": "Why and how do I decouple in time?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "data",
+        "sre",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Concepts",
+          "entries": [
+            "queue",
+            "topic",
+            "log",
+            "partition",
+            "offset",
+            "consumer group",
+            "subscription",
+            "acknowledgment",
+            "visibility timeout",
+            "retention",
+            "compaction",
+            "ordering key",
+            "priority",
+            "delay",
+            "TTL",
+            "dead letter",
+            "poison message",
+            "push versus pull"
+          ]
+        },
+        {
+          "name": "Delivery semantics",
+          "entries": [
+            "at-most-once",
+            "at-least-once",
+            "exactly-once effect",
+            "idempotent producer",
+            "transactional",
+            "dedup window",
+            "redelivery",
+            "ack modes",
+            "end-to-end argument",
+            "offset commit timing"
+          ]
+        },
+        {
+          "name": "Ordering",
+          "entries": [
+            "global",
+            "per partition",
+            "per key",
+            "causal",
+            "FIFO queues",
+            "resequencing",
+            "head-of-line blocking",
+            "out-of-order handling",
+            "parallel consumption with keys"
+          ]
+        },
+        {
+          "name": "Flow control",
+          "entries": [
+            "backpressure",
+            "prefetch",
+            "credit-based",
+            "rate limit",
+            "buffering",
+            "spill",
+            "lag monitoring",
+            "load leveling",
+            "autoscaling by lag",
+            "pause and resume"
+          ]
+        },
+        {
+          "name": "Design choices",
+          "entries": [
+            "command versus event versus document",
+            "fat versus thin events",
+            "envelope",
+            "schema registry",
+            "versioning",
+            "topic naming",
+            "partition count",
+            "key choice",
+            "retention",
+            "payload size",
+            "claim check",
+            "encryption"
+          ]
+        },
+        {
+          "name": "Failure handling",
+          "entries": [
+            "retry topics",
+            "backoff",
+            "DLQ",
+            "parking lot",
+            "replay",
+            "redrive",
+            "poison detection",
+            "manual intervention",
+            "compensations",
+            "idempotent handler",
+            "message expiry"
+          ]
+        },
+        {
+          "name": "Brokers",
+          "entries": [
+            "Kafka",
+            "RabbitMQ",
+            "NATS",
+            "Pulsar",
+            "ActiveMQ",
+            "Artemis",
+            "SQS",
+            "SNS",
+            "EventBridge",
+            "Pub/Sub",
+            "Service Bus",
+            "Kinesis",
+            "Redis streams",
+            "ZeroMQ",
+            "MQTT brokers",
+            "IBM MQ",
+            "Redpanda",
+            "WarpStream",
+            "Solace",
+            "Postgres as a queue"
+          ]
+        },
+        {
+          "name": "Protocols",
+          "entries": [
+            "AMQP 0-9-1",
+            "AMQP 1.0",
+            "MQTT",
+            "STOMP",
+            "Kafka protocol",
+            "NATS protocol",
+            "JMS",
+            "CloudEvents",
+            "OpenWire",
+            "DDS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Log and broker internals",
+      "tier": 2,
+      "question": "How would I build a broker?",
+      "level": "senior",
+      "roles": [
+        "backend",
+        "systems",
+        "data"
+      ],
+      "topics": [
+        {
+          "name": "Log storage",
+          "entries": [
+            "segments",
+            "index",
+            "page cache",
+            "zero copy",
+            "batching",
+            "compression",
+            "tiered storage",
+            "compaction",
+            "retention",
+            "checksums",
+            "leader epoch",
+            "diskless/object-store logs"
+          ]
+        },
+        {
+          "name": "Replication",
+          "entries": [
+            "ISR",
+            "high watermark",
+            "acks",
+            "min in-sync",
+            "leader election",
+            "unclean election",
+            "KRaft",
+            "quorum queues",
+            "BookKeeper ledgers",
+            "rack awareness",
+            "follower fetch",
+            "mirroring",
+            "geo-replication"
+          ]
+        },
+        {
+          "name": "Consumer coordination",
+          "entries": [
+            "group protocol",
+            "rebalancing (eager, cooperative, next-gen)",
+            "static membership",
+            "offset store",
+            "assignment strategies",
+            "lag",
+            "fencing",
+            "share groups"
+          ]
+        },
+        {
+          "name": "Producer design",
+          "entries": [
+            "batching",
+            "linger",
+            "partitioner",
+            "idempotence",
+            "epochs",
+            "transactions",
+            "retries",
+            "ordering in flight",
+            "compression",
+            "sticky partitioning"
+          ]
+        },
+        {
+          "name": "Routing engines",
+          "entries": [
+            "exchanges",
+            "bindings",
+            "topic wildcard",
+            "header",
+            "subject hierarchy",
+            "filter pushdown",
+            "fan-out trees",
+            "content-based",
+            "interest propagation"
+          ]
+        },
+        {
+          "name": "Scalability",
+          "entries": [
+            "partition limits",
+            "metadata scale",
+            "many topics",
+            "connection scale",
+            "multi-tenant quotas",
+            "rebalancing cost",
+            "storage disaggregation",
+            "hot partitions",
+            "cell clusters"
+          ]
+        },
+        {
+          "name": "Queue-specific",
+          "entries": [
+            "priority queues",
+            "delayed delivery",
+            "visibility index",
+            "in-flight tracking",
+            "fairness across tenants",
+            "large backlog",
+            "poison isolation",
+            "dedup store",
+            "ordering with parallelism"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Event-driven design",
+      "tier": 2,
+      "question": "How do facts become architecture?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "data",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Event modeling",
+          "entries": [
+            "domain events",
+            "integration events",
+            "notification",
+            "state transfer",
+            "delta",
+            "naming",
+            "granularity",
+            "ownership",
+            "schema",
+            "causation",
+            "correlation",
+            "envelope",
+            "catalog"
+          ]
+        },
+        {
+          "name": "Event sourcing",
+          "entries": [
+            "event store",
+            "streams",
+            "snapshots",
+            "projections",
+            "rebuild",
+            "versioning",
+            "upcasting",
+            "weak schema",
+            "GDPR deletion",
+            "concurrency",
+            "aggregates",
+            "temporal query",
+            "process manager",
+            "compaction",
+            "when not to"
+          ]
+        },
+        {
+          "name": "CQRS",
+          "entries": [
+            "command model",
+            "query model",
+            "projections",
+            "eventual consistency UX",
+            "rebuild",
+            "multiple read models",
+            "checkpoint",
+            "validation",
+            "read-your-writes"
+          ]
+        },
+        {
+          "name": "Choreography and orchestration",
+          "entries": [
+            "trade-offs",
+            "saga",
+            "process visibility",
+            "coupling",
+            "compensation",
+            "timeouts",
+            "state",
+            "monitoring",
+            "hybrid"
+          ]
+        },
+        {
+          "name": "Change data capture",
+          "entries": [
+            "log-based",
+            "trigger",
+            "polling",
+            "Debezium",
+            "snapshot",
+            "schema change",
+            "ordering",
+            "transactions",
+            "outbox",
+            "tombstones",
+            "heartbeat",
+            "exactly-once sinks"
+          ]
+        },
+        {
+          "name": "Governance",
+          "entries": [
+            "schema registry",
+            "compatibility",
+            "ownership",
+            "catalog",
+            "lineage",
+            "PII",
+            "access",
+            "deprecation",
+            "contract tests",
+            "event discovery"
+          ]
+        },
+        {
+          "name": "Pitfalls",
+          "entries": [
+            "event soup",
+            "hidden coupling",
+            "circular flows",
+            "replay side effects",
+            "ordering assumptions",
+            "duplicate effects",
+            "debugging",
+            "schema break",
+            "passive-aggressive commands"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stream processing",
+      "tier": 2,
+      "question": "How do I compute over data that never ends?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "data",
+        "ml"
+      ],
+      "topics": [
+        {
+          "name": "Time",
+          "entries": [
+            "event time",
+            "processing time",
+            "ingestion time",
+            "watermark",
+            "allowed lateness",
+            "out-of-order",
+            "idle sources",
+            "timers",
+            "clock alignment"
+          ]
+        },
+        {
+          "name": "Windows",
+          "entries": [
+            "tumbling",
+            "hopping",
+            "sliding",
+            "session",
+            "global",
+            "custom triggers",
+            "accumulation modes",
+            "early and late firing",
+            "count windows"
+          ]
+        },
+        {
+          "name": "State",
+          "entries": [
+            "keyed state",
+            "operator state",
+            "RocksDB backend",
+            "TTL",
+            "queryable",
+            "state migration",
+            "rescaling",
+            "key groups",
+            "broadcast state",
+            "incremental snapshot",
+            "disaggregated state"
+          ]
+        },
+        {
+          "name": "Fault tolerance",
+          "entries": [
+            "checkpoints",
+            "Chandy-Lamport",
+            "barriers",
+            "savepoints",
+            "exactly-once",
+            "two-phase sink",
+            "replay",
+            "idempotent sinks",
+            "unaligned checkpoints",
+            "changelog"
+          ]
+        },
+        {
+          "name": "Operations",
+          "entries": [
+            "map",
+            "filter",
+            "keyBy",
+            "aggregate",
+            "join (stream-stream, stream-table, temporal, interval)",
+            "enrichment",
+            "dedup",
+            "top-N",
+            "pattern matching (CEP)",
+            "async IO",
+            "side outputs",
+            "windowed join"
+          ]
+        },
+        {
+          "name": "Engines",
+          "entries": [
+            "Flink",
+            "Kafka Streams",
+            "Spark Structured Streaming",
+            "Beam",
+            "Dataflow",
+            "Samza",
+            "Storm",
+            "Materialize",
+            "RisingWave",
+            "ksqlDB",
+            "Arroyo",
+            "Hazelcast Jet",
+            "Feldera",
+            "Timely and Differential Dataflow"
+          ]
+        },
+        {
+          "name": "Concerns",
+          "entries": [
+            "backpressure",
+            "skew",
+            "hot keys",
+            "reprocessing",
+            "backfill",
+            "upgrades",
+            "schema",
+            "late data",
+            "sink consistency",
+            "autoscaling",
+            "testing with virtual time",
+            "observability",
+            "cost"
+          ]
+        },
+        {
+          "name": "Theory",
+          "entries": [
+            "stream-table duality",
+            "incremental view maintenance",
+            "differential dataflow",
+            "DBSP",
+            "dataflow model",
+            "CQL",
+            "Kahn process networks",
+            "monotonicity"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Workflow and job orchestration",
+      "tier": 2,
+      "question": "How does a ten-day process survive a restart?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "data",
+        "ml",
+        "devops"
+      ],
+      "topics": [
+        {
+          "name": "Job queues",
+          "entries": [
+            "enqueue",
+            "worker",
+            "retries",
+            "backoff",
+            "unique jobs",
+            "priority",
+            "rate limit",
+            "concurrency key",
+            "dead letter",
+            "delayed",
+            "batches",
+            "cancellation",
+            "progress",
+            "heartbeats",
+            "lease"
+          ]
+        },
+        {
+          "name": "Schedulers",
+          "entries": [
+            "cron",
+            "distributed cron",
+            "misfire",
+            "overlap policy",
+            "catch-up",
+            "time zones",
+            "jitter",
+            "leader",
+            "sharding",
+            "calendar",
+            "timing wheel",
+            "dependency",
+            "backfill",
+            "exactly-once trigger limits"
+          ]
+        },
+        {
+          "name": "Durable execution",
+          "entries": [
+            "deterministic replay",
+            "event history",
+            "activities",
+            "timers",
+            "signals",
+            "queries",
+            "child workflows",
+            "versioning",
+            "continue-as-new",
+            "saga",
+            "compensation",
+            "idempotency",
+            "Temporal",
+            "Cadence",
+            "Step Functions",
+            "Durable Functions",
+            "Restate",
+            "DBOS",
+            "Inngest"
+          ]
+        },
+        {
+          "name": "Workflow engines",
+          "entries": [
+            "BPMN engines",
+            "Camunda",
+            "Zeebe",
+            "Airflow",
+            "Dagster",
+            "Prefect",
+            "Argo",
+            "Luigi",
+            "Conductor",
+            "n8n",
+            "state machine engines",
+            "human tasks",
+            "DAG",
+            "event triggers"
+          ]
+        },
+        {
+          "name": "Design issues",
+          "entries": [
+            "long waits",
+            "human approvals",
+            "timeouts",
+            "escalation",
+            "partial failure",
+            "visibility",
+            "schema evolution",
+            "poison workflows",
+            "throughput limits",
+            "history size",
+            "testing",
+            "replays"
+          ]
+        },
+        {
+          "name": "Cluster scheduling link",
+          "entries": [
+            "bin packing",
+            "gang scheduling",
+            "preemption",
+            "fairness",
+            "DRF",
+            "priority",
+            "queues",
+            "locality",
+            "backfill scheduling",
+            "deadlines",
+            "speculative execution"
+          ]
+        }
+      ]
+    }
+  ]
+}

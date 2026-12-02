@@ -1,0 +1,549 @@
+{
+  "name": "Observability and operations",
+  "about": "Knowing what it is doing and acting on it.",
+  "domains": [
+    {
+      "name": "Telemetry",
+      "tier": 1,
+      "question": "What do I record so I can answer questions I have not thought of?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "data",
+        "ml",
+        "sre",
+        "devops"
+      ],
+      "topics": [
+        {
+          "name": "Logs",
+          "entries": [
+            "structured",
+            "levels",
+            "correlation",
+            "sampling",
+            "retention",
+            "PII",
+            "cost",
+            "aggregation",
+            "parsing",
+            "indexing",
+            "search",
+            "log-based metrics",
+            "context propagation",
+            "canonical log lines",
+            "audit separation",
+            "dynamic level"
+          ]
+        },
+        {
+          "name": "Metrics",
+          "entries": [
+            "counter",
+            "gauge",
+            "histogram",
+            "summary",
+            "exemplars",
+            "labels",
+            "cardinality",
+            "aggregation",
+            "RED",
+            "USE",
+            "golden signals",
+            "business metrics",
+            "Prometheus",
+            "StatsD",
+            "OpenMetrics",
+            "push versus pull",
+            "native histograms",
+            "recording rules",
+            "downsampling",
+            "rate pitfalls"
+          ]
+        },
+        {
+          "name": "Traces",
+          "entries": [
+            "span",
+            "context propagation",
+            "W3C trace context",
+            "baggage",
+            "sampling (head, tail, adaptive)",
+            "service map",
+            "critical path",
+            "async links",
+            "OpenTelemetry",
+            "Jaeger",
+            "Tempo",
+            "Zipkin",
+            "span attributes",
+            "trace-based testing"
+          ]
+        },
+        {
+          "name": "Profiles",
+          "entries": [
+            "continuous profiling",
+            "CPU",
+            "heap",
+            "lock",
+            "pprof",
+            "Pyroscope",
+            "Parca",
+            "eBPF",
+            "diff",
+            "correlation with traces"
+          ]
+        },
+        {
+          "name": "Events and wide logs",
+          "entries": [
+            "high cardinality",
+            "arbitrary queries",
+            "columnar store",
+            "deploy markers",
+            "change events",
+            "feature flags",
+            "user context",
+            "sampling with weights"
+          ]
+        },
+        {
+          "name": "Real user and synthetic",
+          "entries": [
+            "RUM",
+            "synthetic probes",
+            "canary checks",
+            "session replay",
+            "crash reports",
+            "core web vitals",
+            "geographic probes",
+            "blackbox versus whitebox",
+            "heartbeats",
+            "dead man's switch"
+          ]
+        },
+        {
+          "name": "Pipeline",
+          "entries": [
+            "collectors",
+            "agents",
+            "buffering",
+            "enrichment",
+            "redaction",
+            "routing",
+            "sampling",
+            "storage tiers",
+            "cost control",
+            "multi-tenant",
+            "backpressure",
+            "telemetry SLO",
+            "vendor neutrality"
+          ]
+        },
+        {
+          "name": "Building observability backends",
+          "entries": [
+            "TSDB internals",
+            "log indexing",
+            "trace storage",
+            "object-store backends",
+            "cardinality limits",
+            "query federation",
+            "downsample",
+            "alert evaluation",
+            "ingestion sharding",
+            "Monarch",
+            "Mimir",
+            "Loki",
+            "ClickHouse-backed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monitoring and alerting",
+      "tier": 1,
+      "question": "When should a human wake up?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "sre",
+        "devops"
+      ],
+      "topics": [
+        {
+          "name": "Alert design",
+          "entries": [
+            "symptom-based",
+            "actionable",
+            "burn rate",
+            "multi-window",
+            "severity",
+            "dedup",
+            "grouping",
+            "inhibition",
+            "routing",
+            "escalation",
+            "runbook link",
+            "noise budget",
+            "flapping",
+            "alert tests",
+            "no-data handling"
+          ]
+        },
+        {
+          "name": "Dashboards",
+          "entries": [
+            "service overview",
+            "golden signals",
+            "drill-down",
+            "business",
+            "SLO",
+            "capacity",
+            "dependency",
+            "change overlay",
+            "ownership",
+            "layout",
+            "sparse versus dense",
+            "dashboards as code"
+          ]
+        },
+        {
+          "name": "Detection",
+          "entries": [
+            "thresholds",
+            "anomaly detection",
+            "seasonality",
+            "forecasting",
+            "outlier",
+            "change point",
+            "composite",
+            "canary analysis",
+            "absence",
+            "synthetic",
+            "user reports",
+            "correlation"
+          ]
+        },
+        {
+          "name": "What to monitor",
+          "entries": [
+            "user journeys",
+            "saturation",
+            "dependencies",
+            "queues",
+            "jobs",
+            "certificates",
+            "quotas",
+            "cost",
+            "data quality",
+            "security",
+            "business KPIs",
+            "backups",
+            "clock",
+            "DNS",
+            "third parties"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Incident management",
+      "tier": 1,
+      "question": "What do we do when it breaks?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "sre",
+        "devops",
+        "security",
+        "em",
+        "cto",
+        "tpm"
+      ],
+      "topics": [
+        {
+          "name": "Response",
+          "entries": [
+            "detect",
+            "triage",
+            "declare",
+            "roles (commander, communications, scribe)",
+            "mitigate first",
+            "escalate",
+            "war room",
+            "status page",
+            "handoff",
+            "resolve",
+            "follow-up",
+            "severity levels",
+            "generic mitigations"
+          ]
+        },
+        {
+          "name": "Mitigations",
+          "entries": [
+            "rollback",
+            "failover",
+            "scale",
+            "shed",
+            "restart",
+            "flag off",
+            "block",
+            "rate limit",
+            "drain",
+            "restore",
+            "degrade",
+            "isolate",
+            "quarantine",
+            "traffic shift",
+            "hotfix"
+          ]
+        },
+        {
+          "name": "On-call",
+          "entries": [
+            "rotation",
+            "compensation",
+            "load",
+            "shadowing",
+            "handoff",
+            "runbooks",
+            "tooling",
+            "fatigue",
+            "follow the sun",
+            "escalation",
+            "readiness",
+            "ergonomics"
+          ]
+        },
+        {
+          "name": "Learning",
+          "entries": [
+            "blameless postmortem",
+            "timeline",
+            "contributing factors",
+            "action items",
+            "incident review",
+            "trend analysis",
+            "near misses",
+            "sharing",
+            "LFI",
+            "counterfactual traps",
+            "narrative interviews",
+            "action tracking"
+          ]
+        },
+        {
+          "name": "Communication",
+          "entries": [
+            "status page",
+            "customer updates",
+            "internal",
+            "executive",
+            "regulator",
+            "media",
+            "SLA credits",
+            "templates",
+            "cadence",
+            "honesty",
+            "accessibility"
+          ]
+        },
+        {
+          "name": "Metrics",
+          "entries": [
+            "MTTD",
+            "MTTA",
+            "MTTR caveats",
+            "incident count",
+            "toil",
+            "pages per shift",
+            "SLO breach",
+            "repeat",
+            "cost of incident",
+            "time in degraded mode"
+          ]
+        },
+        {
+          "name": "Famous failures to study",
+          "entries": [
+            "AWS S3 2017",
+            "AWS us-east-1 2021 and 2025",
+            "Facebook BGP 2021",
+            "GitHub 2018",
+            "Cloudflare regex 2019",
+            "GitLab database 2017",
+            "Knight Capital 2012",
+            "CrowdStrike 2024",
+            "Google Cloud 2019 and 2025",
+            "Roblox 2021",
+            "Slack 2021",
+            "Therac-25",
+            "Ariane 5",
+            "Mars Climate Orbiter",
+            "Boeing 737 MAX",
+            "Northeast blackout 2003",
+            "Heartbleed",
+            "Log4Shell",
+            "xz backdoor",
+            "SolarWinds",
+            "left-pad",
+            "Equifax",
+            "Toyota unintended acceleration",
+            "Horizon Post Office",
+            "Patriot missile drift",
+            "Atlassian 2022",
+            "Fastly 2021",
+            "Optus 2023"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRE and operations practice",
+      "tier": 2,
+      "question": "How is operations made into engineering?",
+      "level": "senior",
+      "roles": [
+        "sre",
+        "devops",
+        "em"
+      ],
+      "topics": [
+        {
+          "name": "SRE",
+          "entries": [
+            "error budgets",
+            "toil",
+            "automation",
+            "eliminating work",
+            "release engineering",
+            "simplicity",
+            "capacity",
+            "PRR",
+            "embedded versus central",
+            "engagement model",
+            "reliability reviews"
+          ]
+        },
+        {
+          "name": "Automation",
+          "entries": [
+            "runbook automation",
+            "ChatOps",
+            "auto-remediation",
+            "workflow",
+            "safe automation",
+            "kill switch",
+            "audit",
+            "rate limits",
+            "idempotency",
+            "gradual trust",
+            "AI-assisted operations"
+          ]
+        },
+        {
+          "name": "Change management",
+          "entries": [
+            "risk classification",
+            "approvals",
+            "windows",
+            "freeze",
+            "records",
+            "automated evidence",
+            "emergency change",
+            "post-change verification",
+            "change failure rate"
+          ]
+        },
+        {
+          "name": "Service management",
+          "entries": [
+            "ITIL",
+            "CMDB",
+            "service catalog",
+            "problem management",
+            "request fulfillment",
+            "SLAs",
+            "knowledge base",
+            "asset management",
+            "configuration items"
+          ]
+        },
+        {
+          "name": "System administration",
+          "entries": [
+            "Linux",
+            "users",
+            "packages",
+            "systemd",
+            "cron",
+            "storage",
+            "LVM",
+            "networking",
+            "firewall",
+            "SSH",
+            "patching",
+            "backup",
+            "hardening",
+            "shell",
+            "performance tools",
+            "Windows Server",
+            "Active Directory",
+            "log rotation",
+            "time sync"
+          ]
+        },
+        {
+          "name": "Database and data operations",
+          "entries": [
+            "DBA tasks",
+            "backup",
+            "upgrade",
+            "migration",
+            "tuning",
+            "access",
+            "capacity",
+            "replication",
+            "data repair",
+            "runbooks",
+            "restore drill"
+          ]
+        },
+        {
+          "name": "Cost operations",
+          "entries": [
+            "FinOps loop",
+            "anomaly",
+            "idle cleanup",
+            "rightsizing",
+            "commitment",
+            "tagging",
+            "unit cost dashboards",
+            "showback",
+            "storage lifecycle",
+            "telemetry cost"
+          ]
+        },
+        {
+          "name": "Support engineering",
+          "entries": [
+            "ticket triage",
+            "repro",
+            "escalation",
+            "customer tools",
+            "diagnostics bundle",
+            "knowledge base",
+            "bug pipeline",
+            "feedback loop",
+            "support levels"
+          ]
+        }
+      ]
+    }
+  ]
+}

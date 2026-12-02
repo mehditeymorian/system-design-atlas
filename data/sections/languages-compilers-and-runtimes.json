@@ -1,0 +1,342 @@
+{
+  "name": "Languages, compilers and runtimes",
+  "about": "From text a human wrote to work a machine does.",
+  "domains": [
+    {
+      "name": "Compilers",
+      "tier": 3,
+      "question": "How would I build a language?",
+      "level": "senior",
+      "roles": [
+        "systems",
+        "research"
+      ],
+      "topics": [
+        {
+          "name": "Front end",
+          "entries": [
+            "lexing",
+            "parsing (LL, LR, PEG, Pratt, GLR, Earley)",
+            "AST",
+            "error recovery",
+            "name resolution",
+            "type checking",
+            "type inference (Hindley-Milner, bidirectional)",
+            "semantic analysis",
+            "macro expansion",
+            "incremental parsing",
+            "tree-sitter",
+            "LSP",
+            "desugaring",
+            "borrow checking"
+          ]
+        },
+        {
+          "name": "Middle end",
+          "entries": [
+            "IR",
+            "SSA",
+            "CFG",
+            "data-flow analysis",
+            "optimization passes",
+            "inlining",
+            "constant folding",
+            "DCE",
+            "LICM",
+            "GVN",
+            "loop transforms",
+            "alias analysis",
+            "vectorization",
+            "escape analysis",
+            "devirtualization",
+            "e-graphs",
+            "MLIR",
+            "polyhedral"
+          ]
+        },
+        {
+          "name": "Back end",
+          "entries": [
+            "instruction selection",
+            "register allocation",
+            "scheduling",
+            "peephole",
+            "calling conventions",
+            "linking",
+            "relocation",
+            "debug info (DWARF)",
+            "ABI",
+            "LTO",
+            "PGO",
+            "object formats",
+            "LLVM",
+            "Cranelift",
+            "GCC",
+            "BOLT",
+            "linkers"
+          ]
+        },
+        {
+          "name": "Language design",
+          "entries": [
+            "syntax",
+            "semantics",
+            "scoping",
+            "evaluation strategy",
+            "type system",
+            "modules",
+            "error handling",
+            "memory management",
+            "concurrency",
+            "metaprogramming",
+            "interop",
+            "standard library",
+            "tooling",
+            "evolution",
+            "backward compatibility"
+          ]
+        },
+        {
+          "name": "Semantics",
+          "entries": [
+            "operational",
+            "denotational",
+            "axiomatic",
+            "lambda calculus",
+            "type theory",
+            "soundness",
+            "effects",
+            "continuations",
+            "substructural types",
+            "subtyping",
+            "parametricity",
+            "process calculi"
+          ]
+        },
+        {
+          "name": "DSLs and interpreters",
+          "entries": [
+            "tree-walking",
+            "bytecode VM",
+            "stack versus register",
+            "embedding",
+            "parser combinators",
+            "query languages",
+            "regex engines (NFA, DFA, backtracking)",
+            "template engines",
+            "spreadsheets",
+            "rule engines",
+            "expression evaluators",
+            "sandboxed scripting"
+          ]
+        },
+        {
+          "name": "Tooling",
+          "entries": [
+            "formatter",
+            "linter",
+            "LSP",
+            "debugger (DAP)",
+            "REPL",
+            "profiler",
+            "package manager",
+            "build",
+            "docs",
+            "codemod",
+            "playground",
+            "static analyzer",
+            "test runner"
+          ]
+        },
+        {
+          "name": "Specialized compilers",
+          "entries": [
+            "SQL query compilers",
+            "tensor compilers",
+            "shader",
+            "HDL synthesis",
+            "JIT regex",
+            "eBPF",
+            "WASM",
+            "smart contracts",
+            "transpilers",
+            "source maps",
+            "zk circuits",
+            "quantum"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Runtimes and memory",
+      "tier": 2,
+      "question": "What happens while the program runs?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "mobile",
+        "game",
+        "systems"
+      ],
+      "topics": [
+        {
+          "name": "Memory management",
+          "entries": [
+            "stack",
+            "heap",
+            "manual",
+            "RAII",
+            "ownership",
+            "reference counting",
+            "tracing GC",
+            "mark-sweep",
+            "copying",
+            "generational",
+            "concurrent",
+            "compacting",
+            "regions",
+            "arenas",
+            "write barriers",
+            "finalizers",
+            "weak references",
+            "leak detection"
+          ]
+        },
+        {
+          "name": "Allocators",
+          "entries": [
+            "malloc",
+            "jemalloc",
+            "tcmalloc",
+            "mimalloc",
+            "slab",
+            "buddy",
+            "bump",
+            "pool",
+            "fragmentation",
+            "thread cache",
+            "size classes",
+            "huge pages",
+            "NUMA aware",
+            "guard pages",
+            "custom arenas"
+          ]
+        },
+        {
+          "name": "GC tuning",
+          "entries": [
+            "G1",
+            "ZGC",
+            "Shenandoah",
+            "Go GC",
+            "V8 GC",
+            ".NET GC",
+            "pause time",
+            "throughput",
+            "heap size",
+            "allocation rate",
+            "promotion",
+            "off-heap",
+            "GC logs",
+            "container memory limits",
+            "safepoints"
+          ]
+        },
+        {
+          "name": "JIT",
+          "entries": [
+            "tiered",
+            "tracing",
+            "method",
+            "inline cache",
+            "hidden classes",
+            "speculation",
+            "deoptimization",
+            "OSR",
+            "AOT",
+            "snapshot",
+            "warmup",
+            "partial evaluation (Truffle)",
+            "copy and patch",
+            "code cache"
+          ]
+        },
+        {
+          "name": "Virtual machines",
+          "entries": [
+            "JVM",
+            "CLR",
+            "V8",
+            "BEAM",
+            "CPython",
+            "PyPy",
+            "Lua",
+            "WASM",
+            "GraalVM",
+            "bytecode",
+            "class loading",
+            "verification",
+            "safepoints",
+            "WASI",
+            "component model",
+            "isolates"
+          ]
+        },
+        {
+          "name": "Execution services",
+          "entries": [
+            "exceptions",
+            "stack unwinding",
+            "coroutines",
+            "scheduler",
+            "timers",
+            "signals",
+            "FFI",
+            "reflection",
+            "dynamic linking",
+            "monitoring",
+            "profiling hooks",
+            "startup",
+            "thread local storage",
+            "debug protocols"
+          ]
+        },
+        {
+          "name": "Data layout",
+          "entries": [
+            "alignment",
+            "padding",
+            "boxing",
+            "tagging",
+            "string encoding",
+            "small string optimization",
+            "interning",
+            "NaN boxing",
+            "hidden class",
+            "columnar",
+            "vtable",
+            "fat pointers",
+            "niche optimization"
+          ]
+        },
+        {
+          "name": "Binary compatibility",
+          "entries": [
+            "ABI",
+            "symbol versioning",
+            "shared libraries",
+            "dynamic loader",
+            "header",
+            "name mangling",
+            "plugin",
+            "semantic versioning",
+            "static linking",
+            "musl versus glibc",
+            "universal binaries"
+          ]
+        }
+      ]
+    }
+  ]
+}

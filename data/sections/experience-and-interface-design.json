@@ -1,0 +1,597 @@
+{
+  "name": "Experience and interface design",
+  "about": "Where the system meets a human being.",
+  "domains": [
+    {
+      "name": "Interaction design",
+      "tier": 1,
+      "question": "How does a person form a correct model of the system?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "game",
+        "pm",
+        "designer",
+        "writer"
+      ],
+      "topics": [
+        {
+          "name": "Foundations",
+          "entries": [
+            "affordance",
+            "signifier",
+            "feedback",
+            "mapping",
+            "constraints",
+            "mental models",
+            "Nielsen heuristics",
+            "Fitts's law",
+            "Hick's law",
+            "Miller's law",
+            "Jakob's law",
+            "Gestalt",
+            "progressive disclosure",
+            "recognition over recall",
+            "Tesler's law",
+            "Doherty threshold"
+          ]
+        },
+        {
+          "name": "Information architecture",
+          "entries": [
+            "navigation",
+            "taxonomy",
+            "labeling",
+            "card sorting",
+            "tree testing",
+            "search",
+            "breadcrumbs",
+            "hierarchy",
+            "wayfinding",
+            "content inventory"
+          ]
+        },
+        {
+          "name": "Flows",
+          "entries": [
+            "user flow",
+            "task analysis",
+            "wizard",
+            "empty state",
+            "error state",
+            "loading state",
+            "partial state",
+            "success state",
+            "undo",
+            "confirmation",
+            "onboarding",
+            "offline state"
+          ]
+        },
+        {
+          "name": "Forms",
+          "entries": [
+            "validation timing",
+            "inline errors",
+            "autofill",
+            "input types",
+            "masking",
+            "multi-step",
+            "save draft",
+            "accessible labels",
+            "default values",
+            "address and name formats"
+          ]
+        },
+        {
+          "name": "Data-heavy interfaces",
+          "entries": [
+            "tables",
+            "filters",
+            "sort",
+            "bulk actions",
+            "pagination",
+            "virtualization",
+            "dashboards",
+            "charts",
+            "drill-down",
+            "export",
+            "density control",
+            "keyboard-first"
+          ]
+        },
+        {
+          "name": "Feedback and latency",
+          "entries": [
+            "optimistic UI",
+            "skeletons",
+            "spinners",
+            "progress",
+            "toasts",
+            "response time limits",
+            "perceived performance",
+            "cancelation",
+            "retry affordance"
+          ]
+        },
+        {
+          "name": "Research",
+          "entries": [
+            "usability testing",
+            "heuristics evaluation",
+            "eye tracking",
+            "surveys",
+            "SUS",
+            "analytics",
+            "session replay",
+            "A/B",
+            "cognitive walkthrough",
+            "diary study"
+          ]
+        },
+        {
+          "name": "Service design",
+          "entries": [
+            "blueprint",
+            "touchpoints",
+            "omnichannel",
+            "support",
+            "failure recovery",
+            "back stage process",
+            "human handoff",
+            "content design",
+            "tone of voice"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Visual and design systems",
+      "tier": 1,
+      "question": "How does an interface stay coherent?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "game",
+        "graphics",
+        "designer"
+      ],
+      "topics": [
+        {
+          "name": "Visual fundamentals",
+          "entries": [
+            "hierarchy",
+            "grid",
+            "spacing",
+            "alignment",
+            "contrast",
+            "typography",
+            "color",
+            "iconography",
+            "illustration",
+            "density",
+            "visual rhythm"
+          ]
+        },
+        {
+          "name": "Design systems",
+          "entries": [
+            "tokens",
+            "components",
+            "patterns",
+            "variants",
+            "theming",
+            "dark mode",
+            "documentation",
+            "versioning",
+            "governance",
+            "contribution",
+            "Figma to code",
+            "adoption metrics"
+          ]
+        },
+        {
+          "name": "Color",
+          "entries": [
+            "color spaces (sRGB, P3, OKLCH)",
+            "contrast ratio",
+            "color vision deficiency",
+            "semantic color",
+            "palettes",
+            "gamut",
+            "color management"
+          ]
+        },
+        {
+          "name": "Typography",
+          "entries": [
+            "type scale",
+            "line length",
+            "variable fonts",
+            "fallback fonts",
+            "loading",
+            "vertical rhythm",
+            "numerals",
+            "multilingual type",
+            "text wrapping"
+          ]
+        },
+        {
+          "name": "Motion",
+          "entries": [
+            "easing",
+            "duration",
+            "choreography",
+            "reduced motion",
+            "performance",
+            "meaning of motion",
+            "interruptibility",
+            "spring physics"
+          ]
+        },
+        {
+          "name": "Data visualization",
+          "entries": [
+            "chart choice",
+            "encodings",
+            "scales",
+            "annotation",
+            "color maps",
+            "deception pitfalls",
+            "interaction",
+            "small multiples",
+            "uncertainty display",
+            "grammar of graphics",
+            "maps"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Accessibility",
+      "tier": 1,
+      "question": "Can everyone use it?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "qa",
+        "pm",
+        "designer",
+        "writer"
+      ],
+      "topics": [
+        {
+          "name": "Standards",
+          "entries": [
+            "WCAG 2.2 A/AA/AAA",
+            "ARIA",
+            "ATAG",
+            "UAAG",
+            "WCAG 3 drafts",
+            "platform guidelines",
+            "conformance testing"
+          ]
+        },
+        {
+          "name": "Perceivable",
+          "entries": [
+            "text alternatives",
+            "captions",
+            "transcripts",
+            "contrast",
+            "reflow",
+            "text spacing",
+            "audio description",
+            "sensory independence"
+          ]
+        },
+        {
+          "name": "Operable",
+          "entries": [
+            "keyboard",
+            "focus order",
+            "focus visible",
+            "skip links",
+            "target size",
+            "timing",
+            "seizures",
+            "gestures alternatives",
+            "voice control",
+            "switch access"
+          ]
+        },
+        {
+          "name": "Understandable",
+          "entries": [
+            "plain language",
+            "consistent navigation",
+            "error prevention",
+            "labels",
+            "predictable change",
+            "reading level",
+            "cognitive accessibility"
+          ]
+        },
+        {
+          "name": "Robust",
+          "entries": [
+            "semantic HTML",
+            "accessibility tree",
+            "name, role, value",
+            "live regions",
+            "custom widgets",
+            "screen readers (NVDA, JAWS, VoiceOver, TalkBack)"
+          ]
+        },
+        {
+          "name": "Practice",
+          "entries": [
+            "audits",
+            "automated checks",
+            "manual tests",
+            "user testing with disabled people",
+            "bug triage",
+            "accessible design tokens",
+            "PDF and media accessibility",
+            "mobile accessibility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Internationalization",
+      "tier": 1,
+      "question": "Does it work in every language and place?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "game",
+        "qa",
+        "pm",
+        "designer",
+        "writer"
+      ],
+      "topics": [
+        {
+          "name": "Text",
+          "entries": [
+            "Unicode",
+            "UTF-8",
+            "normalization",
+            "grapheme",
+            "collation",
+            "case mapping",
+            "line breaking",
+            "bidirectional layout",
+            "fonts",
+            "text expansion",
+            "transliteration",
+            "input methods"
+          ]
+        },
+        {
+          "name": "Locale",
+          "entries": [
+            "CLDR",
+            "ICU",
+            "plural rules",
+            "gender",
+            "date formats",
+            "number formats",
+            "currency",
+            "calendars",
+            "first day of week",
+            "units",
+            "names",
+            "addresses",
+            "phone numbers"
+          ]
+        },
+        {
+          "name": "Time",
+          "entries": [
+            "time zones",
+            "tzdata",
+            "DST",
+            "instant versus local",
+            "recurring events",
+            "UTC storage",
+            "offset versus zone",
+            "leap seconds",
+            "relative time",
+            "business days"
+          ]
+        },
+        {
+          "name": "Process",
+          "entries": [
+            "message extraction",
+            "translation memory",
+            "TMS",
+            "pseudo-localization",
+            "context for translators",
+            "machine translation",
+            "fallback locale",
+            "continuous localization"
+          ]
+        },
+        {
+          "name": "Layout and culture",
+          "entries": [
+            "RTL mirroring",
+            "color meaning",
+            "imagery",
+            "legal text",
+            "payment habits",
+            "name order",
+            "formality",
+            "local regulations",
+            "search in other scripts"
+          ]
+        },
+        {
+          "name": "Routing and SEO",
+          "entries": [
+            "locale URLs",
+            "hreflang",
+            "negotiation",
+            "geo versus language",
+            "region content",
+            "translation of slugs",
+            "domain strategy"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Emerging interfaces",
+      "tier": 2,
+      "question": "What if it is not a screen?",
+      "level": "senior",
+      "roles": [
+        "frontend",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "ai",
+        "pm",
+        "designer"
+      ],
+      "topics": [
+        {
+          "name": "Voice",
+          "entries": [
+            "ASR",
+            "NLU",
+            "dialog management",
+            "TTS",
+            "wake word",
+            "barge-in",
+            "endpointing",
+            "voice UX",
+            "multi-turn",
+            "latency budget",
+            "telephony IVR"
+          ]
+        },
+        {
+          "name": "Conversational",
+          "entries": [
+            "chat UX",
+            "turn taking",
+            "grounding",
+            "memory",
+            "confirmation",
+            "handoff",
+            "suggestion chips",
+            "streaming responses",
+            "citations",
+            "generative UI"
+          ]
+        },
+        {
+          "name": "Spatial",
+          "entries": [
+            "AR",
+            "VR",
+            "MR",
+            "hand tracking",
+            "comfort",
+            "anchors",
+            "spatial audio",
+            "reprojection",
+            "foveated rendering",
+            "passthrough",
+            "WebXR",
+            "OpenXR"
+          ]
+        },
+        {
+          "name": "Wearable and ambient",
+          "entries": [
+            "glanceable",
+            "haptics",
+            "complications",
+            "power budget",
+            "sensors",
+            "notifications",
+            "health data",
+            "smart home",
+            "car (CarPlay, Android Auto)"
+          ]
+        },
+        {
+          "name": "Messaging surfaces",
+          "entries": [
+            "SMS",
+            "USSD",
+            "email UI",
+            "push",
+            "WhatsApp",
+            "Slack apps",
+            "widgets",
+            "live activities",
+            "lock screen",
+            "deep links"
+          ]
+        },
+        {
+          "name": "Public and shared",
+          "entries": [
+            "kiosk",
+            "ATM",
+            "TV (10-foot UI)",
+            "signage",
+            "POS",
+            "multi-user devices",
+            "session reset",
+            "tamper",
+            "remote control input"
+          ]
+        },
+        {
+          "name": "Brain and assistive",
+          "entries": [
+            "eye tracking",
+            "BCI",
+            "sip and puff",
+            "switch",
+            "Braille display",
+            "gesture",
+            "sign language recognition"
+          ]
+        },
+        {
+          "name": "Developer experience",
+          "entries": [
+            "CLI design",
+            "help text",
+            "error messages",
+            "exit codes",
+            "config",
+            "SDK ergonomics",
+            "API explorer",
+            "docs",
+            "quickstart",
+            "TUI",
+            "shell completion"
+          ]
+        }
+      ]
+    }
+  ]
+}

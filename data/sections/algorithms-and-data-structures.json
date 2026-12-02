@@ -1,0 +1,614 @@
+{
+  "name": "Algorithms and data structures",
+  "about": "The vocabulary of computation.",
+  "domains": [
+    {
+      "name": "Data structures",
+      "tier": 1,
+      "question": "How do I arrange data so the question becomes cheap?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain"
+      ],
+      "topics": [
+        {
+          "name": "Linear",
+          "entries": [
+            "array",
+            "dynamic array",
+            "linked list",
+            "stack",
+            "queue",
+            "deque",
+            "ring buffer",
+            "gap buffer",
+            "rope",
+            "piece table",
+            "unrolled list",
+            "bitset",
+            "sparse array",
+            "XOR list",
+            "intrusive list",
+            "matrix layouts"
+          ]
+        },
+        {
+          "name": "Hashing",
+          "entries": [
+            "hash table",
+            "chaining",
+            "open addressing",
+            "Robin Hood",
+            "cuckoo",
+            "Swiss table",
+            "perfect hash",
+            "consistent hash",
+            "rolling hash",
+            "locality-sensitive hash",
+            "hash flooding",
+            "extendible",
+            "linear hashing",
+            "universal hashing",
+            "hopscotch"
+          ]
+        },
+        {
+          "name": "Trees",
+          "entries": [
+            "BST",
+            "AVL",
+            "red-black",
+            "splay",
+            "treap",
+            "B-tree",
+            "B+ tree",
+            "trie",
+            "radix",
+            "Patricia",
+            "ART",
+            "suffix tree",
+            "segment",
+            "Fenwick",
+            "interval",
+            "k-d",
+            "quadtree",
+            "octree",
+            "R-tree",
+            "BVH",
+            "Merkle",
+            "van Emde Boas",
+            "scapegoat",
+            "link-cut",
+            "finger",
+            "LSM",
+            "wavelet",
+            "HAMT",
+            "order statistic"
+          ]
+        },
+        {
+          "name": "Heaps",
+          "entries": [
+            "binary",
+            "d-ary",
+            "Fibonacci",
+            "pairing",
+            "leftist",
+            "skew",
+            "binomial",
+            "indexed",
+            "soft heap",
+            "timing wheel",
+            "calendar queue",
+            "radix heap"
+          ]
+        },
+        {
+          "name": "Graphs",
+          "entries": [
+            "adjacency list",
+            "matrix",
+            "CSR",
+            "edge list",
+            "implicit",
+            "multigraph",
+            "hypergraph",
+            "DAG",
+            "dynamic graph",
+            "compressed graph",
+            "bipartite",
+            "temporal"
+          ]
+        },
+        {
+          "name": "Probabilistic",
+          "entries": [
+            "Bloom",
+            "counting Bloom",
+            "cuckoo filter",
+            "XOR filter",
+            "ribbon",
+            "quotient",
+            "HyperLogLog",
+            "count-min",
+            "count sketch",
+            "t-digest",
+            "KLL",
+            "reservoir",
+            "skip list",
+            "MinHash",
+            "SimHash",
+            "theta",
+            "top-K (Space-Saving)",
+            "SuRF",
+            "IBLT"
+          ]
+        },
+        {
+          "name": "Strings",
+          "entries": [
+            "trie",
+            "suffix array",
+            "suffix automaton",
+            "Aho-Corasick",
+            "FM-index",
+            "n-gram index",
+            "rope",
+            "BK-tree",
+            "FST",
+            "Levenshtein automaton",
+            "Z array",
+            "LCP"
+          ]
+        },
+        {
+          "name": "Spatial",
+          "entries": [
+            "grid",
+            "quadtree",
+            "k-d",
+            "R-tree",
+            "geohash",
+            "S2",
+            "H3",
+            "BVH",
+            "Voronoi",
+            "Delaunay",
+            "ball tree",
+            "space-filling curves (Hilbert, Morton)",
+            "range tree"
+          ]
+        },
+        {
+          "name": "Persistent and functional",
+          "entries": [
+            "path copying",
+            "HAMT",
+            "finger tree",
+            "zipper",
+            "persistent vector",
+            "fat node",
+            "copy on write",
+            "confluent",
+            "lazy structures",
+            "purely functional queue"
+          ]
+        },
+        {
+          "name": "External and cache-aware",
+          "entries": [
+            "B-tree",
+            "LSM",
+            "buffer tree",
+            "cache-oblivious",
+            "packed memory array",
+            "succinct",
+            "compressed bitmaps (Roaring)",
+            "learned index",
+            "fractal tree",
+            "columnar blocks",
+            "bitmap index"
+          ]
+        },
+        {
+          "name": "Concurrent",
+          "entries": [
+            "lock-free queue",
+            "concurrent hash map",
+            "skip list",
+            "RCU list",
+            "ring buffer",
+            "work-stealing deque",
+            "seqlock",
+            "striped counter",
+            "epoch",
+            "copy-on-write list"
+          ]
+        },
+        {
+          "name": "Disjoint and misc",
+          "entries": [
+            "union-find",
+            "sparse table",
+            "LRU list",
+            "interval map",
+            "order maintenance",
+            "DSU rollback",
+            "sqrt decomposition",
+            "monotonic stack",
+            "sparse set",
+            "slot map",
+            "priority search tree"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Algorithms",
+      "tier": 1,
+      "question": "Which known method solves this class of problem?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain"
+      ],
+      "topics": [
+        {
+          "name": "Complexity",
+          "entries": [
+            "big O",
+            "amortized",
+            "average",
+            "worst",
+            "space",
+            "NP-completeness",
+            "reductions",
+            "lower bounds",
+            "master theorem",
+            "output-sensitive",
+            "IO model",
+            "constant factors",
+            "smoothed",
+            "competitive"
+          ]
+        },
+        {
+          "name": "Sorting and selection",
+          "entries": [
+            "quick",
+            "merge",
+            "heap",
+            "radix",
+            "counting",
+            "bucket",
+            "Timsort",
+            "pdqsort",
+            "external",
+            "topological",
+            "quickselect",
+            "partial",
+            "parallel",
+            "sorting networks",
+            "stable versus unstable",
+            "top-K"
+          ]
+        },
+        {
+          "name": "Searching",
+          "entries": [
+            "linear",
+            "binary",
+            "interpolation",
+            "exponential",
+            "ternary",
+            "two pointers",
+            "sliding window",
+            "meet in the middle",
+            "backtracking",
+            "branch and bound",
+            "A*",
+            "IDA*",
+            "beam",
+            "binary search on answer"
+          ]
+        },
+        {
+          "name": "Paradigms",
+          "entries": [
+            "greedy",
+            "divide and conquer",
+            "dynamic programming",
+            "backtracking",
+            "randomized",
+            "online",
+            "streaming",
+            "approximation",
+            "incremental",
+            "sweep line",
+            "bit tricks",
+            "memoization",
+            "prefix sums",
+            "local search",
+            "amortization",
+            "kernelization"
+          ]
+        },
+        {
+          "name": "Graph algorithms",
+          "entries": [
+            "BFS",
+            "DFS",
+            "Dijkstra",
+            "Bellman-Ford",
+            "Floyd-Warshall",
+            "Johnson",
+            "A*",
+            "MST (Kruskal, Prim, Boruvka)",
+            "SCC",
+            "topological",
+            "max flow",
+            "min cut",
+            "matching",
+            "min-cost flow",
+            "articulation",
+            "Euler",
+            "Hamiltonian",
+            "coloring",
+            "centrality",
+            "PageRank",
+            "community detection",
+            "LCA",
+            "contraction hierarchies",
+            "planarity",
+            "random walks"
+          ]
+        },
+        {
+          "name": "Strings",
+          "entries": [
+            "KMP",
+            "Z",
+            "Rabin-Karp",
+            "Boyer-Moore",
+            "Aho-Corasick",
+            "suffix arrays",
+            "edit distance",
+            "LCS",
+            "diff (Myers, patience, histogram)",
+            "regex",
+            "fuzzy match",
+            "compression",
+            "parsing",
+            "alignment",
+            "tokenization"
+          ]
+        },
+        {
+          "name": "Dynamic programming",
+          "entries": [
+            "knapsack",
+            "LIS",
+            "interval",
+            "tree",
+            "bitmask",
+            "digit",
+            "probability",
+            "convex hull trick",
+            "Knuth",
+            "divide and conquer",
+            "state compression",
+            "profile",
+            "on DAG"
+          ]
+        },
+        {
+          "name": "Numeric",
+          "entries": [
+            "GCD",
+            "modular",
+            "primes",
+            "FFT",
+            "NTT",
+            "matrix",
+            "Newton",
+            "integration",
+            "interpolation",
+            "big integers",
+            "random generation",
+            "floating summation (Kahan)",
+            "Karatsuba",
+            "root finding",
+            "linear recurrences"
+          ]
+        },
+        {
+          "name": "Geometry",
+          "entries": [
+            "convex hull",
+            "line intersection",
+            "point in polygon",
+            "closest pair",
+            "Voronoi",
+            "triangulation",
+            "sweep",
+            "polygon clipping",
+            "range search",
+            "Minkowski",
+            "GJK",
+            "robust predicates",
+            "map projections",
+            "simplification"
+          ]
+        },
+        {
+          "name": "Combinatorial optimization",
+          "entries": [
+            "LP",
+            "ILP",
+            "SAT",
+            "CSP",
+            "matching",
+            "scheduling",
+            "bin packing",
+            "knapsack",
+            "TSP",
+            "VRP",
+            "set cover",
+            "simulated annealing",
+            "genetic",
+            "tabu",
+            "local search",
+            "column generation",
+            "Lagrangian relaxation",
+            "ant colony"
+          ]
+        },
+        {
+          "name": "Randomized and approximate",
+          "entries": [
+            "Monte Carlo",
+            "Las Vegas",
+            "hashing",
+            "sampling",
+            "sketches",
+            "approximation ratio",
+            "PTAS",
+            "derandomization",
+            "concentration bounds",
+            "Karger",
+            "primality testing",
+            "importance sampling"
+          ]
+        },
+        {
+          "name": "Online and streaming",
+          "entries": [
+            "caching",
+            "k-server",
+            "secretary",
+            "bandits",
+            "reservoir",
+            "heavy hitters",
+            "distinct",
+            "quantiles",
+            "sliding window",
+            "competitive ratio",
+            "ski rental",
+            "online matching",
+            "experts algorithm"
+          ]
+        },
+        {
+          "name": "Distributed and parallel",
+          "entries": [
+            "MapReduce algorithms",
+            "consensus",
+            "gossip",
+            "leader election",
+            "snapshots",
+            "termination detection",
+            "parallel prefix",
+            "sharded aggregation",
+            "distributed sort",
+            "graph processing (Pregel)",
+            "MIS",
+            "coloring"
+          ]
+        },
+        {
+          "name": "Game and decision",
+          "entries": [
+            "minimax",
+            "alpha-beta",
+            "MCTS",
+            "Nash",
+            "Sprague-Grundy",
+            "mechanism design",
+            "stable matching",
+            "voting",
+            "auctions",
+            "fair division",
+            "Shapley value"
+          ]
+        },
+        {
+          "name": "Text diff, merge, versioning",
+          "entries": [
+            "Myers",
+            "three-way merge",
+            "tree diff",
+            "CRDT",
+            "OT",
+            "rsync",
+            "content-defined chunking",
+            "patch formats",
+            "semantic merge",
+            "binary delta (bsdiff)"
+          ]
+        },
+        {
+          "name": "Scheduling",
+          "entries": [
+            "FIFO",
+            "SJF",
+            "round robin",
+            "priority",
+            "MLFQ",
+            "EDF",
+            "RMS",
+            "lottery",
+            "stride",
+            "CFS",
+            "DRF",
+            "weighted fair queueing",
+            "deadline",
+            "job shop",
+            "critical path",
+            "backfilling"
+          ]
+        }
+      ]
+    }
+  ]
+}

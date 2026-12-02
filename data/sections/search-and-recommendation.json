@@ -1,0 +1,360 @@
+{
+  "name": "Search and recommendation",
+  "about": "Finding the right thing in too many things.",
+  "domains": [
+    {
+      "name": "Information retrieval",
+      "tier": 2,
+      "question": "How does a search engine work inside?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "data",
+        "ds",
+        "ml",
+        "ai"
+      ],
+      "topics": [
+        {
+          "name": "Indexing",
+          "entries": [
+            "inverted index",
+            "postings",
+            "positions",
+            "skip lists",
+            "compression (PForDelta, Roaring)",
+            "segments",
+            "merge",
+            "doc values",
+            "forward index",
+            "term dictionary (FST)",
+            "n-gram",
+            "suffix",
+            "real-time indexing",
+            "sharding by document or term",
+            "tiered index"
+          ]
+        },
+        {
+          "name": "Text analysis",
+          "entries": [
+            "tokenization",
+            "stemming",
+            "lemmatization",
+            "stop words",
+            "synonyms",
+            "n-grams",
+            "phonetic",
+            "language detection",
+            "CJK segmentation",
+            "normalization",
+            "compound splitting",
+            "entity extraction"
+          ]
+        },
+        {
+          "name": "Matching",
+          "entries": [
+            "boolean",
+            "phrase",
+            "proximity",
+            "fuzzy",
+            "prefix",
+            "wildcard",
+            "regex",
+            "range",
+            "geo",
+            "nested",
+            "WAND",
+            "block-max WAND",
+            "MaxScore",
+            "query expansion",
+            "spelling correction"
+          ]
+        },
+        {
+          "name": "Ranking",
+          "entries": [
+            "TF-IDF",
+            "BM25",
+            "BM25F",
+            "PageRank",
+            "HITS",
+            "field boosts",
+            "freshness",
+            "popularity",
+            "proximity",
+            "learning to rank (pointwise, pairwise, listwise)",
+            "LambdaMART",
+            "cross-encoder",
+            "diversity (MMR)",
+            "multi-stage ranking",
+            "query-dependent features"
+          ]
+        },
+        {
+          "name": "Dense retrieval",
+          "entries": [
+            "embeddings",
+            "bi-encoder",
+            "late interaction (ColBERT)",
+            "ANN",
+            "HNSW",
+            "IVF",
+            "PQ",
+            "ScaNN",
+            "DiskANN",
+            "filtered ANN",
+            "hybrid search",
+            "reciprocal rank fusion",
+            "SPLADE",
+            "hard negatives",
+            "matryoshka embeddings"
+          ]
+        },
+        {
+          "name": "Query understanding",
+          "entries": [
+            "intent",
+            "segmentation",
+            "rewriting",
+            "spelling",
+            "entity linking",
+            "autocomplete",
+            "personalization",
+            "classification",
+            "natural language to filters",
+            "query relaxation"
+          ]
+        },
+        {
+          "name": "Evaluation",
+          "entries": [
+            "precision",
+            "recall",
+            "NDCG",
+            "MRR",
+            "MAP",
+            "click models",
+            "judgments",
+            "interleaving",
+            "A/B",
+            "query sets",
+            "counterfactual",
+            "zero-result rate",
+            "LLM judges"
+          ]
+        },
+        {
+          "name": "Serving",
+          "entries": [
+            "scatter-gather",
+            "tail tolerance",
+            "caching",
+            "tiering",
+            "replica selection",
+            "snippet",
+            "facets",
+            "aggregations",
+            "deep paging",
+            "security trimming",
+            "index swap",
+            "early termination"
+          ]
+        },
+        {
+          "name": "Enterprise and code search",
+          "entries": [
+            "connectors",
+            "permissions sync",
+            "freshness",
+            "trigram index",
+            "symbol search",
+            "semantic code search",
+            "federation",
+            "dedup",
+            "structured plus unstructured"
+          ]
+        },
+        {
+          "name": "Crawling",
+          "fields": [
+            "search"
+          ],
+          "entries": [
+            "frontier",
+            "politeness",
+            "robots",
+            "sitemaps",
+            "dedup (SimHash, MinHash)",
+            "canonicalization",
+            "rendering",
+            "recrawl policy",
+            "traps",
+            "focused crawl",
+            "link graph",
+            "spam detection",
+            "change detection"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Recommendation and ads",
+      "tier": 3,
+      "question": "How does a system guess what someone wants?",
+      "level": "senior",
+      "roles": [
+        "backend",
+        "ds",
+        "ml"
+      ],
+      "fields": [
+        "ecommerce",
+        "marketplace",
+        "media",
+        "social",
+        "ads",
+        "search",
+        "travel"
+      ],
+      "topics": [
+        {
+          "name": "Approaches",
+          "entries": [
+            "collaborative filtering",
+            "matrix factorization",
+            "content-based",
+            "hybrid",
+            "two-tower",
+            "sequence models",
+            "graph neural",
+            "session-based",
+            "contextual bandits",
+            "knowledge-based",
+            "generative retrieval"
+          ]
+        },
+        {
+          "name": "Pipeline",
+          "entries": [
+            "candidate generation",
+            "filtering",
+            "ranking",
+            "re-ranking",
+            "diversity",
+            "business rules",
+            "exploration",
+            "blending",
+            "pacing",
+            "notification ranking",
+            "multi-stage funnel"
+          ]
+        },
+        {
+          "name": "Features",
+          "entries": [
+            "user",
+            "item",
+            "context",
+            "cross",
+            "real-time",
+            "embeddings",
+            "counters",
+            "sequence",
+            "freshness",
+            "feature store",
+            "point-in-time correctness",
+            "hashing trick"
+          ]
+        },
+        {
+          "name": "Models",
+          "entries": [
+            "logistic regression",
+            "GBDT",
+            "wide and deep",
+            "DeepFM",
+            "DLRM",
+            "DIN",
+            "transformers",
+            "multi-task (MMoE)",
+            "calibration",
+            "large embedding tables",
+            "distillation"
+          ]
+        },
+        {
+          "name": "Problems",
+          "entries": [
+            "cold start",
+            "popularity bias",
+            "feedback loops",
+            "filter bubbles",
+            "position bias",
+            "delayed feedback",
+            "sparsity",
+            "adversarial",
+            "long-tail",
+            "fairness",
+            "creator ecosystem"
+          ]
+        },
+        {
+          "name": "Ads systems",
+          "fields": [
+            "ads",
+            "social",
+            "media",
+            "search"
+          ],
+          "entries": [
+            "auctions (second price, GSP, VCG)",
+            "pCTR",
+            "pCVR",
+            "pacing",
+            "budget",
+            "frequency cap",
+            "targeting",
+            "RTB",
+            "attribution",
+            "incrementality",
+            "privacy sandbox",
+            "click fraud",
+            "advertiser tools",
+            "autobidding"
+          ]
+        },
+        {
+          "name": "Evaluation",
+          "entries": [
+            "offline metrics",
+            "online experiments",
+            "counterfactual",
+            "long-term value",
+            "interleaving",
+            "guardrails",
+            "simulations",
+            "holdouts",
+            "surveys"
+          ]
+        },
+        {
+          "name": "Infrastructure",
+          "entries": [
+            "embedding serving",
+            "parameter server",
+            "feature store",
+            "ANN",
+            "stream features",
+            "training data join",
+            "model refresh",
+            "low-latency ranking",
+            "GPU ranking",
+            "logging fidelity"
+          ]
+        }
+      ]
+    }
+  ]
+}

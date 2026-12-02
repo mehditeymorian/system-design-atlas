@@ -1,0 +1,592 @@
+{
+  "name": "Networking",
+  "about": "The wires, the packets, and the promises they do not keep.",
+  "domains": [
+    {
+      "name": "Network fundamentals",
+      "tier": 1,
+      "question": "What happens between two machines?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain"
+      ],
+      "topics": [
+        {
+          "name": "Models",
+          "entries": [
+            "OSI",
+            "TCP/IP",
+            "encapsulation",
+            "MTU",
+            "MSS",
+            "fragmentation",
+            "path MTU discovery",
+            "end-to-end principle",
+            "packet versus circuit switching",
+            "bandwidth-delay product",
+            "layering violations"
+          ]
+        },
+        {
+          "name": "Physical and link",
+          "entries": [
+            "Ethernet",
+            "Wi-Fi",
+            "fiber",
+            "copper",
+            "MAC",
+            "ARP",
+            "switches",
+            "VLAN",
+            "STP",
+            "LACP",
+            "ECMP",
+            "duplex",
+            "optics",
+            "LLDP",
+            "PoE",
+            "5G",
+            "satellite",
+            "modulation",
+            "error correction",
+            "jumbo frames"
+          ]
+        },
+        {
+          "name": "IP",
+          "entries": [
+            "IPv4",
+            "IPv6",
+            "CIDR",
+            "subnet",
+            "routing",
+            "NAT",
+            "ICMP",
+            "DHCP",
+            "SLAAC",
+            "anycast",
+            "multicast",
+            "private ranges",
+            "dual stack",
+            "CGNAT",
+            "neighbor discovery",
+            "TTL",
+            "DSCP"
+          ]
+        },
+        {
+          "name": "TCP",
+          "entries": [
+            "handshake",
+            "state machine",
+            "flow control",
+            "congestion control (Reno, CUBIC, BBR)",
+            "slow start",
+            "SACK",
+            "window scaling",
+            "Nagle",
+            "delayed ACK",
+            "keepalive",
+            "TIME_WAIT",
+            "fast open",
+            "head-of-line",
+            "RST",
+            "backlog",
+            "SYN cookies",
+            "MPTCP",
+            "tuning"
+          ]
+        },
+        {
+          "name": "UDP and QUIC",
+          "entries": [
+            "datagrams",
+            "streams",
+            "0-RTT",
+            "connection migration",
+            "loss recovery",
+            "encryption by default",
+            "multiplexing",
+            "amplification limits",
+            "datagram extension",
+            "HTTP/3",
+            "path validation"
+          ]
+        },
+        {
+          "name": "DNS",
+          "entries": [
+            "resolver",
+            "authoritative",
+            "records (A, AAAA, CNAME, MX, TXT, SRV, NS, SOA, PTR, CAA, HTTPS, SVCB)",
+            "TTL",
+            "caching",
+            "negative cache",
+            "DNSSEC",
+            "DoH",
+            "DoT",
+            "split horizon",
+            "GeoDNS",
+            "anycast",
+            "zone transfer",
+            "delegation",
+            "glue",
+            "propagation",
+            "failure modes"
+          ]
+        },
+        {
+          "name": "TLS",
+          "entries": [
+            "handshake 1.2/1.3",
+            "cipher suites",
+            "certificates",
+            "chain",
+            "SNI",
+            "ECH",
+            "ALPN",
+            "OCSP",
+            "CT",
+            "session resumption",
+            "0-RTT",
+            "mTLS",
+            "ACME",
+            "pinning",
+            "forward secrecy",
+            "post-quantum hybrid",
+            "termination",
+            "passthrough"
+          ]
+        },
+        {
+          "name": "Routing",
+          "entries": [
+            "static",
+            "OSPF",
+            "IS-IS",
+            "BGP",
+            "AS",
+            "peering",
+            "transit",
+            "route leak",
+            "hijack",
+            "RPKI",
+            "MPLS",
+            "segment routing",
+            "policy routing",
+            "route reflectors",
+            "IXPs",
+            "convergence"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Application protocols",
+      "tier": 1,
+      "question": "Which language do programs speak over the wire?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "network",
+        "security"
+      ],
+      "topics": [
+        {
+          "name": "HTTP",
+          "entries": [
+            "methods",
+            "status",
+            "headers",
+            "1.0",
+            "1.1",
+            "2",
+            "3",
+            "keepalive",
+            "pipelining",
+            "chunked",
+            "trailers",
+            "range",
+            "content negotiation",
+            "compression",
+            "cookies",
+            "caching",
+            "early hints",
+            "CONNECT",
+            "upgrade",
+            "request smuggling",
+            "priorities"
+          ]
+        },
+        {
+          "name": "Real-time",
+          "entries": [
+            "WebSocket",
+            "SSE",
+            "long polling",
+            "short polling",
+            "WebRTC",
+            "WebTransport",
+            "gRPC streaming",
+            "MQTT",
+            "XMPP",
+            "push (APNs, FCM, Web Push)",
+            "heartbeat",
+            "reconnect",
+            "resume token",
+            "multiplexing"
+          ]
+        },
+        {
+          "name": "RPC",
+          "entries": [
+            "gRPC",
+            "Thrift",
+            "Connect",
+            "Cap'n Proto",
+            "JSON-RPC",
+            "Dubbo",
+            "Twirp",
+            "deadline",
+            "retry",
+            "load balancing",
+            "service config",
+            "IDL",
+            "streaming",
+            "interceptors"
+          ]
+        },
+        {
+          "name": "File and mail",
+          "entries": [
+            "FTP",
+            "SFTP",
+            "SCP",
+            "rsync",
+            "WebDAV",
+            "SMTP",
+            "IMAP",
+            "POP3",
+            "JMAP",
+            "NFS",
+            "SMB",
+            "BitTorrent",
+            "tus"
+          ]
+        },
+        {
+          "name": "Infrastructure",
+          "entries": [
+            "SSH",
+            "NTP",
+            "PTP",
+            "SNMP",
+            "syslog",
+            "LDAP",
+            "Kerberos",
+            "RADIUS",
+            "DHCP",
+            "mDNS",
+            "SIP",
+            "RTP",
+            "gNMI",
+            "NETCONF",
+            "STUN",
+            "TURN"
+          ]
+        },
+        {
+          "name": "Protocol design",
+          "entries": [
+            "framing",
+            "versioning",
+            "negotiation",
+            "state machine",
+            "error codes",
+            "keepalive",
+            "flow control",
+            "multiplexing",
+            "backpressure",
+            "extensibility",
+            "security",
+            "text versus binary",
+            "length limits",
+            "greasing",
+            "wire compatibility",
+            "replay safety"
+          ]
+        },
+        {
+          "name": "Proxies",
+          "entries": [
+            "forward",
+            "reverse",
+            "transparent",
+            "SOCKS",
+            "CONNECT",
+            "gateway",
+            "API gateway",
+            "WAF",
+            "TLS termination",
+            "buffering",
+            "header handling",
+            "PROXY protocol",
+            "Nginx",
+            "Envoy",
+            "HAProxy",
+            "Traefik",
+            "Caddy"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Datacenter and cloud networking",
+      "tier": 2,
+      "question": "How is a fleet wired together?",
+      "level": "mid",
+      "roles": [
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "security"
+      ],
+      "topics": [
+        {
+          "name": "Topologies",
+          "entries": [
+            "Clos",
+            "leaf-spine",
+            "fat tree",
+            "dragonfly",
+            "torus",
+            "oversubscription",
+            "ECMP",
+            "rail-optimized",
+            "TOR",
+            "pods",
+            "optical circuit switching",
+            "failure domains"
+          ]
+        },
+        {
+          "name": "Virtual networking",
+          "entries": [
+            "VPC",
+            "subnets",
+            "security groups",
+            "NACL",
+            "route tables",
+            "NAT gateway",
+            "peering",
+            "transit gateway",
+            "private link",
+            "VPN",
+            "direct connect",
+            "overlay (VXLAN, Geneve)",
+            "underlay",
+            "SDN",
+            "Open vSwitch",
+            "SmartNIC",
+            "elastic IP",
+            "endpoints"
+          ]
+        },
+        {
+          "name": "Container networking",
+          "entries": [
+            "CNI",
+            "bridge",
+            "overlay",
+            "Cilium",
+            "Calico",
+            "kube-proxy",
+            "services",
+            "ingress",
+            "Gateway API",
+            "network policy",
+            "eBPF",
+            "DNS in cluster",
+            "host network",
+            "dual stack",
+            "headless services",
+            "IP exhaustion"
+          ]
+        },
+        {
+          "name": "Service mesh",
+          "entries": [
+            "sidecar",
+            "ambient",
+            "data plane",
+            "control plane",
+            "mTLS",
+            "traffic split",
+            "retries",
+            "telemetry",
+            "policy",
+            "xDS",
+            "Istio",
+            "Linkerd",
+            "Consul",
+            "proxyless gRPC",
+            "egress gateway",
+            "cost"
+          ]
+        },
+        {
+          "name": "Load balancer internals",
+          "entries": [
+            "L4 DSR",
+            "Maglev",
+            "IPVS",
+            "Katran",
+            "XDP",
+            "connection tracking",
+            "consistent hash",
+            "ECMP",
+            "health checks",
+            "session affinity",
+            "tunneling",
+            "graceful drain",
+            "SNAT exhaustion"
+          ]
+        },
+        {
+          "name": "High performance",
+          "entries": [
+            "DPDK",
+            "XDP",
+            "RDMA",
+            "RoCE",
+            "InfiniBand",
+            "kernel bypass",
+            "offloads (TSO, GRO, RSS)",
+            "busy polling",
+            "NUMA",
+            "PFC",
+            "ECN",
+            "DCQCN",
+            "incast",
+            "Homa",
+            "SR-IOV",
+            "io_uring networking"
+          ]
+        },
+        {
+          "name": "WAN and edge",
+          "entries": [
+            "SD-WAN",
+            "anycast edge",
+            "POP design",
+            "peering",
+            "traffic engineering",
+            "B4",
+            "backbone",
+            "CDN",
+            "submarine cables",
+            "latency maps",
+            "IX",
+            "satellite links",
+            "Cloud interconnect"
+          ]
+        },
+        {
+          "name": "Congestion and QoS",
+          "entries": [
+            "queues",
+            "RED",
+            "CoDel",
+            "FQ-CoDel",
+            "ECN",
+            "DSCP",
+            "policing",
+            "shaping",
+            "incast",
+            "bufferbloat",
+            "fairness",
+            "priority flow control",
+            "traffic classes"
+          ]
+        },
+        {
+          "name": "Network operations",
+          "entries": [
+            "packet capture",
+            "tcpdump",
+            "Wireshark",
+            "traceroute",
+            "mtr",
+            "iperf",
+            "NetFlow",
+            "sFlow",
+            "eBPF tools",
+            "synthetic probes",
+            "config management",
+            "intent-based",
+            "IPAM",
+            "change control",
+            "BGP monitoring"
+          ]
+        },
+        {
+          "name": "Zero trust networking",
+          "entries": [
+            "BeyondCorp",
+            "identity-aware proxy",
+            "microsegmentation",
+            "WireGuard",
+            "mesh VPN",
+            "NAT traversal",
+            "device posture",
+            "ZTNA",
+            "private access",
+            "SASE"
+          ]
+        },
+        {
+          "name": "Mobile and lossy networks",
+          "entries": [
+            "radio states",
+            "handover",
+            "variable latency",
+            "offline",
+            "captive portal",
+            "NAT timeout",
+            "keepalive",
+            "bandwidth estimation",
+            "store and forward",
+            "delay-tolerant",
+            "mesh",
+            "LoRa"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "name": "Code and design craft",
+  "about": "The quality of the smallest parts decides the quality of the whole.",
+  "domains": [
+    {
+      "name": "Design principles",
+      "tier": 1,
+      "question": "What makes code easy to change?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Core ideas",
+          "entries": [
+            "cohesion",
+            "coupling",
+            "information hiding",
+            "encapsulation",
+            "separation of concerns",
+            "abstraction",
+            "modularity",
+            "orthogonality",
+            "locality of behavior",
+            "least astonishment",
+            "connascence",
+            "deep modules"
+          ]
+        },
+        {
+          "name": "Principle sets",
+          "entries": [
+            "SOLID",
+            "GRASP",
+            "DRY",
+            "KISS",
+            "YAGNI",
+            "Law of Demeter",
+            "tell, don't ask",
+            "command-query separation",
+            "composition over inheritance",
+            "fail fast",
+            "design by contract",
+            "single source of truth",
+            "least privilege",
+            "principle of least power",
+            "robustness principle",
+            "rule of three",
+            "make illegal states unrepresentable",
+            "parse, don't validate"
+          ]
+        },
+        {
+          "name": "Error handling",
+          "entries": [
+            "exceptions",
+            "result types",
+            "error codes",
+            "panics",
+            "error taxonomy",
+            "wrapping",
+            "retryable versus permanent",
+            "user messages",
+            "cleanup",
+            "fail-safe",
+            "assertion",
+            "invariants",
+            "partial success"
+          ]
+        },
+        {
+          "name": "Naming and readability",
+          "entries": [
+            "intention-revealing names",
+            "ubiquitous language",
+            "small functions",
+            "comments that explain why",
+            "consistency",
+            "formatting",
+            "cognitive complexity",
+            "guard clauses",
+            "pure core"
+          ]
+        },
+        {
+          "name": "State management",
+          "entries": [
+            "immutability",
+            "pure functions",
+            "functional core, imperative shell",
+            "state machines",
+            "value objects",
+            "aggregate boundaries",
+            "side effect isolation",
+            "global state",
+            "temporal coupling"
+          ]
+        },
+        {
+          "name": "Defensive design",
+          "entries": [
+            "validation at boundaries",
+            "null safety",
+            "bounded inputs",
+            "timeouts",
+            "resource cleanup",
+            "assertion density",
+            "overflow checks",
+            "safe defaults",
+            "idempotence",
+            "least authority"
+          ]
+        },
+        {
+          "name": "Dependency management",
+          "entries": [
+            "inversion",
+            "injection",
+            "stable dependencies",
+            "acyclic dependencies",
+            "plugin points",
+            "service locator",
+            "versioning",
+            "vendoring",
+            "supply chain",
+            "adapter around third party"
+          ]
+        },
+        {
+          "name": "Configuration",
+          "entries": [
+            "environment",
+            "layered config",
+            "defaults",
+            "validation",
+            "secrets separation",
+            "dynamic config",
+            "feature flags",
+            "config as data",
+            "twelve-factor",
+            "type-safe config",
+            "config drift"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Design patterns",
+      "tier": 1,
+      "question": "Which shapes solve recurring code problems?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Creational",
+          "entries": [
+            "factory method",
+            "abstract factory",
+            "builder",
+            "prototype",
+            "singleton",
+            "object pool",
+            "dependency injection",
+            "lazy initialization",
+            "RAII",
+            "multiton"
+          ]
+        },
+        {
+          "name": "Structural",
+          "entries": [
+            "adapter",
+            "bridge",
+            "composite",
+            "decorator",
+            "facade",
+            "flyweight",
+            "proxy",
+            "module",
+            "marker",
+            "extension object",
+            "mixin"
+          ]
+        },
+        {
+          "name": "Behavioral",
+          "entries": [
+            "chain of responsibility",
+            "command",
+            "interpreter",
+            "iterator",
+            "mediator",
+            "memento",
+            "observer",
+            "state",
+            "strategy",
+            "template method",
+            "visitor",
+            "null object",
+            "specification",
+            "pipeline",
+            "blackboard"
+          ]
+        },
+        {
+          "name": "Enterprise application",
+          "entries": [
+            "repository",
+            "unit of work",
+            "data mapper",
+            "active record",
+            "identity map",
+            "lazy load",
+            "service layer",
+            "DTO",
+            "gateway",
+            "front controller",
+            "MVC",
+            "MVP",
+            "MVVM",
+            "transaction script",
+            "domain model",
+            "table module",
+            "query object",
+            "optimistic offline lock"
+          ]
+        },
+        {
+          "name": "Functional",
+          "entries": [
+            "higher-order functions",
+            "monads",
+            "functors",
+            "applicatives",
+            "lenses",
+            "algebraic data types",
+            "pattern matching",
+            "currying",
+            "memoization",
+            "free monads",
+            "effect systems",
+            "railway-oriented",
+            "fold",
+            "zipper",
+            "transducers",
+            "tagless final"
+          ]
+        },
+        {
+          "name": "Concurrency",
+          "entries": [
+            "active object",
+            "monitor",
+            "reactor",
+            "proactor",
+            "half-sync half-async",
+            "thread pool",
+            "producer-consumer",
+            "read-write lock",
+            "double-checked locking",
+            "leader-followers",
+            "barrier",
+            "future/promise",
+            "actor",
+            "CSP",
+            "pipeline",
+            "fork-join",
+            "disruptor",
+            "scheduler",
+            "thread-local"
+          ]
+        },
+        {
+          "name": "Game and real-time",
+          "entries": [
+            "game loop",
+            "update method",
+            "component",
+            "event queue",
+            "double buffer",
+            "dirty flag",
+            "spatial partition",
+            "object pool",
+            "type object",
+            "service locator",
+            "bytecode",
+            "subclass sandbox"
+          ]
+        },
+        {
+          "name": "Anti-patterns",
+          "entries": [
+            "god object",
+            "big ball of mud",
+            "spaghetti",
+            "lava flow",
+            "shotgun surgery",
+            "feature envy",
+            "primitive obsession",
+            "anemic model",
+            "premature optimization",
+            "speculative generality",
+            "magic numbers",
+            "copy-paste",
+            "golden hammer",
+            "inner platform",
+            "boolean trap",
+            "stringly typed",
+            "yo-yo problem",
+            "swiss army interface"
+          ]
+        },
+        {
+          "name": "Code smells and refactoring",
+          "entries": [
+            "extract",
+            "inline",
+            "move",
+            "rename",
+            "replace conditional",
+            "introduce parameter object",
+            "seams",
+            "characterization test",
+            "mikado method",
+            "large-scale refactor",
+            "codemods",
+            "parallel change"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Programming paradigms",
+      "tier": 1,
+      "question": "Which way of thinking fits this problem?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Paradigms",
+          "entries": [
+            "imperative",
+            "procedural",
+            "object-oriented",
+            "functional",
+            "logic",
+            "declarative",
+            "reactive",
+            "event-driven",
+            "dataflow",
+            "actor",
+            "aspect-oriented",
+            "constraint",
+            "data-oriented",
+            "array",
+            "concatenative",
+            "generic",
+            "metaprogramming",
+            "literate",
+            "probabilistic",
+            "quantum",
+            "visual"
+          ]
+        },
+        {
+          "name": "Type system design",
+          "entries": [
+            "static",
+            "dynamic",
+            "gradual",
+            "nominal",
+            "structural",
+            "generics",
+            "variance",
+            "sum types",
+            "dependent types",
+            "linear types",
+            "refinement types",
+            "effect types",
+            "type inference",
+            "phantom types",
+            "row polymorphism",
+            "higher-kinded types"
+          ]
+        },
+        {
+          "name": "Language choice",
+          "entries": [
+            "performance",
+            "safety",
+            "ecosystem",
+            "hiring",
+            "tooling",
+            "interop",
+            "startup time",
+            "memory model",
+            "deployment",
+            "longevity",
+            "domain fit",
+            "polyglot cost"
+          ]
+        },
+        {
+          "name": "Language families",
+          "entries": [
+            "C",
+            "C++",
+            "Rust",
+            "Zig",
+            "Go",
+            "Java",
+            "Kotlin",
+            "Scala",
+            "C#",
+            "F#",
+            "Python",
+            "Ruby",
+            "PHP",
+            "JavaScript",
+            "TypeScript",
+            "Swift",
+            "Dart",
+            "Haskell",
+            "OCaml",
+            "Erlang",
+            "Elixir",
+            "Clojure",
+            "Lisp",
+            "Prolog",
+            "R",
+            "Julia",
+            "Lua",
+            "Perl",
+            "SQL",
+            "Bash",
+            "Ada",
+            "Fortran",
+            "COBOL",
+            "Assembly",
+            "Solidity",
+            "Verilog",
+            "VHDL",
+            "Nim",
+            "Gleam",
+            "Mojo",
+            "APL"
+          ]
+        },
+        {
+          "name": "Metaprogramming",
+          "entries": [
+            "macros",
+            "reflection",
+            "code generation",
+            "annotations",
+            "templates",
+            "decorators",
+            "AST transforms",
+            "bytecode weaving",
+            "compile-time execution",
+            "DSLs (internal, external)"
+          ]
+        },
+        {
+          "name": "Interoperability",
+          "entries": [
+            "FFI",
+            "C ABI",
+            "JNI",
+            "bindings generation",
+            "WASM component model",
+            "gRPC bridge",
+            "embedding interpreters",
+            "serialization boundary",
+            "memory ownership across languages"
+          ]
+        },
+        {
+          "name": "Legacy languages and platforms",
+          "entries": [
+            "COBOL",
+            "mainframe (CICS, JCL, DB2, IMS)",
+            "AS/400 RPG",
+            "PL/SQL",
+            "Visual Basic",
+            "Delphi",
+            "ABAP",
+            "Fortran",
+            "FoxPro",
+            "MUMPS",
+            "green-screen integration",
+            "transpilation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Version control and collaboration",
+      "tier": 1,
+      "question": "How do many hands change one codebase?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "analyst",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Git internals",
+          "entries": [
+            "objects",
+            "refs",
+            "packfiles",
+            "index",
+            "merge strategies",
+            "rebase",
+            "reflog",
+            "bisect",
+            "worktree",
+            "submodule",
+            "subtree",
+            "LFS",
+            "sparse checkout",
+            "partial clone",
+            "hooks",
+            "signing"
+          ]
+        },
+        {
+          "name": "Workflows",
+          "entries": [
+            "trunk-based",
+            "GitHub flow",
+            "GitFlow",
+            "release branches",
+            "fork model",
+            "stacked diffs",
+            "merge queue",
+            "squash",
+            "conventional commits",
+            "semantic versioning",
+            "cherry pick",
+            "backport"
+          ]
+        },
+        {
+          "name": "Review",
+          "entries": [
+            "checklist",
+            "small changes",
+            "automated checks",
+            "review latency",
+            "tone",
+            "ownership",
+            "security review",
+            "design review",
+            "AI review",
+            "ship-show-ask"
+          ]
+        },
+        {
+          "name": "Repository strategy",
+          "entries": [
+            "monorepo",
+            "polyrepo",
+            "build graph",
+            "affected detection",
+            "code ownership",
+            "shared libraries",
+            "versioning",
+            "dependency graph",
+            "codemods",
+            "visibility",
+            "open source mirrors"
+          ]
+        },
+        {
+          "name": "Package management",
+          "entries": [
+            "semantic versioning",
+            "lock files",
+            "resolution algorithms",
+            "private registry",
+            "hoisting",
+            "peer dependencies",
+            "vendoring",
+            "provenance",
+            "deprecation",
+            "yanking",
+            "reproducibility"
+          ]
+        },
+        {
+          "name": "Code quality tooling",
+          "entries": [
+            "formatter",
+            "linter",
+            "static analysis",
+            "complexity",
+            "dead code",
+            "duplication",
+            "architecture tests",
+            "pre-commit",
+            "quality gates",
+            "coverage",
+            "type checker",
+            "dependency rules"
+          ]
+        },
+        {
+          "name": "Other systems",
+          "entries": [
+            "Mercurial",
+            "Perforce",
+            "SVN",
+            "Jujutsu",
+            "Pijul",
+            "binary asset control",
+            "data versioning",
+            "schema versioning",
+            "design versioning"
+          ]
+        }
+      ]
+    }
+  ]
+}

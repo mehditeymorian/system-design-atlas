@@ -1,0 +1,551 @@
+{
+  "name": "Law, ethics and governance",
+  "about": "What the system is permitted, required, and forbidden to do.",
+  "domains": [
+    {
+      "name": "Privacy",
+      "tier": 1,
+      "question": "How is personal data kept the person's own?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "analyst",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba",
+        "designer",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Principles",
+          "entries": [
+            "data minimization",
+            "purpose limitation",
+            "storage limitation",
+            "accuracy",
+            "transparency",
+            "accountability",
+            "privacy by design",
+            "privacy by default"
+          ]
+        },
+        {
+          "name": "Regulations",
+          "entries": [
+            "GDPR",
+            "CCPA/CPRA",
+            "LGPD",
+            "PIPL",
+            "DPDP",
+            "PIPEDA",
+            "HIPAA",
+            "FERPA",
+            "COPPA",
+            "ePrivacy",
+            "GLBA",
+            "BIPA",
+            "APPI",
+            "KVKK",
+            "Schrems rulings"
+          ]
+        },
+        {
+          "name": "Rights",
+          "entries": [
+            "access",
+            "rectification",
+            "erasure",
+            "portability",
+            "objection",
+            "consent withdrawal",
+            "automated decision review",
+            "do not sell",
+            "age of consent"
+          ]
+        },
+        {
+          "name": "Engineering",
+          "entries": [
+            "consent management",
+            "data map",
+            "lineage",
+            "deletion propagation",
+            "crypto-shredding",
+            "retention jobs",
+            "PII detection",
+            "masking",
+            "pseudonymization",
+            "subject request pipeline",
+            "purpose-based access"
+          ]
+        },
+        {
+          "name": "Privacy technology",
+          "entries": [
+            "k-anonymity",
+            "l-diversity",
+            "t-closeness",
+            "differential privacy",
+            "federated learning",
+            "secure multi-party computation",
+            "homomorphic encryption",
+            "private set intersection",
+            "zero knowledge",
+            "synthetic data",
+            "clean rooms",
+            "trusted execution",
+            "on-device processing"
+          ]
+        },
+        {
+          "name": "Assessment",
+          "entries": [
+            "DPIA",
+            "LIA",
+            "ROPA",
+            "LINDDUN",
+            "vendor DPA",
+            "transfer assessment",
+            "breach notification",
+            "DPO role",
+            "cookie audit"
+          ]
+        },
+        {
+          "name": "Threats",
+          "entries": [
+            "re-identification",
+            "linkage",
+            "inference",
+            "membership inference",
+            "fingerprinting",
+            "tracking",
+            "metadata leakage",
+            "shadow profiles"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Compliance and standards",
+      "tier": 1,
+      "question": "Which rules must I prove I follow?",
+      "level": "senior",
+      "roles": [
+        "data",
+        "sre",
+        "devops",
+        "cloud",
+        "security",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba"
+      ],
+      "topics": [
+        {
+          "name": "Security standards",
+          "entries": [
+            "ISO 27001",
+            "ISO 27002",
+            "SOC 1",
+            "SOC 2",
+            "PCI DSS",
+            "NIST CSF",
+            "NIST 800-53",
+            "CIS controls",
+            "FedRAMP",
+            "HITRUST",
+            "CSA STAR",
+            "Cyber Essentials",
+            "NIS2",
+            "DORA",
+            "CRA"
+          ]
+        },
+        {
+          "name": "Sector rules",
+          "entries": [
+            "SOX",
+            "Basel",
+            "MiFID II",
+            "PSD2/PSD3",
+            "GxP",
+            "21 CFR Part 11",
+            "MDR",
+            "NERC CIP",
+            "CJIS",
+            "ITAR",
+            "EAR",
+            "IEC 62304",
+            "ISO 13485"
+          ]
+        },
+        {
+          "name": "Safety standards",
+          "entries": [
+            "IEC 61508",
+            "ISO 26262",
+            "DO-178C",
+            "EN 50128",
+            "SIL",
+            "ASIL",
+            "safety case",
+            "hazard log",
+            "traceability"
+          ]
+        },
+        {
+          "name": "Accessibility law",
+          "entries": [
+            "ADA",
+            "Section 508",
+            "EN 301 549",
+            "European Accessibility Act",
+            "WCAG conformance",
+            "VPAT"
+          ]
+        },
+        {
+          "name": "AI regulation",
+          "entries": [
+            "EU AI Act",
+            "risk classes",
+            "model documentation",
+            "NIST AI RMF",
+            "ISO 42001",
+            "transparency",
+            "human oversight",
+            "copyright in training data",
+            "synthetic content labeling"
+          ]
+        },
+        {
+          "name": "Online platform rules",
+          "entries": [
+            "DSA",
+            "DMA",
+            "content liability",
+            "notice and takedown",
+            "age verification",
+            "trusted flaggers",
+            "political advertising",
+            "consumer protection"
+          ]
+        },
+        {
+          "name": "Evidence and audit",
+          "entries": [
+            "controls mapping",
+            "continuous compliance",
+            "audit logs",
+            "access reviews",
+            "change records",
+            "segregation of duties",
+            "policy as code",
+            "auditors",
+            "gap analysis"
+          ]
+        },
+        {
+          "name": "Records",
+          "entries": [
+            "retention schedules",
+            "legal hold",
+            "e-discovery",
+            "archiving",
+            "destruction certificates",
+            "time stamping",
+            "WORM storage"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Intellectual property and licensing",
+      "tier": 1,
+      "question": "What am I allowed to use and to give?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Software licenses",
+          "entries": [
+            "MIT",
+            "BSD",
+            "Apache 2.0",
+            "GPL",
+            "LGPL",
+            "AGPL",
+            "MPL",
+            "SSPL",
+            "BSL",
+            "proprietary",
+            "dual licensing",
+            "CLA",
+            "DCO",
+            "license compatibility",
+            "SBOM obligations"
+          ]
+        },
+        {
+          "name": "IP types",
+          "entries": [
+            "copyright",
+            "patent",
+            "trademark",
+            "trade secret",
+            "database rights",
+            "clean-room design",
+            "prior art",
+            "fair use",
+            "employee invention"
+          ]
+        },
+        {
+          "name": "Data and model licenses",
+          "entries": [
+            "Creative Commons",
+            "ODbL",
+            "dataset terms",
+            "model weights license",
+            "scraping legality",
+            "attribution",
+            "robots.txt",
+            "terms of service"
+          ]
+        },
+        {
+          "name": "Contracts",
+          "entries": [
+            "SLA",
+            "EULA",
+            "NDA",
+            "warranty",
+            "liability",
+            "indemnity",
+            "escrow",
+            "SaaS terms",
+            "acceptable use",
+            "open source policy"
+          ]
+        },
+        {
+          "name": "Jurisdiction",
+          "entries": [
+            "data sovereignty",
+            "export control",
+            "sanctions",
+            "cross-border transfer",
+            "e-signature law",
+            "lawful access",
+            "electronic evidence",
+            "tax nexus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ethics and societal impact",
+      "tier": 1,
+      "question": "Should it be built, and who could it hurt?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "analyst",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba",
+        "designer",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Harm analysis",
+          "entries": [
+            "stakeholder harm",
+            "misuse cases",
+            "abuse personas",
+            "vulnerable groups",
+            "dual use",
+            "consequence scanning",
+            "red teaming",
+            "harm severity"
+          ]
+        },
+        {
+          "name": "Fairness",
+          "entries": [
+            "bias sources",
+            "demographic parity",
+            "equalized odds",
+            "calibration",
+            "proxies",
+            "representation",
+            "audit",
+            "mitigation",
+            "impossibility results"
+          ]
+        },
+        {
+          "name": "Human dignity",
+          "entries": [
+            "dark patterns",
+            "attention economy",
+            "addictive design",
+            "informed consent",
+            "autonomy",
+            "child safety",
+            "surveillance",
+            "worker monitoring",
+            "digital wellbeing"
+          ]
+        },
+        {
+          "name": "Accountability",
+          "entries": [
+            "explainability",
+            "appeal",
+            "human in the loop",
+            "documentation",
+            "whistleblowing",
+            "professional codes (ACM, IEEE)",
+            "incident disclosure"
+          ]
+        },
+        {
+          "name": "Trust and safety",
+          "entries": [
+            "content policy",
+            "moderation pipelines",
+            "appeals",
+            "CSAM detection",
+            "hate speech",
+            "misinformation",
+            "self-harm",
+            "coordinated behavior",
+            "transparency reports",
+            "moderator welfare",
+            "hash matching",
+            "age assurance"
+          ]
+        },
+        {
+          "name": "Digital inclusion",
+          "entries": [
+            "low bandwidth",
+            "old devices",
+            "literacy",
+            "language",
+            "disability",
+            "cost of access",
+            "assistive tech",
+            "offline"
+          ]
+        },
+        {
+          "name": "Societal effects",
+          "entries": [
+            "labor",
+            "environment",
+            "market concentration",
+            "democracy",
+            "open ecosystems",
+            "interoperability",
+            "digital public goods",
+            "critical infrastructure"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "name": "Mobile and desktop engineering",
+  "about": "Software that lives on someone else's device.",
+  "domains": [
+    {
+      "name": "Mobile platforms",
+      "tier": 2,
+      "question": "What does a phone demand?",
+      "level": "junior",
+      "roles": [
+        "mobile"
+      ],
+      "topics": [
+        {
+          "name": "iOS",
+          "entries": [
+            "Swift",
+            "SwiftUI",
+            "UIKit",
+            "app lifecycle",
+            "ARC",
+            "structured concurrency",
+            "background modes",
+            "Core Data",
+            "SwiftData",
+            "Keychain",
+            "push",
+            "entitlements",
+            "App Intents",
+            "StoreKit",
+            "widgets",
+            "privacy manifest",
+            "TestFlight"
+          ]
+        },
+        {
+          "name": "Android",
+          "entries": [
+            "Kotlin",
+            "Compose",
+            "activity lifecycle",
+            "coroutines",
+            "Flow",
+            "WorkManager",
+            "Room",
+            "services",
+            "Doze",
+            "intents",
+            "permissions",
+            "Keystore",
+            "fragmentation",
+            "ANR",
+            "R8",
+            "App Bundle",
+            "Play policies"
+          ]
+        },
+        {
+          "name": "Cross-platform",
+          "entries": [
+            "React Native",
+            "Flutter",
+            "Kotlin Multiplatform",
+            "Capacitor",
+            ".NET MAUI",
+            "WebView hybrid",
+            "native bridges",
+            "shared core in Rust or C++",
+            "server-driven UI"
+          ]
+        },
+        {
+          "name": "Architecture",
+          "entries": [
+            "MVVM",
+            "MVI",
+            "VIPER",
+            "TCA",
+            "clean architecture",
+            "modularization",
+            "dependency injection",
+            "navigation",
+            "unidirectional data flow",
+            "feature modules",
+            "super apps",
+            "mini programs"
+          ]
+        },
+        {
+          "name": "Offline and sync",
+          "entries": [
+            "local database",
+            "sync engine",
+            "delta sync",
+            "conflict resolution",
+            "queue of mutations",
+            "background sync",
+            "battery-aware",
+            "data saver",
+            "local-first"
+          ]
+        },
+        {
+          "name": "Performance",
+          "entries": [
+            "startup time",
+            "jank",
+            "frame time",
+            "memory",
+            "app size",
+            "battery",
+            "network radio state",
+            "image caching",
+            "baseline profiles",
+            "ANR",
+            "hang rate"
+          ]
+        },
+        {
+          "name": "Device capabilities",
+          "entries": [
+            "camera",
+            "sensors",
+            "GPS",
+            "BLE",
+            "NFC",
+            "UWB",
+            "biometrics",
+            "AR",
+            "on-device ML",
+            "health",
+            "contacts",
+            "audio sessions",
+            "background location"
+          ]
+        },
+        {
+          "name": "Delivery",
+          "entries": [
+            "code signing",
+            "provisioning",
+            "store review",
+            "phased release",
+            "forced upgrade",
+            "remote config",
+            "feature flags",
+            "hot update",
+            "crash reporting",
+            "deep links",
+            "version support matrix",
+            "in-app purchase"
+          ]
+        },
+        {
+          "name": "Mobile security",
+          "entries": [
+            "certificate pinning",
+            "root detection",
+            "secure storage",
+            "obfuscation",
+            "attestation (App Attest, Play Integrity)",
+            "reverse engineering",
+            "OWASP MASVS",
+            "jailbreak",
+            "clipboard"
+          ]
+        },
+        {
+          "name": "Mobile testing",
+          "entries": [
+            "device farm",
+            "UI automation",
+            "snapshot",
+            "simulator",
+            "monkey",
+            "accessibility",
+            "network conditioning",
+            "OS version matrix"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desktop and local-first",
+      "tier": 2,
+      "question": "What if the computer belongs to the user?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "frontend",
+        "fullstack",
+        "mobile"
+      ],
+      "topics": [
+        {
+          "name": "Frameworks",
+          "entries": [
+            "Win32",
+            "WinUI",
+            "WPF",
+            "AppKit",
+            "SwiftUI on macOS",
+            "GTK",
+            "Qt",
+            "Electron",
+            "Tauri",
+            "JavaFX",
+            "Avalonia",
+            "Flutter desktop",
+            "immediate mode GUI"
+          ]
+        },
+        {
+          "name": "Concerns",
+          "entries": [
+            "process model",
+            "IPC",
+            "tray",
+            "file associations",
+            "drag and drop",
+            "multi-window",
+            "high DPI",
+            "input methods",
+            "printing",
+            "shortcuts",
+            "accessibility APIs",
+            "clipboard"
+          ]
+        },
+        {
+          "name": "Distribution",
+          "entries": [
+            "installers",
+            "MSI",
+            "MSIX",
+            "DMG",
+            "pkg",
+            "Flatpak",
+            "Snap",
+            "AppImage",
+            "deb/rpm",
+            "notarization",
+            "code signing",
+            "auto update",
+            "delta update",
+            "enterprise deployment"
+          ]
+        },
+        {
+          "name": "Local storage",
+          "entries": [
+            "SQLite",
+            "file formats",
+            "atomic save",
+            "migration",
+            "autosave",
+            "crash recovery",
+            "file locking",
+            "sandbox",
+            "undo history"
+          ]
+        },
+        {
+          "name": "Local-first",
+          "entries": [
+            "CRDT",
+            "sync relay",
+            "peer-to-peer sync",
+            "end-to-end encryption",
+            "offline ownership",
+            "conflict UX",
+            "identity",
+            "key recovery",
+            "long-term preservation"
+          ]
+        },
+        {
+          "name": "Plugin systems",
+          "entries": [
+            "extension API",
+            "sandboxing",
+            "scripting (Lua, JS, WASM)",
+            "versioning",
+            "marketplace",
+            "permissions",
+            "stable ABI",
+            "event hooks"
+          ]
+        },
+        {
+          "name": "Remote and virtual desktop",
+          "entries": [
+            "RDP",
+            "VNC",
+            "PCoIP",
+            "VDI",
+            "streaming codecs",
+            "input latency",
+            "remote assistance",
+            "session recording"
+          ]
+        },
+        {
+          "name": "Kiosk and fleet",
+          "entries": [
+            "MDM",
+            "imaging",
+            "remote management",
+            "policy",
+            "kiosk mode",
+            "update rings",
+            "telemetry"
+          ]
+        }
+      ]
+    }
+  ]
+}

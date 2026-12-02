@@ -1,0 +1,292 @@
+{
+  "roles": [
+    {
+      "id": "swe",
+      "name": "Software engineer"
+    },
+    {
+      "id": "backend",
+      "name": "Backend engineer"
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend engineer"
+    },
+    {
+      "id": "fullstack",
+      "name": "Full-stack engineer"
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile engineer"
+    },
+    {
+      "id": "embedded",
+      "name": "Embedded and IoT engineer"
+    },
+    {
+      "id": "game",
+      "name": "Game developer"
+    },
+    {
+      "id": "graphics",
+      "name": "Graphics and media engineer"
+    },
+    {
+      "id": "systems",
+      "name": "Systems programmer"
+    },
+    {
+      "id": "data",
+      "name": "Data engineer"
+    },
+    {
+      "id": "analyst",
+      "name": "Data analyst"
+    },
+    {
+      "id": "ds",
+      "name": "Data scientist"
+    },
+    {
+      "id": "ml",
+      "name": "Machine learning engineer"
+    },
+    {
+      "id": "ai",
+      "name": "AI engineer"
+    },
+    {
+      "id": "research",
+      "name": "Research scientist"
+    },
+    {
+      "id": "sre",
+      "name": "Site reliability engineer"
+    },
+    {
+      "id": "devops",
+      "name": "DevOps and platform engineer"
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud and infrastructure engineer"
+    },
+    {
+      "id": "network",
+      "name": "Network engineer"
+    },
+    {
+      "id": "dba",
+      "name": "Database administrator"
+    },
+    {
+      "id": "security",
+      "name": "Security engineer"
+    },
+    {
+      "id": "qa",
+      "name": "QA and test engineer"
+    },
+    {
+      "id": "blockchain",
+      "name": "Blockchain engineer"
+    },
+    {
+      "id": "architect",
+      "name": "System architect"
+    },
+    {
+      "id": "solutions",
+      "name": "Solutions architect"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise architect"
+    },
+    {
+      "id": "em",
+      "name": "Engineering manager"
+    },
+    {
+      "id": "cto",
+      "name": "CTO and engineering executive"
+    },
+    {
+      "id": "pm",
+      "name": "Product manager"
+    },
+    {
+      "id": "tpm",
+      "name": "Technical program manager"
+    },
+    {
+      "id": "ba",
+      "name": "Business analyst"
+    },
+    {
+      "id": "designer",
+      "name": "Product designer"
+    },
+    {
+      "id": "writer",
+      "name": "Technical writer"
+    },
+    {
+      "id": "devrel",
+      "name": "Developer advocate"
+    }
+  ],
+  "levels": [
+    {
+      "id": "junior",
+      "name": "Junior"
+    },
+    {
+      "id": "mid",
+      "name": "Mid-level"
+    },
+    {
+      "id": "senior",
+      "name": "Senior"
+    },
+    {
+      "id": "staff",
+      "name": "Staff"
+    },
+    {
+      "id": "principal",
+      "name": "Principal"
+    }
+  ],
+  "fields": [
+    {
+      "id": "banking",
+      "name": "Banking and fintech"
+    },
+    {
+      "id": "payments",
+      "name": "Payments"
+    },
+    {
+      "id": "insurance",
+      "name": "Insurance"
+    },
+    {
+      "id": "trading",
+      "name": "Trading and capital markets"
+    },
+    {
+      "id": "crypto",
+      "name": "Crypto and web3"
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-commerce and retail"
+    },
+    {
+      "id": "marketplace",
+      "name": "Marketplaces"
+    },
+    {
+      "id": "mobility",
+      "name": "Ride hailing and delivery"
+    },
+    {
+      "id": "logistics",
+      "name": "Logistics and supply chain"
+    },
+    {
+      "id": "travel",
+      "name": "Travel and hospitality"
+    },
+    {
+      "id": "social",
+      "name": "Social media and messaging"
+    },
+    {
+      "id": "media",
+      "name": "Media and streaming"
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming"
+    },
+    {
+      "id": "ads",
+      "name": "Advertising and marketing tech"
+    },
+    {
+      "id": "search",
+      "name": "Search"
+    },
+    {
+      "id": "saas",
+      "name": "SaaS and productivity"
+    },
+    {
+      "id": "devtools",
+      "name": "Cloud and developer tools"
+    },
+    {
+      "id": "ai",
+      "name": "AI products"
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare and life sciences"
+    },
+    {
+      "id": "education",
+      "name": "Education"
+    },
+    {
+      "id": "government",
+      "name": "Government and public sector"
+    },
+    {
+      "id": "telecom",
+      "name": "Telecom"
+    },
+    {
+      "id": "automotive",
+      "name": "Automotive"
+    },
+    {
+      "id": "aerospace",
+      "name": "Aerospace and defense"
+    },
+    {
+      "id": "manufacturing",
+      "name": "Manufacturing and industrial"
+    },
+    {
+      "id": "energy",
+      "name": "Energy and utilities"
+    },
+    {
+      "id": "iot",
+      "name": "Consumer electronics and IoT"
+    },
+    {
+      "id": "science",
+      "name": "Science, climate and agriculture"
+    },
+    {
+      "id": "legal",
+      "name": "Legal and real estate"
+    },
+    {
+      "id": "hr",
+      "name": "HR and enterprise software"
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity"
+    },
+    {
+      "id": "nonprofit",
+      "name": "Nonprofit and humanitarian"
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "name": "Software architecture",
+  "about": "The decisions that are expensive to change later.",
+  "domains": [
+    {
+      "name": "Architectural styles",
+      "tier": 1,
+      "question": "What overall shape should the system take?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Monolithic",
+          "entries": [
+            "single process",
+            "layered",
+            "modular monolith",
+            "plugin (microkernel)",
+            "pipes and filters",
+            "self-contained systems",
+            "majestic monolith",
+            "distributed monolith (anti-pattern)"
+          ]
+        },
+        {
+          "name": "Service-based",
+          "entries": [
+            "microservices",
+            "SOA",
+            "service-based architecture",
+            "nanoservices",
+            "macroservices",
+            "serverless functions",
+            "cell-based",
+            "space-based",
+            "miniservices",
+            "backend for frontend"
+          ]
+        },
+        {
+          "name": "Event-driven",
+          "entries": [
+            "broker topology",
+            "mediator topology",
+            "event notification",
+            "event-carried state transfer",
+            "event sourcing",
+            "CQRS",
+            "streaming",
+            "reactive",
+            "choreography",
+            "orchestration",
+            "event mesh"
+          ]
+        },
+        {
+          "name": "Data-centric",
+          "entries": [
+            "shared database",
+            "database per service",
+            "data mesh",
+            "lakehouse",
+            "batch",
+            "lambda",
+            "kappa",
+            "blackboard",
+            "repository",
+            "medallion",
+            "ETL hub"
+          ]
+        },
+        {
+          "name": "Dependency-oriented",
+          "entries": [
+            "hexagonal (ports and adapters)",
+            "onion",
+            "clean",
+            "vertical slice",
+            "screaming architecture",
+            "functional core",
+            "DCI",
+            "modular layers"
+          ]
+        },
+        {
+          "name": "Interaction",
+          "entries": [
+            "client-server",
+            "peer-to-peer",
+            "publish-subscribe",
+            "request-reply",
+            "RPC",
+            "REST",
+            "agent-based",
+            "master-worker",
+            "broker",
+            "proxy",
+            "multi-tier",
+            "federation",
+            "store and forward",
+            "mobile code"
+          ]
+        },
+        {
+          "name": "Deployment shapes",
+          "entries": [
+            "single binary",
+            "three-tier",
+            "n-tier",
+            "serverless",
+            "edge",
+            "multi-region",
+            "hybrid cloud",
+            "on-prem",
+            "appliance",
+            "embedded",
+            "air-gapped",
+            "sidecar",
+            "unikernel",
+            "local-first"
+          ]
+        },
+        {
+          "name": "Analytical and AI shapes",
+          "entries": [
+            "feature pipeline",
+            "model serving",
+            "RAG",
+            "agentic",
+            "human in the loop",
+            "streaming inference",
+            "online learning",
+            "offline batch scoring",
+            "lakehouse plus semantic layer"
+          ]
+        },
+        {
+          "name": "Extensibility shapes",
+          "entries": [
+            "plugin",
+            "scripting",
+            "rule engine",
+            "workflow engine",
+            "low-code",
+            "metadata-driven",
+            "multi-tenant customization",
+            "marketplace",
+            "interpreter",
+            "DSL",
+            "server-driven UI"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Anatomy of a backend service",
+      "tier": 1,
+      "question": "What sits between the socket and the database?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "sre",
+        "architect"
+      ],
+      "topics": [
+        {
+          "name": "Request lifecycle",
+          "entries": [
+            "accept",
+            "TLS",
+            "parse",
+            "route",
+            "middleware",
+            "authenticate",
+            "authorize",
+            "validate",
+            "handle",
+            "transact",
+            "serialize",
+            "respond",
+            "log",
+            "trace",
+            "cleanup"
+          ]
+        },
+        {
+          "name": "Server structure",
+          "entries": [
+            "handlers",
+            "controllers",
+            "services",
+            "repositories",
+            "DTOs",
+            "middleware",
+            "dependency wiring",
+            "modules",
+            "background workers",
+            "admin endpoints",
+            "health endpoints",
+            "migrations runner"
+          ]
+        },
+        {
+          "name": "Request concerns",
+          "entries": [
+            "request ID",
+            "tenant context",
+            "locale",
+            "deadlines",
+            "cancellation",
+            "idempotency",
+            "rate limits",
+            "content negotiation",
+            "size limits",
+            "compression",
+            "CORS",
+            "streaming bodies",
+            "multipart"
+          ]
+        },
+        {
+          "name": "Resource handling",
+          "entries": [
+            "connection pools",
+            "HTTP client pools",
+            "file handles",
+            "thread pools",
+            "memory bounds",
+            "timeouts",
+            "leak detection",
+            "pool sizing",
+            "backpressure",
+            "circuit state"
+          ]
+        },
+        {
+          "name": "Background work",
+          "entries": [
+            "in-process tasks",
+            "job queue",
+            "cron",
+            "outbox relay",
+            "warmers",
+            "sweepers",
+            "consumers",
+            "leader-only tasks",
+            "graceful drain",
+            "retry policy"
+          ]
+        },
+        {
+          "name": "Process model",
+          "entries": [
+            "workers",
+            "pre-fork",
+            "async",
+            "signals",
+            "startup checks",
+            "readiness",
+            "shutdown",
+            "hot reload",
+            "zero-downtime restart",
+            "crash policy",
+            "twelve-factor"
+          ]
+        },
+        {
+          "name": "Server-rendered applications",
+          "entries": [
+            "templates",
+            "sessions",
+            "forms",
+            "CSRF",
+            "flash messages",
+            "redirects",
+            "asset pipeline",
+            "partials",
+            "caching",
+            "progressive enhancement"
+          ]
+        },
+        {
+          "name": "Frameworks",
+          "entries": [
+            "Spring",
+            "ASP.NET",
+            "Django",
+            "FastAPI",
+            "Flask",
+            "Rails",
+            "Laravel",
+            "Symfony",
+            "Express",
+            "NestJS",
+            "Fastify",
+            "Gin",
+            "Echo",
+            "Axum",
+            "Actix",
+            "Phoenix",
+            "Ktor",
+            "Quarkus",
+            "Micronaut",
+            "Hono"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Architectural characteristics",
+      "tier": 1,
+      "question": "Which qualities compete, and how do I measure them?",
+      "level": "senior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Operational",
+          "entries": [
+            "availability",
+            "scalability",
+            "elasticity",
+            "performance",
+            "recoverability",
+            "robustness",
+            "reliability",
+            "fault tolerance",
+            "observability",
+            "safety"
+          ]
+        },
+        {
+          "name": "Structural",
+          "entries": [
+            "modularity",
+            "maintainability",
+            "testability",
+            "deployability",
+            "extensibility",
+            "configurability",
+            "portability",
+            "simplicity",
+            "reusability",
+            "upgradeability",
+            "localization"
+          ]
+        },
+        {
+          "name": "Cross-cutting",
+          "entries": [
+            "security",
+            "privacy",
+            "compliance",
+            "accessibility",
+            "usability",
+            "auditability",
+            "legal",
+            "interoperability",
+            "cost",
+            "sustainability",
+            "supportability"
+          ]
+        },
+        {
+          "name": "Measurement",
+          "entries": [
+            "fitness functions",
+            "coupling metrics",
+            "cohesion (LCOM)",
+            "instability",
+            "abstractness",
+            "distance from main sequence",
+            "cyclomatic complexity",
+            "change coupling",
+            "build time",
+            "deploy frequency",
+            "error budget"
+          ]
+        },
+        {
+          "name": "Trade-offs",
+          "entries": [
+            "latency versus throughput",
+            "consistency versus availability",
+            "coupling versus duplication",
+            "flexibility versus simplicity",
+            "build versus buy",
+            "sync versus async",
+            "cost versus redundancy",
+            "security versus usability",
+            "autonomy versus standardization",
+            "freshness versus cost",
+            "space versus time",
+            "precision versus recall"
+          ]
+        },
+        {
+          "name": "Quanta and granularity",
+          "entries": [
+            "architecture quantum",
+            "disintegrators",
+            "integrators",
+            "static versus dynamic coupling",
+            "communication",
+            "transaction scope",
+            "data dependency",
+            "team fit"
+          ]
+        },
+        {
+          "name": "Evolutionary architecture",
+          "entries": [
+            "guided change",
+            "incremental change",
+            "appropriate coupling",
+            "last responsible moment",
+            "sacrificial architecture",
+            "optionality",
+            "reversibility",
+            "Hyrum-aware change"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microservices",
+      "tier": 2,
+      "question": "When one program becomes many, what new problems appear?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "sre",
+        "devops",
+        "cloud",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Boundaries",
+          "entries": [
+            "bounded context",
+            "business capability",
+            "volatility",
+            "data ownership",
+            "transactional boundary",
+            "team ownership",
+            "subdomain",
+            "size heuristics",
+            "merge and split signals"
+          ]
+        },
+        {
+          "name": "Communication",
+          "entries": [
+            "REST",
+            "gRPC",
+            "GraphQL federation",
+            "messaging",
+            "events",
+            "choreography",
+            "orchestration",
+            "API gateway",
+            "BFF",
+            "service mesh",
+            "correlation",
+            "schema registry"
+          ]
+        },
+        {
+          "name": "Data",
+          "entries": [
+            "database per service",
+            "saga",
+            "outbox",
+            "inbox",
+            "CQRS",
+            "API composition",
+            "materialized views",
+            "reference data replication",
+            "eventual consistency",
+            "data duplication",
+            "reporting across services"
+          ]
+        },
+        {
+          "name": "Platform needs",
+          "entries": [
+            "discovery",
+            "config",
+            "secrets",
+            "tracing",
+            "logging",
+            "metrics",
+            "deployment",
+            "service template",
+            "mesh",
+            "contract tests",
+            "catalog",
+            "golden path"
+          ]
+        },
+        {
+          "name": "Failure concerns",
+          "entries": [
+            "partial failure",
+            "timeouts",
+            "retries",
+            "bulkheads",
+            "version skew",
+            "cascading",
+            "debugging",
+            "end-to-end tests",
+            "consistency windows",
+            "dependency graph"
+          ]
+        },
+        {
+          "name": "Anti-patterns",
+          "entries": [
+            "distributed monolith",
+            "chatty services",
+            "shared database",
+            "entity services",
+            "nano-services",
+            "synchronous chains",
+            "shared domain library",
+            "premature decomposition",
+            "hub service"
+          ]
+        },
+        {
+          "name": "Migration",
+          "entries": [
+            "strangler",
+            "branch by abstraction",
+            "parallel run",
+            "seam finding",
+            "data split",
+            "anti-corruption layer",
+            "reverse migration to monolith",
+            "dependency untangling"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Multi-tenancy and SaaS",
+      "tier": 2,
+      "question": "How do many customers share one system without sharing anything?",
+      "level": "senior",
+      "roles": [
+        "backend",
+        "cloud",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Isolation models",
+          "entries": [
+            "silo",
+            "pool",
+            "bridge",
+            "cell",
+            "schema per tenant",
+            "row-level security",
+            "namespace",
+            "account per tenant",
+            "hybrid tiering",
+            "compute isolation"
+          ]
+        },
+        {
+          "name": "Tenant lifecycle",
+          "entries": [
+            "onboarding",
+            "provisioning",
+            "upgrade",
+            "suspension",
+            "migration",
+            "offboarding",
+            "export",
+            "deletion",
+            "sandbox",
+            "trial"
+          ]
+        },
+        {
+          "name": "Control",
+          "entries": [
+            "tenant context propagation",
+            "quotas",
+            "rate limits",
+            "noisy neighbor",
+            "fair scheduling",
+            "metering",
+            "entitlements",
+            "feature tiers",
+            "custom domains",
+            "branding"
+          ]
+        },
+        {
+          "name": "Customization",
+          "entries": [
+            "custom fields",
+            "metadata-driven schema",
+            "EAV",
+            "JSON columns",
+            "workflow customization",
+            "scripting",
+            "webhooks",
+            "plugins",
+            "per-tenant config",
+            "template"
+          ]
+        },
+        {
+          "name": "Security",
+          "entries": [
+            "tenant isolation tests",
+            "per-tenant keys",
+            "BYOK",
+            "SSO per tenant",
+            "audit",
+            "delegated admin",
+            "data residency",
+            "cross-tenant access",
+            "support impersonation"
+          ]
+        },
+        {
+          "name": "Operations",
+          "entries": [
+            "per-tenant observability",
+            "tenant-aware deploy",
+            "cell rollout",
+            "per-tenant backup and restore",
+            "cost attribution",
+            "tenant health",
+            "shard rebalancing"
+          ]
+        },
+        {
+          "name": "Control plane versus data plane",
+          "entries": [
+            "provisioning API",
+            "reconciliation",
+            "declarative state",
+            "static stability",
+            "management isolation",
+            "admin console",
+            "fleet management"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Legacy and modernization",
+      "tier": 1,
+      "question": "How do I work with what already exists?",
+      "level": "senior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "tpm"
+      ],
+      "topics": [
+        {
+          "name": "Understanding",
+          "entries": [
+            "code archaeology",
+            "dependency graph",
+            "data archaeology",
+            "dynamic tracing",
+            "interviewing",
+            "characterization tests",
+            "documentation recovery",
+            "hot spot analysis",
+            "reverse engineering"
+          ]
+        },
+        {
+          "name": "Strategies",
+          "entries": [
+            "retire",
+            "retain",
+            "rehost",
+            "replatform",
+            "refactor",
+            "rearchitect",
+            "rebuild",
+            "replace",
+            "relocate",
+            "encapsulate",
+            "strangler"
+          ]
+        },
+        {
+          "name": "Techniques",
+          "entries": [
+            "seams",
+            "anti-corruption layer",
+            "event interception",
+            "asset capture",
+            "change data capture",
+            "screen scraping",
+            "facade",
+            "parallel run",
+            "dark launch",
+            "shadow traffic",
+            "transitional architecture"
+          ]
+        },
+        {
+          "name": "Risk",
+          "entries": [
+            "hidden business rules",
+            "undocumented consumers",
+            "data quality",
+            "big bang",
+            "skills loss",
+            "vendor end of life",
+            "regulatory continuity",
+            "parity trap"
+          ]
+        },
+        {
+          "name": "Decommissioning",
+          "entries": [
+            "usage detection",
+            "scream test",
+            "archival",
+            "consumer migration",
+            "data retention",
+            "contract end",
+            "asset disposal",
+            "redirect"
+          ]
+        },
+        {
+          "name": "Mainframe and midrange",
+          "entries": [
+            "COBOL analysis",
+            "CICS gateway",
+            "VSAM",
+            "EBCDIC",
+            "batch windows",
+            "MQ bridge",
+            "CDC from mainframe",
+            "MIPS cost reduction"
+          ]
+        }
+      ]
+    }
+  ]
+}

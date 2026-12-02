@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>System Design Atlas</title>
+<style>
+/* Layer colors follow the international geologic time chart, youngest (top) to oldest (bottom). */
+:root{
+  color-scheme:light;
+  --edge:#86989f; --ground:#eef3f4; --sheet:#fff; --ink:#15303a; --soft:#4b646d; --line:#c5d3d7; --accent:#0b6478; --hit:#ffe15a; --hit-ink:#15303a; --track:#d3dee1;
+  --display:Optima,Candara,"Noto Sans",sans-serif; --text:"Avenir Next","Segoe UI",Roboto,system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  color-scheme:dark;
+  --edge:#6f8890; --ground:#13262e; --sheet:#1a313a; --ink:#e4eef0; --soft:#a3b8be; --line:#35505a; --accent:#7fd0e0; --hit:#ffe15a; --hit-ink:#15303a; --track:#35505a;
+}}
+*{box-sizing:border-box}
+html{scroll-padding-top:8.5rem}
+body{margin:0;background:var(--ground);color:var(--ink);font:1rem/1.5 var(--text);display:grid;grid-template-columns:21.5rem minmax(0,1fr)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button,input{font:inherit;color:inherit}
+[hidden]{display:none!important}
+
+/* The core sample */
+#core{position:sticky;top:0;height:100dvh;overflow-y:auto;display:flex;flex-direction:column;color:#15303a;scrollbar-width:thin}
+.layer{display:grid;grid-template-columns:1.9rem 1fr;background:var(--c);flex:1 0 auto;border-bottom:2px solid var(--ground)}
+.layer>b{writing-mode:vertical-rl;rotate:180deg;display:grid;place-items:center;font:600 .75rem/1 var(--text);border-left:1px solid #15303a40}
+.bands{display:flex;flex-direction:column}
+.band{position:relative;flex:1 0 1.3rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:0 .7rem;color:inherit;text-decoration:none;font-size:.8rem;line-height:1.15;border-bottom:1px solid #15303a33}
+.band:last-child{border-bottom:0}
+.band:hover,.band.here{background:#ffffff80}
+.band.here{font-weight:600}
+.band:focus-visible{outline-color:#15303a;outline-offset:-3px}
+.band.none{opacity:.45}
+.band span:first-child{margin-right:auto}
+.band .ring{--on:#15303a;--off:#15303a38;--size:.85rem}
+.band i{min-width:1.8rem;text-align:right;font-style:normal;font-variant-numeric:tabular-nums}
+
+main{min-width:0;padding:0 clamp(1rem,4vw,4rem) 6rem}
+header{padding:clamp(2rem,6vw,4.5rem) 0 1.5rem;max-width:44rem}
+h1{font:400 clamp(2.4rem,5.5vw,4.25rem)/1.02 var(--display);margin:0 0 1.2rem;letter-spacing:-.015em;text-wrap:balance}
+header p{margin:0 0 .7rem;color:var(--soft);max-width:38rem}
+#tools{position:sticky;top:0;z-index:2;background:var(--ground);padding:.8rem 0;border-bottom:1px solid var(--line);display:grid;gap:.6rem}
+#all{display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;font-size:.93rem;font-variant-numeric:tabular-nums}
+#all b{font-weight:600}
+#bar{grid-column:1/-1;height:.7rem;border-radius:.35rem;background:var(--track);overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:0 .25rem .25rem 0}
+#filters{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center;padding-top:.8rem}
+#q{width:100%;padding:.55rem .8rem;border:1.5px solid var(--soft);background:var(--sheet);border-radius:4px}
+#filters label{display:inline-flex;gap:.35rem;align-items:center;font-size:.88rem;cursor:pointer}
+#filters button{border:0;background:none;color:var(--accent);text-decoration:underline;text-underline-offset:3px;padding:.3rem 0;font-size:.88rem;cursor:pointer}
+#status{flex-basis:100%;font-size:.88rem;color:var(--soft)}
+input[type=checkbox]{accent-color:var(--accent);width:1rem;height:1rem;margin:0;flex:none}
+
+.group{padding-top:3.2rem}
+.group h2{font:400 clamp(1.6rem,3vw,2.2rem)/1.15 var(--display);margin:0;padding-left:.9rem;border-left:.7rem solid var(--c)}
+.group>p{margin:.35rem 0 1.1rem 1.6rem;color:var(--soft);max-width:42rem}
+details{background:var(--sheet);border-top:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 4rem}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:1rem minmax(0,1fr) auto;gap:.1rem .8rem;padding:.75rem 1rem;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:.5rem;height:.5rem;border:solid var(--soft);border-width:0 2px 2px 0;rotate:-45deg;margin-top:.5rem}
+details[open]>summary::before{rotate:45deg}
+summary:hover h3{color:var(--accent)}
+h3{font:600 1.05rem/1.4 var(--text);margin:0}
+summary p{grid-column:2/-1;margin:0;color:var(--soft);font-size:.93rem}
+summary small{font-size:.82rem;color:var(--soft);text-align:right;font-variant-numeric:tabular-nums}
+.topic{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:.2rem 1.5rem;padding:.6rem 1rem .6rem 2.8rem;border-top:1px solid var(--line)}
+.topic .head{display:flex;gap:.6rem;align-items:flex-start;justify-content:space-between}
+.topic label{display:flex;gap:.6rem;align-items:flex-start;font-weight:600;font-size:.93rem;cursor:pointer}
+.topic label input{margin-top:.25rem}
+.topic ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.35rem}
+.topic li{display:flex;max-width:100%}
+.chip{border:1px solid var(--edge);background:none;border-radius:1rem;padding:.1rem .7rem;font-size:.88rem;line-height:1.45;text-align:left;cursor:pointer}
+.chip:hover{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.chip[aria-pressed=true]{background:var(--c);border-color:#15303a;color:#15303a}
+::highlight(hit){background:var(--hit);color:var(--hit-ink);text-decoration:underline}
+
+/* Progress rings */
+.ring{--on:var(--accent);--off:var(--track);--size:1.15rem;position:relative;flex:none;display:inline-block;width:var(--size);height:var(--size);border-radius:50%;vertical-align:-.18em;cursor:help}
+.ring::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--on) calc(var(--p,0)*1%),var(--off) 0);mask:radial-gradient(closest-side,#0000 54%,#000 58%);forced-color-adjust:none}
+h2 .ring{--size:1.5rem;margin-left:.6rem}
+h3 .ring{margin-left:.5rem}
+.level{font:400 .88rem/1 var(--text);color:var(--soft);margin-left:.5rem;letter-spacing:0}
+#tip{position:fixed;z-index:5;left:0;top:0;max-width:17rem;padding:.6rem .8rem;border-radius:4px;background:var(--ink);color:var(--ground);font-size:.85rem;line-height:1.4;pointer-events:none;font-variant-numeric:tabular-nums}
+#tip b{display:block}
+
+/* Depth profile: one drill hole per section, hanging from the surface */
+#depth{padding-bottom:2rem}
+#depth h2{font:400 clamp(1.6rem,3vw,2.2rem)/1.15 var(--display);margin:0 0 .3rem}
+#depth>p{margin:0 0 1rem;color:var(--soft);max-width:42rem}
+#profile{position:relative;display:flex;gap:2px;margin-right:4rem}
+.drill{display:grid;grid-template-rows:5.4rem 15rem;gap:2px}
+.drill>b{background:var(--c);color:#15303a;writing-mode:vertical-rl;rotate:180deg;display:grid;place-items:center;font:600 .78rem/1 var(--text)}
+.holes{display:flex;gap:2px}
+.hole{flex:1;position:relative;background:var(--sheet)}
+.hole:hover,.hole:focus-visible{background:var(--track)}
+.hole::before{content:"";position:absolute;inset:0 15% auto;height:calc(var(--p,0)*1%);background:var(--accent);border-radius:0 0 4px 4px}
+.mark{position:absolute;left:0;right:0;border-top:1px dashed var(--soft);pointer-events:none;top:calc(5.4rem + 2px + 15rem*var(--at))}
+.zone{position:absolute;left:calc(100% + .5rem);font-size:.82rem;color:var(--soft);top:calc(5.4rem + 15rem*var(--at));translate:0 -50%}
+#lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem 2rem;padding-top:1.5rem}
+#lists h3{margin-bottom:.4rem}
+#lists ol{margin:0;padding:0;list-style:none;font-size:.93rem}
+#lists li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.6rem;align-items:center;padding:.2rem 0;font-variant-numeric:tabular-nums}
+#lists a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--edge)}
+#lists a:hover{color:var(--accent)}
+#lists p{margin:0;color:var(--soft);font-size:.93rem}
+#empty{padding:4rem 0;max-width:34rem}
+#empty button{border:0;background:none;color:var(--accent);text-decoration:underline;padding:0;cursor:pointer}
+#scope{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;margin-top:1.2rem}
+#scope label{display:grid;gap:.25rem;flex:1 1 12rem;max-width:20rem;font-size:.88rem;color:var(--soft)}
+select{font:inherit;font-size:.93rem;color:var(--ink);padding:.45rem .5rem;border:1.5px solid var(--soft);background:var(--sheet);border-radius:4px;min-width:0}
+.hole.none{opacity:.35}
+#fail{padding:2rem 0 4rem;max-width:40rem}
+#fail button{border:0;background:none;color:var(--accent);text-decoration:underline;text-underline-offset:3px;padding:0;cursor:pointer}
+@media (max-width:60rem){
+  body{display:block}
+  #core{position:static;height:auto;max-height:45dvh}
+  .band{flex-basis:2rem}
+  #profile{margin-right:3.2rem}
+  .drill>b{font-size:.7rem}
+  summary{grid-template-columns:1rem minmax(0,1fr)}
+  summary small{grid-column:2;grid-row:3;text-align:left}
+  .topic{grid-template-columns:1fr;padding-left:1rem}
+}
+@media print{#core,#tools,#filters,#scope{display:none}body{display:block}}
+</style>
+</head>
+<body>
+<nav id="core" aria-label="Sections, surface to bedrock"></nav>
+<div id="tip" role="tooltip" hidden></div>
+<main>
+  <header>
+    <h1>Everything beneath a software system</h1>
+    <p id="intro"></p>
+    <p>Start at the surface, with how to think and what can be built, and dig toward hardware and mathematics. The deepest section lists what no system can do, and how to answer when asked for it anyway.</p>
+    <p>Mark each entry you could explain and apply, or tick a topic to mark all of it. Hover or focus any ring for its numbers. Marks stay in this browser, so save a progress file now and then.</p>
+    <p id="scopeHelp">Choose a role, seniority and field to see only what that person needs, and every count, ring and list covers only that. A seniority includes everything expected below it.</p>
+    <div id="scope" role="group" aria-label="Who this is for">
+      <label>Role<select id="role"><option value="">Every role</option></select></label>
+      <label>Seniority<select id="level"><option value="">Any seniority</option></select></label>
+      <label>Field<select id="field"><option value="">Any field</option></select></label>
+    </div>
+  </header>
+  <section id="depth" aria-labelledby="depth-h">
+    <h2 id="depth-h">Where you are deep, and where you are shallow</h2>
+    <p id="summary"></p>
+    <div id="profile"></div>
+    <div id="lists"></div>
+  </section>
+  <div id="tools" role="search">
+    <div id="all" tabindex="0"><b id="allText"></b><span id="allPct"></span><div id="bar" role="progressbar" aria-label="Everything" aria-valuemin="0" aria-valuemax="100"><i></i></div></div>
+    <input id="q" type="search" placeholder="Search every topic, e.g. quorum or stampede" aria-label="Search every topic" autocomplete="off">
+  </div>
+  <div id="filters">
+    <span id="tiers" role="group" aria-label="When you need it" style="display:flex;flex-wrap:wrap;gap:.3rem .9rem"></span>
+    <label><input type="checkbox" id="todo"> Hide known</label>
+    <button id="open" type="button">Expand all</button><button id="shut" type="button">Collapse all</button>
+    <button id="export" type="button">Save progress file</button><button id="import" type="button">Load progress file</button>
+    <input id="file" type="file" accept=".json,application/json" hidden>
+    <span id="status" role="status"></span>
+  </div>
+  <div id="list"></div>
+  <div id="empty" hidden>Nothing matches. Try a shorter word, or turn the filters back on. <button type="button" id="reset">Clear search and filters</button></div>
+  <div id="fail" hidden></div>
+  <noscript>This page needs JavaScript to draw the list. The full outline is in the data folder beside it.</noscript>
+</main>
+
+<script type="module">
+const COLORS = ['#f9f0a0','#ffd84d','#fdb06f','#a5d67e','#6cc7d8','#c9a3d1','#f5917e','#84bcb0','#dbab66','#b9e2bb','#eb93a9'];
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+const fmt = n => n.toLocaleString('en');
+const KEY = 'system-design-atlas';
+
+// The atlas lives in data/: atlas.json (layers and their sections, in order), filters.json (roles, levels, fields),
+// and one file per section. A mistake in the data stops the page with its location rather than silently dropping entries.
+let TIERS, filters, layers;
+try {
+  const get = p => fetch('data/' + p, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(`data/${p} answered ${r.status}`); return r.json(); });
+  const atlas = await get('atlas.json');
+  filters = await get('filters.json');
+  TIERS = ['', ...atlas.tiers];
+  layers = await Promise.all(atlas.layers.map(async l => ({ name: l.name, groups: await Promise.all(l.sections.map(id => get(`sections/${id}.json`))) })));
+  check();
+} catch (e) { fail(e); throw e; }
+
+function check() {
+  const ids = k => new Set(filters[k].map(x => x.id)), roles = ids('roles'), levels = ids('levels'), fields = ids('fields');
+  const bad = (at, what) => { throw Error(`${at}: ${what}`); };
+  for (const g of layers.flatMap(l => l.groups)) for (const d of g.domains) {
+    const at = `${g.name} / ${d.name}`;
+    if (!TIERS[d.tier]) bad(at, `tier must be 1 to ${TIERS.length - 1}`);
+    if (!d.roles || !d.level) bad(at, 'needs roles and level');
+    for (const t of [d, ...d.topics]) {
+      const where = t === d ? at : `${at} / ${t.name}`;
+      if (t !== d && !t.entries?.length) bad(where, 'has no entries');
+      for (const r of t.roles ?? []) if (!roles.has(r)) bad(where, `unknown role "${r}"`);
+      for (const f of t.fields ?? []) if (!fields.has(f)) bad(where, `unknown field "${f}"`);
+      if (t.level !== undefined && !levels.has(t.level)) bad(where, `unknown level "${t.level}"`);
+    }
+  }
+}
+
+function fail(e) {
+  for (const id of ['depth', 'tools', 'filters', 'scope', 'scopeHelp']) $(id).hidden = true;
+  const blocked = e instanceof TypeError, local = location.protocol === 'file:';
+  $('fail').hidden = false;
+  $('fail').append(el('p', { textContent: blocked && local
+    ? 'This page reads its lists from the data folder beside it, and browsers only allow that through a local server. Double-click open-atlas.command in the same folder, or run "python3 -m http.server 8741" there and open http://localhost:8741.'
+    : blocked ? 'The data folder could not be reached. Check that it sits next to this page, then reload.'
+    : `The atlas data has a mistake, so nothing was drawn. ${e.message}` }));
+  let raw = null;
+  try { raw = localStorage.getItem(KEY); } catch {}
+  if (!raw || !local) return;
+  const keep = el('button', { type: 'button', textContent: 'Save progress file' });
+  keep.onclick = () => { const a = el('a', { href: URL.createObjectURL(new Blob([raw], { type: 'application/json' })), download: 'system-design-progress.json' }); a.click(); };
+  $('fail').append(el('p', {}, 'Your marks from this browser are safe. To carry them over, ', keep, ' here and use Load progress file in the served page.'));
+}
+
+// Progress is stored as { "section/domain/topic": ["entry", ...] }. The first version stored a list of ticked topics.
+let saved = {}, notice = '';
+function merge(data) {
+  const old = Array.isArray(data);
+  if (!data || typeof data !== 'object') throw Error('not a progress file');
+  topics.forEach(t => {
+    const list = old ? (data.includes(t.key) ? t.items : []) : Object.hasOwn(data, t.key) ? data[t.key] : [];
+    if (Array.isArray(list)) t.items.forEach(x => list.includes(x) && t.known.add(x));
+  });
+}
+function load() {
+  let raw = null;
+  try { raw = localStorage.getItem(KEY); } catch {}
+  topics.forEach(t => t.known.clear());
+  if (!raw) return;
+  try { const data = JSON.parse(raw); merge(data); saved = Array.isArray(data) ? {} : data; }
+  catch { // keep the unreadable copy instead of overwriting it
+    try { localStorage.setItem(KEY + '-unreadable', raw); } catch {}
+    notice = 'Saved progress could not be read. A copy was kept in this browser as ' + KEY + '-unreadable.';
+  }
+}
+function snapshot() {
+  topics.forEach(t => { if (t.known.size) saved[t.key] = [...t.known]; else delete saved[t.key]; });
+  return JSON.stringify(saved);
+}
+function save() {
+  try { localStorage.setItem(KEY, snapshot()); notice = ''; }
+  catch { notice = 'This browser is not keeping your marks. Use Save progress file before you close the page.'; }
+}
+
+// Depth is the share of entries known. One scale for topics, domains and sections.
+const FAIR = 25, DEEP = 60;
+const share = (k, n) => 100 * k / n;
+const pct = (k, n) => k === 0 ? '0%' : k === n ? '100%' : share(k, n) < 1 ? 'under 1%' : Math.floor(share(k, n)) + '%';
+const level = (k, n) => k === 0 ? 'Not started' : k === n ? 'Complete' : share(k, n) < FAIR ? 'Shallow' : share(k, n) < DEEP ? 'Fair' : 'Deep';
+const tipFor = new WeakMap();
+const tipped = (node, stat) => { tipFor.set(node, stat); node.dataset.tip = ''; return node; };
+const ring = stat => tipped(el('span', { className: 'ring', role: 'img', tabIndex: 0 }), stat);
+const draw = (node, k, n) => node.style.setProperty('--p', k ? Math.max(4, share(k, n)) : 0); // keep a sliver visible
+const sum = (list, f) => list.reduce((n, x) => n + f(x), 0);
+const basic = u => `${fmt(u.k)} of ${fmt(u.size)} entries known, ${pct(u.k, u.size)}`;
+const touched = list => `${list.filter(x => x.k).length} of ${list.length}`;
+const stats = {
+  topic: t => [t.name, basic(t), level(t.k, t.size)],
+  domain: d => [d.name, basic(d), `${level(d.k, d.size)}. ${touched(d.live)} topics started, ${d.live.filter(t => t.k === t.size).length} complete`],
+  group: g => g.size ? [g.name, basic(g), `${level(g.k, g.size)}. ${touched(g.liveDomains)} domains and ${touched(g.live)} topics started`] : [g.name, 'Nothing here for this role, seniority and field'],
+};
+
+const groups = [], domains = [], topics = [];
+const slug = s => s.toLowerCase().replace(/[^a-z]+/g, '-');
+layers.forEach((layer, li) => {
+  const bands = el('div', { className: 'bands' }), strip = el('div', { className: 'layer' }, el('b', { textContent: layer.name }), bands);
+  const holes = el('div', { className: 'holes' }), drill = el('div', { className: 'drill' }, el('b', { textContent: layer.name }), holes);
+  for (const n of [strip, drill]) n.style.setProperty('--c', COLORS[li % COLORS.length]);
+  drill.style.flex = `${layer.groups.length} 1 0`;
+  $('core').append(strip); $('profile').append(drill);
+  layer.groups.forEach(g => {
+    const id = slug(g.name);
+    g.own = []; g.count = el('i'); g.dot = el('span', { className: 'ring', ariaHidden: 'true' });
+    g.band = tipped(el('a', { className: 'band', href: '#' + id }, el('span', { textContent: g.name }), g.dot, g.count), () => stats.group(g));
+    g.hole = tipped(el('a', { className: 'hole', href: '#' + id }), () => stats.group(g));
+    g.ring = ring(() => stats.group(g)); g.word = el('span', { className: 'level' });
+    g.node = el('section', { className: 'group', id }, el('h2', {}, g.name, g.ring, g.word), el('p', { textContent: g.about }));
+    g.node.style.setProperty('--c', COLORS[li % COLORS.length]);
+    g.domains.forEach(d => {
+      d.ask = d.question; d.own = []; d.group = g; d.badge = el('small'); d.ring = ring(() => stats.domain(d)); d.word = el('span', { className: 'level' });
+      d.node = el('details', { id: id + '--' + slug(d.name) }, el('summary', {}, el('h3', {}, d.name, d.ring, d.word), d.badge, el('p', { textContent: d.ask })));
+      d.badge.textContent = `${TIERS[d.tier]}, ${d.topics.length} topics`;
+      d.topics.forEach(t => {
+        t.items = t.entries; t.roles ??= d.roles; t.level ??= d.level; t.fields ??= d.fields ?? null;
+        t.key = [g.name, d.name, t.name].join('/');
+        t.text = [g.name, d.name, d.ask, t.name, t.items.join('; ')].join('\n').toLowerCase();
+        t.domain = d; t.known = new Set(); t.size = t.items.length;
+        t.box = el('input', { type: 'checkbox' }); t.ring = ring(() => stats.topic(t));
+        t.box.addEventListener('change', () => { t.items.forEach(x => t.box.checked ? t.known.add(x) : t.known.delete(x)); save(); changed(t); });
+        t.chips = t.items.map(x => Object.assign(el('button', { type: 'button', className: 'chip', textContent: x }), { atlasTopic: t }));
+        t.node = el('div', { className: 'topic' },
+          el('div', { className: 'head' }, el('label', {}, t.box, el('span', { textContent: t.name })), t.ring),
+          el('ul', {}, ...t.chips.map(c => el('li', {}, c))));
+        d.node.append(t.node); d.own.push(t); g.own.push(t); topics.push(t);
+      });
+      d.size = sum(d.own, t => t.size);
+      g.node.append(d.node); domains.push(d);
+    });
+    g.size = sum(g.own, t => t.size);
+    g.band.style.flexGrow = g.size;
+    bands.append(g.band); holes.append(g.hole); $('list').append(g.node); groups.push(g);
+  });
+  strip.style.flexGrow = sum(layer.groups, g => g.size);
+});
+for (const [at, text] of [[FAIR / 200, 'Shallow'], [(FAIR + DEEP) / 200, 'Fair'], [(DEEP + 100) / 200, 'Deep']]) {
+  const z = el('span', { className: 'zone', textContent: text }); z.style.setProperty('--at', at); $('profile').append(z);
+}
+for (const at of [FAIR, DEEP]) { const m = el('i', { className: 'mark' }); m.style.setProperty('--at', at / 100); $('profile').append(m); }
+let total = sum(groups, g => g.size);
+$('intro').textContent = `${fmt(total)} entries in ${fmt(topics.length)} topics, ${domains.length} domains and ${groups.length} sections, ordered from what people see down to what physics allows.`;
+
+const tierBoxes = TIERS.slice(1).map((name, i) => {
+  const box = el('input', { type: 'checkbox', checked: true, value: i + 1 });
+  box.addEventListener('change', filter);
+  $('tiers').append(el('label', {}, box, name));
+  return box;
+});
+
+// Scope: one role, a seniority with everything below it, and a field. Every count follows it.
+const pick = ['role', 'level', 'field'], lists = { role: filters.roles, level: filters.levels, field: filters.fields };
+const rank = Object.fromEntries(filters.levels.map((l, i) => [l.id, i]));
+pick.forEach(k => lists[k].forEach(x => $(k).append(el('option', { value: x.id, textContent: x.name }))));
+try { const was = JSON.parse(localStorage.getItem(KEY + '-scope')) || {}; pick.forEach(k => { if (lists[k].some(x => x.id === was[k])) $(k).value = was[k]; }); } catch {}
+let liveGroups, liveDomains, liveTopics, scopeName = '';
+function scope() {
+  const [r, l, f] = pick.map(k => $(k).value), name = k => lists[k].find(x => x.id === $(k).value)?.name;
+  topics.forEach(t => t.in = (!r || t.roles.includes(r)) && (!l || rank[t.level] <= rank[l]) && (!f || !t.fields || t.fields.includes(f)));
+  domains.forEach(d => { d.live = d.own.filter(t => t.in); d.size = sum(d.live, t => t.size); });
+  groups.forEach(g => { g.live = g.own.filter(t => t.in); g.liveDomains = g.domains.filter(d => d.size); g.size = sum(g.live, t => t.size); });
+  liveTopics = topics.filter(t => t.in); liveDomains = domains.filter(d => d.size); liveGroups = groups.filter(g => g.size);
+  total = sum(groups, g => g.size);
+  scopeName = r || l || f ? [name('role') ?? 'any role', l && 'up to ' + name('level'), f && 'in ' + name('field')].filter(Boolean).join(', ') : '';
+  try { localStorage.setItem(KEY + '-scope', JSON.stringify(Object.fromEntries(pick.map(k => [k, $(k).value])))); } catch {}
+}
+pick.forEach(k => $(k).addEventListener('change', () => { scope(); paint(); filter(); }));
+
+function paintTopic(t) {
+  t.k = t.known.size;
+  t.chips.forEach((c, i) => c.setAttribute('aria-pressed', t.known.has(t.items[i])));
+  t.box.checked = t.k === t.size; t.box.indeterminate = t.k > 0 && t.k < t.size;
+  draw(t.ring, t.k, t.size); t.ring.ariaLabel = stats.topic(t).join('. ');
+}
+function paintDomain(d) {
+  d.k = sum(d.live, t => t.k);
+  draw(d.ring, d.k, d.size); d.ring.ariaLabel = stats.domain(d).join('. '); d.word.textContent = d.k ? level(d.k, d.size) : '';
+}
+function paintGroup(g) {
+  g.k = sum(g.live, t => t.k);
+  draw(g.ring, g.k, g.size); draw(g.dot, g.k, g.size); g.hole.classList.toggle('none', !g.size);
+  g.hole.style.setProperty('--p', g.k ? Math.max(1.5, share(g.k, g.size)) : 0);
+  g.ring.ariaLabel = g.hole.ariaLabel = stats.group(g).join('. '); g.word.textContent = g.k ? level(g.k, g.size) : '';
+}
+const allStat = () => {
+  const n = l => liveDomains.filter(d => level(d.k, d.size) === l).length;
+  return [scopeName ? 'For ' + scopeName : 'Everything', `${touched(liveGroups)} sections, ${touched(liveDomains)} domains, ${touched(liveTopics)} topics started`,
+    `Domains: ${n('Complete')} complete, ${n('Deep')} deep, ${n('Fair')} fair, ${n('Shallow')} shallow, ${n('Not started')} not started`];
+};
+tipped($('all'), allStat);
+function paintAll() {
+  const k = sum(groups, g => g.k);
+  const known = `${fmt(k)} of ${fmt(total)} entries known`;
+  $('allText').textContent = known + (scopeName ? ' for ' + scopeName : '');
+  $('allPct').textContent = pct(k, total);
+  $('bar').firstChild.style.width = (total ? share(k, total) : 0) + '%';
+  $('bar').style.boxShadow = k ? 'inset 3px 0 var(--accent)' : '';
+  $('bar').setAttribute('aria-valuenow', total ? Math.floor(share(k, total)) : 0); $('bar').setAttribute('aria-valuetext', known);
+  $('summary').textContent = k
+    ? 'Each column is a section. The further it drills down, the more of that section you know. Select a column to go there.'
+    : 'Each column is a section. Mark entries you know and the columns drill down, so deep areas hang low and shallow ones stay near the top.';
+  // Every domain sits in one list at most: above the Deep line, below it, or untouched.
+  const by = f => liveDomains.filter(f).sort((a, b) => b.k / b.size - a.k / a.size);
+  const row = d => {
+    const r = ring(() => stats.domain(d)); draw(r, d.k, d.size); r.ariaLabel = stats.domain(d).join('. ');
+    return el('li', {}, r, el('a', { href: '#' + d.node.id, textContent: d.name, title: d.group.name }), el('span', { textContent: pct(d.k, d.size) }));
+  };
+  const list = (title, ds, none) => el('div', {}, el('h3', { textContent: `${title} (${ds.length})` }),
+    ds.length ? el('ol', {}, ...ds.slice(0, 6).map(row)) : el('p', { textContent: none }));
+  const started = by(d => d.k);
+  $('lists').replaceChildren(
+    list('Deepest domains', started.filter(d => share(d.k, d.size) >= DEEP), `Know ${DEEP}% of a domain and it appears here.`),
+    list('Shallowest domains you started', started.filter(d => share(d.k, d.size) < DEEP).reverse(), 'Nothing here. Every domain you started is deep, or you have not started one.'),
+    list('Not started, everyday ones first', liveDomains.filter(d => !d.k).sort((a, b) => a.tier - b.tier), 'You have started every domain.'));
+}
+function changed(t) { paintTopic(t); paintDomain(t.domain); paintGroup(t.domain.group); paintAll(); status(); refreshTip(); }
+function paint() { topics.forEach(paintTopic); domains.forEach(paintDomain); groups.forEach(paintGroup); paintAll(); status(); }
+let shown = topics.length;
+function status() { $('status').textContent = `Showing ${fmt(shown)} of ${fmt(liveTopics.length)} topics. ${notice}`; }
+
+$('list').addEventListener('click', e => {
+  if (e.target.closest('.ring')) return e.preventDefault(); // tapping a ring shows its numbers without folding the domain
+  const c = e.target.closest('.chip');
+  if (!c) return;
+  const t = c.atlasTopic, x = c.textContent;
+  t.known.has(x) ? t.known.delete(x) : t.known.add(x);
+  save(); changed(t);
+});
+
+let tipOn = null;
+function refreshTip() {
+  const stat = tipOn?.isConnected && tipFor.get(tipOn);
+  $('tip').hidden = !stat;
+  if (!stat) return;
+  const [head, ...rest] = stat(), box = $('tip');
+  box.replaceChildren(el('b', { textContent: head }), ...rest.map(r => el('div', { textContent: r })));
+  const r = tipOn.getBoundingClientRect(), w = box.offsetWidth, h = box.offsetHeight;
+  box.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + Math.min(r.width, 40) / 2 - w / 2)) + 'px';
+  const below = r.height > 100 ? r.top + 8 : r.bottom + 8; // tall columns: stay near the surface line
+  box.style.top = Math.max(8, below + h < innerHeight ? below : r.top - h - 8) + 'px';
+}
+const showTip = e => { tipOn = e.target.closest?.('[data-tip]') || null; refreshTip(); };
+addEventListener('pointerover', showTip); addEventListener('focusin', showTip);
+addEventListener('focusout', () => { tipOn = null; refreshTip(); });
+addEventListener('scroll', () => { tipOn = null; refreshTip(); }, true);
+addEventListener('keydown', e => { if (e.key === 'Escape') { tipOn = null; refreshTip(); } });
+
+$('export').onclick = () => {
+  const a = el('a', { href: URL.createObjectURL(new Blob([snapshot()], { type: 'application/json' })), download: 'system-design-progress.json' });
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+$('import').onclick = () => $('file').click();
+$('file').onchange = async () => {
+  const f = $('file').files[0];
+  if (!f) return;
+  try { const had = sum(topics, t => t.known.size); merge(JSON.parse(await f.text())); save(); notice ||= `Progress file loaded, ${fmt(sum(topics, t => t.known.size) - had)} marks added.`; }
+  catch { notice = 'That file is not a progress file. Your marks are unchanged.'; }
+  $('file').value = ''; paint();
+};
+addEventListener('storage', e => { if (e.key === KEY) { load(); paint(); } }); // marked in another tab
+
+let hiding = false; // chips are only re-hidden when a filter runs, so a misclick can be undone
+let before = null; // which domains were open before a search began
+function filter() {
+  const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const tiers = new Set(tierBoxes.filter(b => b.checked).map(b => +b.value));
+  if (words.length && !before) before = domains.map(d => d.node.open);
+  const hits = [];
+  domains.forEach(d => {
+    let n = 0;
+    d.own.forEach(t => {
+      const ok = t.in && tiers.has(d.tier) && !($('todo').checked && t.k === t.size) && words.every(w => t.text.includes(w));
+      t.node.hidden = !ok;
+      if (ok) { n++; hits.push(t); }
+      if ($('todo').checked || hiding) t.chips.forEach((c, i) => c.parentNode.hidden = $('todo').checked && t.known.has(t.items[i]));
+    });
+    d.node.hidden = !n;
+    if (words.length) d.node.open = n > 0;
+  });
+  if (!words.length && before) { domains.forEach((d, i) => d.node.open = before[i]); before = null; }
+  groups.forEach(g => {
+    const n = g.own.filter(t => !t.node.hidden).length;
+    g.node.hidden = !n;
+    g.band.classList.toggle('none', !n);
+    g.count.textContent = words.length ? n || '' : fmt(g.size);
+  });
+  hiding = $('todo').checked;
+  shown = hits.length;
+  $('empty').hidden = shown > 0;
+  mark(words, hits);
+  status();
+}
+
+function mark(words, hits) {
+  if (!window.Highlight) return;
+  const ranges = [];
+  const scan = node => {
+    const s = node.data.toLowerCase();
+    // Some letters change length when lowercased, so offsets would be wrong. Skip those.
+    if (s.length !== node.data.length) return;
+    for (const w of words) for (let i = s.indexOf(w); i >= 0; i = s.indexOf(w, i + w.length)) {
+      const r = new Range(); r.setStart(node, i); r.setEnd(node, i + w.length); ranges.push(r);
+    }
+  };
+  if (words.length) {
+    const roots = [...hits.map(t => t.node), ...domains.filter(d => !d.node.hidden).map(d => d.node.firstChild), ...groups.filter(g => !g.node.hidden).map(g => g.node.firstChild)];
+    for (const root of roots) {
+      const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      while (walk.nextNode()) if (!walk.currentNode.parentElement.closest('small')) scan(walk.currentNode);
+      // ponytail: caps at 5000 highlights so one-letter searches stay quick; filtering is unaffected
+      if (ranges.length > 5000) break;
+    }
+  }
+  const h = new Highlight(); ranges.forEach(r => h.add(r));
+  CSS.highlights.set('hit', h);
+}
+
+let timer;
+$('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(filter, 120); });
+$('todo').addEventListener('change', filter);
+$('open').onclick = () => domains.forEach(d => d.node.open = true);
+$('shut').onclick = () => domains.forEach(d => d.node.open = false);
+$('reset').onclick = () => { $('q').value = ''; $('todo').checked = false; tierBoxes.forEach(b => b.checked = true); filter(); };
+addEventListener('keydown', e => { if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.target.matches('input[type=search]')) { e.preventDefault(); $('q').focus(); } });
+
+const seen = new IntersectionObserver(es => es.forEach(e => {
+  const g = groups.find(g => g.node === e.target);
+  g.band.classList.toggle('here', e.isIntersecting);
+  e.isIntersecting ? g.band.setAttribute('aria-current', 'true') : g.band.removeAttribute('aria-current');
+}), { rootMargin: '-25% 0px -74% 0px' });
+groups.forEach(g => seen.observe(g.node));
+
+load(); scope(); paint(); filter();
+function go() {
+  const node = location.hash && document.getElementById(location.hash.slice(1));
+  if (!node) return;
+  if (node.hidden || node.closest('[hidden]')) $('reset').onclick();
+  if (node.tagName === 'DETAILS') node.open = true;
+  node.scrollIntoView();
+}
+addEventListener('hashchange', go);
+addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a && a.hash === location.hash) { e.preventDefault(); go(); } });
+go();
+</script>
+</body>
+</html>

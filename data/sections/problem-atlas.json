@@ -1,0 +1,1160 @@
+{
+  "name": "Problem atlas",
+  "about": "Start from a symptom or a need, and find the family of answers.",
+  "domains": [
+    {
+      "name": "It is slow",
+      "tier": 1,
+      "question": "Where did the time go?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Slow single request",
+          "entries": [
+            "N+1 queries",
+            "missing index",
+            "chatty calls",
+            "serialization cost",
+            "cold cache",
+            "synchronous fan-out",
+            "lock wait",
+            "DNS lookup",
+            "TLS handshake",
+            "GC pause",
+            "cold start",
+            "large payload"
+          ]
+        },
+        {
+          "name": "Slow under load",
+          "entries": [
+            "queueing",
+            "pool exhaustion",
+            "lock contention",
+            "CPU saturation",
+            "disk saturation",
+            "head-of-line blocking",
+            "thread starvation",
+            "noisy neighbor",
+            "connection storm",
+            "context switching"
+          ]
+        },
+        {
+          "name": "Slow tail",
+          "entries": [
+            "hedged requests",
+            "tied requests",
+            "micro-partitioning",
+            "background compaction",
+            "GC",
+            "skewed shard",
+            "slow node",
+            "retry amplification",
+            "priority inversion",
+            "queue scheduling"
+          ]
+        },
+        {
+          "name": "Slow page",
+          "entries": [
+            "render-blocking resources",
+            "bundle size",
+            "image weight",
+            "layout thrash",
+            "hydration cost",
+            "waterfall",
+            "third-party scripts",
+            "font loading",
+            "main thread block",
+            "memory leak"
+          ]
+        },
+        {
+          "name": "Slow query",
+          "entries": [
+            "plan regression",
+            "stale statistics",
+            "parameter sniffing",
+            "implicit cast",
+            "bad join order",
+            "spill to disk",
+            "bloat",
+            "lock wait",
+            "full scan",
+            "large offset",
+            "correlated subquery"
+          ]
+        },
+        {
+          "name": "Slow batch",
+          "entries": [
+            "skew",
+            "shuffle size",
+            "small files",
+            "serial bottleneck",
+            "checkpoint overhead",
+            "bad partitioning",
+            "IO bound",
+            "lack of predicate pushdown",
+            "speculative execution"
+          ]
+        },
+        {
+          "name": "Slow build or deploy",
+          "entries": [
+            "cache misses",
+            "serial tests",
+            "large images",
+            "dependency fetch",
+            "flaky retries",
+            "monorepo graph",
+            "warmup",
+            "approval waits"
+          ]
+        },
+        {
+          "name": "Far away users",
+          "entries": [
+            "edge presence",
+            "regional replicas",
+            "TCP/QUIC tuning",
+            "CDN",
+            "anycast",
+            "prefetch",
+            "optimistic UI",
+            "protocol round trips",
+            "compression"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "It is wrong",
+      "tier": 1,
+      "question": "Where did correctness leak?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Duplicates",
+          "entries": [
+            "at-least-once delivery",
+            "double click",
+            "retry without idempotency key",
+            "consumer rebalancing",
+            "replay",
+            "non-unique constraint",
+            "clock-based dedup window"
+          ]
+        },
+        {
+          "name": "Lost updates",
+          "entries": [
+            "read-modify-write",
+            "last write wins",
+            "stale cache",
+            "missing optimistic lock",
+            "eventual consistency",
+            "failed async",
+            "unacked queue",
+            "dual write"
+          ]
+        },
+        {
+          "name": "Stale reads",
+          "entries": [
+            "replica lag",
+            "cache TTL",
+            "CDN cache",
+            "read-your-writes missing",
+            "materialized view delay",
+            "browser cache",
+            "search index lag"
+          ]
+        },
+        {
+          "name": "Wrong totals",
+          "entries": [
+            "double counting",
+            "late events",
+            "time zone",
+            "rounding",
+            "floating point",
+            "partial failure",
+            "concurrent update",
+            "sampling",
+            "join fan-out",
+            "null handling"
+          ]
+        },
+        {
+          "name": "Wrong order",
+          "entries": [
+            "clock skew",
+            "partition order only",
+            "retries reorder",
+            "parallel consumers",
+            "missing sequence number",
+            "causal violation",
+            "network reordering"
+          ]
+        },
+        {
+          "name": "Corruption",
+          "entries": [
+            "torn write",
+            "bit rot",
+            "missing fsync",
+            "bad migration",
+            "encoding mismatch",
+            "schema drift",
+            "partial deploy",
+            "memory unsafety",
+            "checksum missing",
+            "silent CPU errors"
+          ]
+        },
+        {
+          "name": "Divergence between systems",
+          "entries": [
+            "dual writes",
+            "CDC gap",
+            "failed compensation",
+            "missed event",
+            "manual edits",
+            "reconciliation",
+            "source of truth confusion",
+            "anti-entropy"
+          ]
+        },
+        {
+          "name": "Time bugs",
+          "entries": [
+            "DST",
+            "leap second",
+            "leap year",
+            "time zone change",
+            "local versus UTC",
+            "monotonic versus wall clock",
+            "epoch overflow (2038)",
+            "calendar systems",
+            "truncation"
+          ]
+        },
+        {
+          "name": "Text bugs",
+          "entries": [
+            "Unicode normalization",
+            "grapheme clusters",
+            "collation",
+            "case folding",
+            "bidirectional text",
+            "BOM",
+            "mojibake",
+            "locale formats",
+            "emoji",
+            "surrogate pairs",
+            "homoglyphs"
+          ]
+        },
+        {
+          "name": "Number bugs",
+          "entries": [
+            "overflow",
+            "float money",
+            "precision in JSON",
+            "signedness",
+            "division by zero",
+            "NaN",
+            "unit confusion",
+            "endianness",
+            "rounding mode"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "It is down",
+      "tier": 1,
+      "question": "How do I restore it and stop it happening again?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Overload",
+          "entries": [
+            "load shedding",
+            "admission control",
+            "backpressure",
+            "autoscaling",
+            "queue limits",
+            "graceful degradation",
+            "circuit breaker",
+            "rate limit",
+            "brownout",
+            "priority classes"
+          ]
+        },
+        {
+          "name": "Cascading failure",
+          "entries": [
+            "retry storm",
+            "timeout misalignment",
+            "shared dependency",
+            "thundering herd",
+            "pool exhaustion",
+            "crash loop",
+            "health-check flapping",
+            "synchronized clients"
+          ]
+        },
+        {
+          "name": "Metastable failure",
+          "entries": [
+            "sustaining loop",
+            "cold cache",
+            "retry amplification",
+            "capacity hysteresis",
+            "load drop recovery",
+            "controlled restart",
+            "breaking the loop"
+          ]
+        },
+        {
+          "name": "Bad change",
+          "entries": [
+            "rollback",
+            "feature kill switch",
+            "config validation",
+            "canary",
+            "staged rollout",
+            "schema compatibility",
+            "flag blast radius",
+            "expired certificate",
+            "dependency update"
+          ]
+        },
+        {
+          "name": "Dependency failure",
+          "entries": [
+            "fallback",
+            "bulkhead",
+            "cached response",
+            "static stability",
+            "vendor outage",
+            "DNS outage",
+            "identity outage",
+            "hidden hard dependency",
+            "circular dependency"
+          ]
+        },
+        {
+          "name": "Resource exhaustion",
+          "entries": [
+            "disk full",
+            "file descriptors",
+            "ephemeral ports",
+            "memory leak",
+            "thread leak",
+            "inode exhaustion",
+            "connection limit",
+            "quota",
+            "IP exhaustion",
+            "sequence overflow"
+          ]
+        },
+        {
+          "name": "Infrastructure loss",
+          "entries": [
+            "node",
+            "rack",
+            "zone",
+            "region",
+            "network partition",
+            "split brain",
+            "power",
+            "cooling",
+            "fiber cut",
+            "control plane failure",
+            "cloud account lockout"
+          ]
+        },
+        {
+          "name": "Data loss",
+          "entries": [
+            "backup restore",
+            "point-in-time recovery",
+            "delayed replica",
+            "soft delete",
+            "versioned objects",
+            "ransomware recovery",
+            "restore drills",
+            "immutable backup"
+          ]
+        },
+        {
+          "name": "Cold start of everything",
+          "entries": [
+            "bootstrapping order",
+            "black start",
+            "circular dependencies",
+            "cache warmup",
+            "rate-limited admission",
+            "secrets access",
+            "DNS and identity first"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "It will not grow",
+      "tier": 2,
+      "question": "What breaks at the next power of ten?",
+      "level": "senior",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Reads outgrow one node",
+          "entries": [
+            "cache",
+            "replicas",
+            "denormalize",
+            "CDN",
+            "materialized views",
+            "precompute",
+            "CQRS",
+            "partitioning"
+          ]
+        },
+        {
+          "name": "Writes outgrow one node",
+          "entries": [
+            "batching",
+            "sharding",
+            "LSM storage",
+            "async ingestion",
+            "queue leveling",
+            "write coalescing",
+            "CRDT counters",
+            "log-structured design",
+            "hot key split"
+          ]
+        },
+        {
+          "name": "Data outgrows one node",
+          "entries": [
+            "partitioning",
+            "tiering",
+            "archival",
+            "compression",
+            "columnar",
+            "retention",
+            "erasure coding",
+            "object storage",
+            "separation of compute and storage"
+          ]
+        },
+        {
+          "name": "Connections outgrow one node",
+          "entries": [
+            "event loop",
+            "connection gateway",
+            "multiplexing",
+            "fan-out tree",
+            "sticky routing",
+            "presence sharding",
+            "kernel tuning"
+          ]
+        },
+        {
+          "name": "Hot spots",
+          "entries": [
+            "celebrity key",
+            "time-ordered key",
+            "salting",
+            "key splitting",
+            "request coalescing",
+            "local cache",
+            "adaptive partitioning",
+            "power of two choices",
+            "consistent hashing with bounded loads"
+          ]
+        },
+        {
+          "name": "Team outgrows codebase",
+          "entries": [
+            "modular monolith",
+            "service boundaries",
+            "ownership",
+            "build graph",
+            "API contracts",
+            "platform team",
+            "trunk-based",
+            "code owners",
+            "inner source"
+          ]
+        },
+        {
+          "name": "Tenants outgrow isolation",
+          "entries": [
+            "silo",
+            "pool",
+            "bridge",
+            "per-tenant quotas",
+            "noisy neighbor control",
+            "tenant sharding",
+            "cell",
+            "per-tenant encryption",
+            "custom schema"
+          ]
+        },
+        {
+          "name": "Geography outgrows region",
+          "entries": [
+            "multi-region active-passive",
+            "active-active",
+            "geo-partitioning",
+            "data residency",
+            "follow the sun",
+            "conflict resolution",
+            "global load balancing"
+          ]
+        },
+        {
+          "name": "Cost outgrows revenue",
+          "entries": [
+            "right sizing",
+            "tiering",
+            "spot",
+            "caching",
+            "egress avoidance",
+            "compression",
+            "sampling",
+            "unit economics",
+            "deletion",
+            "architecture change"
+          ]
+        },
+        {
+          "name": "Features outgrow design",
+          "entries": [
+            "refactoring",
+            "plugin architecture",
+            "anti-corruption layer",
+            "strangler",
+            "event-driven decoupling",
+            "schema evolution",
+            "deprecation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "It must change safely",
+      "tier": 1,
+      "question": "How do I replace the engine while flying?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Schema change",
+          "entries": [
+            "expand and contract",
+            "online DDL",
+            "backfill",
+            "dual read",
+            "shadow table",
+            "default values",
+            "lock avoidance",
+            "rollback plan",
+            "version skew"
+          ]
+        },
+        {
+          "name": "Data migration",
+          "entries": [
+            "snapshot plus CDC",
+            "dual write",
+            "verification",
+            "cutover",
+            "rollback window",
+            "idempotent backfill",
+            "throttling",
+            "checksum",
+            "cohort migration"
+          ]
+        },
+        {
+          "name": "Service extraction",
+          "entries": [
+            "seams",
+            "strangler fig",
+            "branch by abstraction",
+            "anti-corruption layer",
+            "data ownership split",
+            "parallel run",
+            "traffic shadowing"
+          ]
+        },
+        {
+          "name": "Version upgrade",
+          "entries": [
+            "compatibility matrix",
+            "blue/green",
+            "rolling",
+            "canary",
+            "deprecation shims",
+            "contract tests",
+            "LTS policy",
+            "protocol negotiation"
+          ]
+        },
+        {
+          "name": "Cloud or vendor move",
+          "entries": [
+            "portability layer",
+            "data gravity",
+            "parallel run",
+            "DNS cutover",
+            "egress planning",
+            "contract exit",
+            "feature parity",
+            "lift and shift versus re-architect"
+          ]
+        },
+        {
+          "name": "Rewrite decision",
+          "entries": [
+            "rewrite versus refactor",
+            "characterization tests",
+            "feature freeze risk",
+            "parity trap",
+            "incremental replacement",
+            "kill criteria"
+          ]
+        },
+        {
+          "name": "Algorithm change",
+          "entries": [
+            "shadow evaluation",
+            "A/B test",
+            "interleaving",
+            "backtest",
+            "guardrail metrics",
+            "gradual ramp",
+            "reprocessing",
+            "reproducibility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "It must be trusted",
+      "tier": 1,
+      "question": "Who can do what, and how would I know?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Unauthorized access",
+          "entries": [
+            "authentication",
+            "authorization",
+            "session fixation",
+            "IDOR",
+            "privilege escalation",
+            "token theft",
+            "credential stuffing",
+            "insider",
+            "confused deputy"
+          ]
+        },
+        {
+          "name": "Leaked data",
+          "entries": [
+            "encryption",
+            "secrets rotation",
+            "access logging",
+            "minimization",
+            "tokenization",
+            "breach response",
+            "DLP",
+            "exposure via logs",
+            "backups",
+            "caches"
+          ]
+        },
+        {
+          "name": "Abuse",
+          "entries": [
+            "spam",
+            "scraping",
+            "fake accounts",
+            "bots",
+            "fraud rings",
+            "content abuse",
+            "API abuse",
+            "free-tier abuse",
+            "referral abuse",
+            "review manipulation"
+          ]
+        },
+        {
+          "name": "Disputes",
+          "entries": [
+            "audit trail",
+            "non-repudiation",
+            "immutable log",
+            "signed receipts",
+            "evidence retention",
+            "time stamping",
+            "explainability",
+            "chain of custody"
+          ]
+        },
+        {
+          "name": "Safety",
+          "entries": [
+            "hazard analysis",
+            "fail-safe defaults",
+            "redundancy",
+            "human override",
+            "interlocks",
+            "certification",
+            "harm monitoring",
+            "kill switch"
+          ]
+        },
+        {
+          "name": "Compliance asks",
+          "entries": [
+            "data map",
+            "consent",
+            "deletion",
+            "export",
+            "retention",
+            "access reviews",
+            "segregation of duties",
+            "evidence automation",
+            "regulator reporting"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Recurring design puzzles",
+      "tier": 2,
+      "question": "Which small hard problems keep coming back?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "cto"
+      ],
+      "topics": [
+        {
+          "name": "Generate unique IDs",
+          "entries": [
+            "auto increment",
+            "UUIDv4",
+            "UUIDv7",
+            "ULID",
+            "Snowflake",
+            "hi/lo",
+            "ticket server",
+            "natural keys",
+            "opaque IDs",
+            "collision probability"
+          ]
+        },
+        {
+          "name": "Count things",
+          "entries": [
+            "exact counter",
+            "sharded counter",
+            "approximate counter",
+            "HyperLogLog",
+            "windowed count",
+            "dedup count",
+            "write-behind",
+            "count-min sketch"
+          ]
+        },
+        {
+          "name": "Limit things",
+          "entries": [
+            "token bucket",
+            "leaky bucket",
+            "fixed window",
+            "sliding window log",
+            "sliding counter",
+            "concurrency limit",
+            "distributed limiter",
+            "fairness",
+            "quota"
+          ]
+        },
+        {
+          "name": "Schedule things",
+          "entries": [
+            "delay queue",
+            "timing wheel",
+            "cron",
+            "leader",
+            "misfire policy",
+            "calendar rules",
+            "priority",
+            "deadlines",
+            "jitter",
+            "exactly-once trigger"
+          ]
+        },
+        {
+          "name": "Reserve things",
+          "entries": [
+            "pessimistic hold",
+            "optimistic claim",
+            "lease with expiry",
+            "overselling tolerance",
+            "waitlist",
+            "two-step confirmation",
+            "inventory buckets"
+          ]
+        },
+        {
+          "name": "Order things",
+          "entries": [
+            "sequence numbers",
+            "logical clocks",
+            "total order broadcast",
+            "fractional indexing",
+            "lexicographic rank",
+            "linked list order",
+            "per-key order"
+          ]
+        },
+        {
+          "name": "Page through things",
+          "entries": [
+            "offset",
+            "cursor",
+            "keyset",
+            "snapshot token",
+            "infinite scroll",
+            "total count cost",
+            "stable sort",
+            "deep pagination"
+          ]
+        },
+        {
+          "name": "Deduplicate things",
+          "entries": [
+            "idempotency key",
+            "natural key",
+            "content hash",
+            "Bloom filter",
+            "dedup window",
+            "fuzzy match",
+            "entity resolution",
+            "near duplicate"
+          ]
+        },
+        {
+          "name": "Undo things",
+          "entries": [
+            "compensating action",
+            "soft delete",
+            "event log",
+            "version history",
+            "command pattern",
+            "trash",
+            "snapshot",
+            "undo in collaborative context"
+          ]
+        },
+        {
+          "name": "Notify things",
+          "entries": [
+            "fan-out",
+            "preference",
+            "digest",
+            "quiet hours",
+            "dedup",
+            "channel fallback",
+            "rate cap",
+            "delivery tracking",
+            "unsubscribe"
+          ]
+        },
+        {
+          "name": "Upload things",
+          "entries": [
+            "presigned URL",
+            "multipart",
+            "resumable (tus)",
+            "checksum",
+            "virus scan",
+            "size limit",
+            "type sniffing",
+            "progress",
+            "direct to storage"
+          ]
+        },
+        {
+          "name": "Import things",
+          "entries": [
+            "CSV parsing",
+            "validation",
+            "preview",
+            "partial failure",
+            "mapping",
+            "idempotent re-import",
+            "async job",
+            "error report",
+            "encoding"
+          ]
+        },
+        {
+          "name": "Export things",
+          "entries": [
+            "streaming export",
+            "async job",
+            "signed link",
+            "snapshot consistency",
+            "formats",
+            "size limits",
+            "access control",
+            "scheduled"
+          ]
+        },
+        {
+          "name": "Share things",
+          "entries": [
+            "link sharing",
+            "ACL",
+            "role",
+            "expiry",
+            "revocation",
+            "public versus private",
+            "embed",
+            "guest access",
+            "inheritance"
+          ]
+        },
+        {
+          "name": "Personalize things",
+          "entries": [
+            "preferences",
+            "segments",
+            "rules",
+            "recommendation",
+            "locale",
+            "experiments",
+            "cold start",
+            "consent"
+          ]
+        },
+        {
+          "name": "Compare things",
+          "entries": [
+            "diff algorithms",
+            "three-way merge",
+            "semantic diff",
+            "snapshot compare",
+            "Merkle tree",
+            "similarity measure",
+            "visual diff"
+          ]
+        },
+        {
+          "name": "Expire things",
+          "entries": [
+            "TTL",
+            "lazy expiration",
+            "sweeper",
+            "tombstones",
+            "retention policy",
+            "lease",
+            "legal hold",
+            "timing wheel",
+            "partition drop"
+          ]
+        },
+        {
+          "name": "Coordinate things",
+          "entries": [
+            "lock",
+            "lease with fencing token",
+            "leader",
+            "queue",
+            "single-writer",
+            "optimistic concurrency",
+            "consensus",
+            "advisory lock",
+            "partition ownership"
+          ]
+        }
+      ]
+    }
+  ]
+}

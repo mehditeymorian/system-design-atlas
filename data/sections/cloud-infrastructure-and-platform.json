@@ -1,0 +1,723 @@
+{
+  "name": "Cloud, infrastructure and platform",
+  "about": "The ground the software stands on.",
+  "domains": [
+    {
+      "name": "Compute and cloud services",
+      "tier": 1,
+      "question": "Where does the code run?",
+      "level": "junior",
+      "roles": [
+        "backend",
+        "fullstack",
+        "sre",
+        "devops",
+        "cloud",
+        "architect",
+        "solutions"
+      ],
+      "topics": [
+        {
+          "name": "Compute models",
+          "entries": [
+            "bare metal",
+            "VM",
+            "container",
+            "serverless function",
+            "serverless container",
+            "edge",
+            "batch",
+            "spot",
+            "GPU",
+            "microVM",
+            "unikernel",
+            "WASM",
+            "mainframe",
+            "isolates",
+            "confidential VM"
+          ]
+        },
+        {
+          "name": "Cloud models",
+          "entries": [
+            "IaaS",
+            "PaaS",
+            "SaaS",
+            "FaaS",
+            "CaaS",
+            "BaaS",
+            "hybrid",
+            "multi-cloud",
+            "private",
+            "sovereign",
+            "community",
+            "on-prem",
+            "colocation",
+            "edge cloud",
+            "cloud repatriation"
+          ]
+        },
+        {
+          "name": "Providers",
+          "entries": [
+            "AWS",
+            "Azure",
+            "Google Cloud",
+            "Oracle",
+            "Alibaba",
+            "IBM",
+            "Cloudflare",
+            "Hetzner",
+            "DigitalOcean",
+            "Fly",
+            "Vercel",
+            "Netlify",
+            "OpenStack",
+            "Proxmox",
+            "VMware",
+            "Render",
+            "Railway",
+            "neoclouds"
+          ]
+        },
+        {
+          "name": "Core services",
+          "entries": [
+            "compute",
+            "network",
+            "block",
+            "object",
+            "managed database",
+            "queue",
+            "cache",
+            "IAM",
+            "KMS",
+            "secrets",
+            "DNS",
+            "CDN",
+            "LB",
+            "monitoring",
+            "serverless",
+            "data warehouse",
+            "AI services",
+            "registry",
+            "email",
+            "container service"
+          ]
+        },
+        {
+          "name": "Account structure",
+          "entries": [
+            "organizations",
+            "accounts",
+            "projects",
+            "subscriptions",
+            "landing zone",
+            "guardrails",
+            "SCP",
+            "quotas",
+            "regions",
+            "zones",
+            "tagging",
+            "network hub",
+            "budgets",
+            "identity federation",
+            "log archive account"
+          ]
+        },
+        {
+          "name": "Serverless design",
+          "entries": [
+            "cold start",
+            "concurrency",
+            "timeouts",
+            "state",
+            "event sources",
+            "idempotency",
+            "VPC",
+            "packaging",
+            "local testing",
+            "cost curve",
+            "step orchestration",
+            "limits",
+            "provisioned concurrency",
+            "connection pooling",
+            "lock-in",
+            "recursion runaway"
+          ]
+        },
+        {
+          "name": "Choosing",
+          "entries": [
+            "simplicity",
+            "cost curve",
+            "skill",
+            "compliance",
+            "portability",
+            "latency",
+            "control",
+            "ecosystem",
+            "one VPS is enough",
+            "egress",
+            "managed versus self-hosted"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Containers and orchestration",
+      "tier": 2,
+      "question": "How do I pack and run many things?",
+      "level": "mid",
+      "roles": [
+        "backend",
+        "sre",
+        "devops",
+        "cloud"
+      ],
+      "topics": [
+        {
+          "name": "Containers",
+          "entries": [
+            "images",
+            "layers",
+            "OCI",
+            "namespaces",
+            "cgroups",
+            "overlayfs",
+            "runtime (runc, containerd, CRI-O, gVisor, Kata)",
+            "Dockerfile",
+            "multi-stage",
+            "distroless",
+            "rootless",
+            "registry",
+            "signing",
+            "scanning",
+            "init process",
+            "signals",
+            "resource limits",
+            "BuildKit",
+            "Podman",
+            "Compose"
+          ]
+        },
+        {
+          "name": "Kubernetes objects",
+          "entries": [
+            "pod",
+            "deployment",
+            "statefulset",
+            "daemonset",
+            "job",
+            "cronjob",
+            "service",
+            "ingress",
+            "gateway",
+            "configmap",
+            "secret",
+            "PV/PVC",
+            "storage class",
+            "HPA",
+            "PDB",
+            "namespace",
+            "RBAC",
+            "service account",
+            "network policy",
+            "CRD",
+            "quota",
+            "limit range",
+            "priority class"
+          ]
+        },
+        {
+          "name": "Kubernetes internals",
+          "entries": [
+            "API server",
+            "etcd",
+            "scheduler",
+            "controller manager",
+            "kubelet",
+            "kube-proxy",
+            "CRI",
+            "CNI",
+            "CSI",
+            "admission",
+            "informers",
+            "reconciliation",
+            "leader election",
+            "garbage collection",
+            "watch cache",
+            "API priority and fairness",
+            "server-side apply",
+            "scheduler plugins"
+          ]
+        },
+        {
+          "name": "Kubernetes operations",
+          "entries": [
+            "upgrades",
+            "multi-cluster",
+            "capacity",
+            "autoscaling (HPA, VPA, Karpenter)",
+            "requests/limits",
+            "QoS",
+            "affinity",
+            "taints",
+            "topology spread",
+            "probes",
+            "disruption",
+            "security contexts",
+            "cost",
+            "debugging",
+            "backup",
+            "cluster API",
+            "etcd care",
+            "multi-tenancy",
+            "node lifecycle"
+          ]
+        },
+        {
+          "name": "Packaging",
+          "entries": [
+            "Helm",
+            "Kustomize",
+            "operators",
+            "Jsonnet",
+            "CUE",
+            "cdk8s",
+            "OAM",
+            "Crossplane",
+            "OCI artifacts",
+            "Timoni"
+          ]
+        },
+        {
+          "name": "Alternatives",
+          "entries": [
+            "Nomad",
+            "Swarm",
+            "ECS",
+            "Cloud Run",
+            "Mesos",
+            "systemd",
+            "Docker Compose",
+            "Fly machines",
+            "Kamal",
+            "Dokku",
+            "Borg-style",
+            "supervisor"
+          ]
+        },
+        {
+          "name": "Schedulers",
+          "entries": [
+            "bin packing",
+            "gang",
+            "preemption",
+            "fairness",
+            "DRF",
+            "quota",
+            "locality",
+            "spread",
+            "heterogeneity",
+            "GPU",
+            "overcommit",
+            "eviction",
+            "two-level",
+            "shared state",
+            "Slurm",
+            "Kueue",
+            "YARN",
+            "Volcano"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Infrastructure as code and configuration",
+      "tier": 2,
+      "question": "How is infrastructure made repeatable?",
+      "level": "mid",
+      "roles": [
+        "sre",
+        "devops",
+        "cloud"
+      ],
+      "topics": [
+        {
+          "name": "IaC",
+          "entries": [
+            "Terraform",
+            "OpenTofu",
+            "Pulumi",
+            "CloudFormation",
+            "CDK",
+            "Bicep",
+            "Crossplane",
+            "modules",
+            "state",
+            "drift",
+            "plan",
+            "import",
+            "locking",
+            "workspaces",
+            "testing",
+            "policy",
+            "refactoring state",
+            "blast radius by stack"
+          ]
+        },
+        {
+          "name": "Configuration management",
+          "entries": [
+            "Ansible",
+            "Chef",
+            "Puppet",
+            "Salt",
+            "cloud-init",
+            "immutable images",
+            "Packer",
+            "golden AMI",
+            "Nix",
+            "NixOS",
+            "idempotence",
+            "convergence",
+            "inventory"
+          ]
+        },
+        {
+          "name": "GitOps",
+          "entries": [
+            "Argo CD",
+            "Flux",
+            "reconciliation",
+            "drift",
+            "promotion",
+            "secrets",
+            "multi-cluster",
+            "rollback",
+            "app of apps",
+            "image automation",
+            "progressive sync"
+          ]
+        },
+        {
+          "name": "Secrets",
+          "entries": [
+            "Vault",
+            "KMS",
+            "sealed secrets",
+            "SOPS",
+            "dynamic secrets",
+            "rotation",
+            "injection",
+            "leakage detection",
+            "bootstrap identity",
+            "external secrets operator",
+            "envelope encryption",
+            "break glass"
+          ]
+        },
+        {
+          "name": "Policy as code",
+          "entries": [
+            "OPA",
+            "Kyverno",
+            "Sentinel",
+            "Cedar",
+            "Checkov",
+            "tfsec",
+            "admission",
+            "guardrails",
+            "exception management",
+            "compliance scanning",
+            "conftest"
+          ]
+        },
+        {
+          "name": "Environments",
+          "entries": [
+            "dev",
+            "preview/ephemeral",
+            "staging",
+            "production",
+            "parity",
+            "data seeding",
+            "isolation",
+            "cost",
+            "sandbox",
+            "on-demand",
+            "tenant in production",
+            "traffic mirroring",
+            "service virtualization"
+          ]
+        },
+        {
+          "name": "Config systems",
+          "entries": [
+            "distribution",
+            "validation",
+            "canary",
+            "versioning",
+            "rollback",
+            "schema",
+            "propagation",
+            "kill switches",
+            "typed config",
+            "config as code",
+            "consistency",
+            "global push hazards",
+            "last known good"
+          ]
+        },
+        {
+          "name": "Control planes",
+          "entries": [
+            "declarative API",
+            "reconciliation loop",
+            "level-triggered",
+            "desired versus observed",
+            "idempotent operations",
+            "finalizers",
+            "state machine",
+            "rate-limited queue",
+            "leader",
+            "drift",
+            "orphan cleanup",
+            "API throttling",
+            "workflow-backed provisioning"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Platform engineering",
+      "tier": 2,
+      "question": "How do I make the right way the easy way?",
+      "level": "senior",
+      "roles": [
+        "sre",
+        "devops",
+        "cloud",
+        "architect",
+        "em"
+      ],
+      "topics": [
+        {
+          "name": "Internal developer platform",
+          "entries": [
+            "portal",
+            "catalog",
+            "templates",
+            "golden path",
+            "self-service",
+            "score cards",
+            "environment provisioning",
+            "docs",
+            "Backstage",
+            "platform as product",
+            "abstraction level",
+            "thin platform"
+          ]
+        },
+        {
+          "name": "Developer experience",
+          "entries": [
+            "inner loop",
+            "outer loop",
+            "build speed",
+            "local dev",
+            "remote dev",
+            "dev containers",
+            "hot reload",
+            "test speed",
+            "onboarding time",
+            "feedback",
+            "documentation",
+            "friction log",
+            "AI assistance"
+          ]
+        },
+        {
+          "name": "Platform product",
+          "entries": [
+            "user research",
+            "roadmap",
+            "adoption",
+            "SLAs",
+            "support",
+            "deprecation",
+            "paved road",
+            "escape hatches",
+            "cost visibility",
+            "migration tooling",
+            "measuring impact"
+          ]
+        },
+        {
+          "name": "Shared capabilities",
+          "entries": [
+            "auth",
+            "logging",
+            "metrics",
+            "tracing",
+            "feature flags",
+            "secrets",
+            "CI/CD",
+            "messaging",
+            "data",
+            "AI gateway",
+            "scheduling",
+            "config",
+            "search",
+            "notifications"
+          ]
+        },
+        {
+          "name": "Service templates",
+          "entries": [
+            "scaffolding",
+            "health",
+            "metrics",
+            "config",
+            "CI",
+            "security",
+            "observability",
+            "runbook",
+            "ownership",
+            "updates to existing services",
+            "library versus sidecar"
+          ]
+        },
+        {
+          "name": "Fleet management",
+          "entries": [
+            "upgrades",
+            "patching",
+            "vulnerability",
+            "EOL",
+            "kernel",
+            "runtime versions",
+            "automated change",
+            "canary",
+            "large-scale refactor",
+            "certificate rotation",
+            "host lifecycle",
+            "bin packing efficiency"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Datacenter and hardware fleet",
+      "tier": 3,
+      "question": "What does running real machines involve?",
+      "level": "staff",
+      "roles": [
+        "systems",
+        "sre",
+        "cloud",
+        "network"
+      ],
+      "topics": [
+        {
+          "name": "Facility",
+          "entries": [
+            "power",
+            "UPS",
+            "generators",
+            "cooling",
+            "PUE",
+            "racks",
+            "fire",
+            "physical security",
+            "tiers",
+            "site selection",
+            "liquid cooling",
+            "water",
+            "grid interconnect",
+            "power density"
+          ]
+        },
+        {
+          "name": "Fleet lifecycle",
+          "entries": [
+            "procurement",
+            "capacity planning",
+            "burn-in",
+            "provisioning (PXE, IPMI, Redfish)",
+            "repair",
+            "decommission",
+            "secure wipe",
+            "failure prediction",
+            "spares",
+            "supply chain",
+            "firmware",
+            "inventory"
+          ]
+        },
+        {
+          "name": "Hardware failure",
+          "entries": [
+            "disk",
+            "DIMM",
+            "NIC",
+            "PSU",
+            "CPU errors",
+            "mercurial cores",
+            "bit flips",
+            "thermal",
+            "firmware",
+            "batch defects",
+            "optics",
+            "SDC screening",
+            "fail-slow"
+          ]
+        },
+        {
+          "name": "Virtualization fleet",
+          "entries": [
+            "hypervisor",
+            "live migration",
+            "overcommit",
+            "placement",
+            "noisy neighbor",
+            "host maintenance",
+            "Nitro-style offload",
+            "firmware update",
+            "attestation",
+            "defragmentation"
+          ]
+        },
+        {
+          "name": "Efficiency",
+          "entries": [
+            "utilization",
+            "oversubscription",
+            "heterogeneous hardware",
+            "custom silicon",
+            "power capping",
+            "carbon",
+            "scheduling batch on slack",
+            "harvest VMs",
+            "disaggregation",
+            "right-sizing SKUs"
+          ]
+        },
+        {
+          "name": "Edge sites",
+          "entries": [
+            "POP",
+            "remote hands",
+            "small footprint",
+            "zero-touch provisioning",
+            "intermittent link",
+            "physical tamper",
+            "autonomous operation",
+            "telco edge"
+          ]
+        }
+      ]
+    }
+  ]
+}

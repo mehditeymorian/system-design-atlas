@@ -1,0 +1,862 @@
+{
+  "name": "Problem solving and design method",
+  "about": "How to attack any problem, including ones nobody has solved before.",
+  "domains": [
+    {
+      "name": "Thinking tools",
+      "tier": 1,
+      "question": "How do I reason about something I have never seen?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "analyst",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba",
+        "designer",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "First principles",
+          "entries": [
+            "decompose to facts",
+            "separate assumption from constraint",
+            "invariants",
+            "conservation arguments",
+            "dimensional analysis",
+            "limiting cases",
+            "proof by contradiction"
+          ]
+        },
+        {
+          "name": "Systems thinking",
+          "entries": [
+            "stocks and flows",
+            "feedback loops",
+            "delays",
+            "emergence",
+            "leverage points",
+            "second-order effects",
+            "bottleneck (theory of constraints)",
+            "causal loop diagrams"
+          ]
+        },
+        {
+          "name": "Decomposition",
+          "entries": [
+            "divide and conquer",
+            "top-down",
+            "bottom-up",
+            "outside-in",
+            "separation of concerns",
+            "orthogonality",
+            "interface-first",
+            "slicing by risk"
+          ]
+        },
+        {
+          "name": "Abstraction",
+          "entries": [
+            "levels of abstraction",
+            "leaky abstractions",
+            "information hiding",
+            "generalize versus specialize",
+            "analogies and their limits",
+            "ladder of abstraction"
+          ]
+        },
+        {
+          "name": "Reduction",
+          "entries": [
+            "map to a known problem",
+            "constraint relaxation",
+            "duality",
+            "inversion (work backward)",
+            "pre-mortem",
+            "special case then generalize",
+            "symmetry"
+          ]
+        },
+        {
+          "name": "Trade-off reasoning",
+          "entries": [
+            "Pareto frontier",
+            "one-way and two-way doors",
+            "opportunity cost",
+            "reversibility",
+            "option value",
+            "regret minimization",
+            "satisficing versus optimizing"
+          ]
+        },
+        {
+          "name": "Reasoning under uncertainty",
+          "entries": [
+            "Bayesian updating",
+            "base rates",
+            "expected value",
+            "fat tails",
+            "known and unknown unknowns",
+            "confidence calibration",
+            "Fermi estimation"
+          ]
+        },
+        {
+          "name": "Cognitive traps",
+          "entries": [
+            "confirmation bias",
+            "sunk cost",
+            "survivorship bias",
+            "resume-driven design",
+            "second-system effect",
+            "not-invented-here",
+            "golden hammer",
+            "cargo culting",
+            "availability bias",
+            "planning fallacy"
+          ]
+        },
+        {
+          "name": "Complexity",
+          "entries": [
+            "essential versus accidental",
+            "Cynefin domains",
+            "Gall's law",
+            "complexity budget",
+            "cognitive load",
+            "KISS",
+            "YAGNI",
+            "worse is better"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Requirements discovery",
+      "tier": 1,
+      "question": "What must the system actually do, and for whom?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "analyst",
+        "ds",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "pm",
+        "tpm",
+        "ba",
+        "designer",
+        "writer",
+        "devrel"
+      ],
+      "topics": [
+        {
+          "name": "Elicitation",
+          "entries": [
+            "stakeholder interviews",
+            "user research",
+            "observation",
+            "event storming",
+            "document analysis",
+            "prototyping",
+            "surveys",
+            "domain expert pairing",
+            "questionnaires"
+          ]
+        },
+        {
+          "name": "Functional requirements",
+          "entries": [
+            "use cases",
+            "user stories",
+            "jobs to be done",
+            "acceptance criteria",
+            "scenarios",
+            "state transitions",
+            "business rules",
+            "edge cases",
+            "non-goals"
+          ]
+        },
+        {
+          "name": "Quality attributes",
+          "entries": [
+            "performance",
+            "scalability",
+            "availability",
+            "reliability",
+            "durability",
+            "consistency",
+            "security",
+            "privacy",
+            "usability",
+            "accessibility",
+            "maintainability",
+            "modifiability",
+            "portability",
+            "testability",
+            "deployability",
+            "observability",
+            "operability",
+            "interoperability",
+            "auditability",
+            "cost",
+            "sustainability",
+            "safety"
+          ]
+        },
+        {
+          "name": "Quality attribute scenarios",
+          "entries": [
+            "stimulus source",
+            "stimulus",
+            "environment",
+            "artifact",
+            "response",
+            "response measure",
+            "utility tree"
+          ]
+        },
+        {
+          "name": "Constraints",
+          "entries": [
+            "budget",
+            "deadline",
+            "team skill",
+            "legacy systems",
+            "regulation",
+            "data residency",
+            "hardware",
+            "vendor lock-in",
+            "contractual SLAs",
+            "physical limits"
+          ]
+        },
+        {
+          "name": "Prioritization",
+          "entries": [
+            "MoSCoW",
+            "RICE",
+            "Kano",
+            "cost of delay",
+            "WSJF",
+            "value versus effort",
+            "opportunity scoring",
+            "must-not-fail list"
+          ]
+        },
+        {
+          "name": "Specification",
+          "entries": [
+            "PRD",
+            "SRS",
+            "formal specification",
+            "decision tables",
+            "state machines",
+            "example mapping",
+            "BDD scenarios",
+            "glossary",
+            "traceability matrix"
+          ]
+        },
+        {
+          "name": "Requirement hazards",
+          "entries": [
+            "ambiguity",
+            "contradiction",
+            "gold plating",
+            "scope creep",
+            "hidden stakeholders",
+            "XY problem",
+            "unverifiable requirement",
+            "implicit expectation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Estimation and capacity",
+      "tier": 1,
+      "question": "How big, how fast, how much?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "fullstack",
+        "game",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "tpm"
+      ],
+      "topics": [
+        {
+          "name": "Traffic estimation",
+          "entries": [
+            "DAU to QPS",
+            "peak to average ratio",
+            "read/write ratio",
+            "fan-out",
+            "request size",
+            "diurnal pattern",
+            "seasonality",
+            "flash crowds",
+            "growth curve"
+          ]
+        },
+        {
+          "name": "Storage estimation",
+          "entries": [
+            "row size",
+            "index overhead",
+            "replication factor",
+            "retention",
+            "compression ratio",
+            "growth per day",
+            "hot versus cold split",
+            "metadata overhead",
+            "backup copies"
+          ]
+        },
+        {
+          "name": "Bandwidth estimation",
+          "entries": [
+            "ingress",
+            "egress",
+            "cross-zone",
+            "cross-region",
+            "media bitrates",
+            "protocol overhead",
+            "replication traffic"
+          ]
+        },
+        {
+          "name": "Compute estimation",
+          "entries": [
+            "CPU per request",
+            "memory per connection",
+            "working set",
+            "concurrency by Little's law",
+            "GPU hours",
+            "threads versus event loops",
+            "headroom"
+          ]
+        },
+        {
+          "name": "Numbers to know",
+          "entries": [
+            "L1 to DRAM latency",
+            "SSD read",
+            "disk seek",
+            "same-zone RTT",
+            "cross-continent RTT",
+            "memory bandwidth",
+            "NIC throughput",
+            "mutex cost",
+            "syscall cost",
+            "context switch",
+            "powers of two",
+            "seconds per day",
+            "availability nines to downtime"
+          ]
+        },
+        {
+          "name": "Cost estimation",
+          "entries": [
+            "unit cost per request",
+            "cost per user",
+            "egress pricing",
+            "storage tiers",
+            "license cost",
+            "people cost",
+            "build versus buy total"
+          ]
+        },
+        {
+          "name": "Capacity planning",
+          "entries": [
+            "load testing to find the knee",
+            "N+1 and N+2",
+            "headroom policy",
+            "forecasting",
+            "lead time",
+            "failover capacity",
+            "quota planning",
+            "stress model"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Design process",
+      "tier": 1,
+      "question": "What steps take me from blank page to a design I can defend?",
+      "level": "mid",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "tpm"
+      ],
+      "topics": [
+        {
+          "name": "Framing",
+          "entries": [
+            "problem statement",
+            "scope",
+            "success metrics",
+            "actors",
+            "context boundary",
+            "risk list",
+            "assumptions log"
+          ]
+        },
+        {
+          "name": "High-level design",
+          "entries": [
+            "components",
+            "responsibilities",
+            "data flow",
+            "control flow",
+            "trust boundaries",
+            "deployment view",
+            "critical path",
+            "happy path"
+          ]
+        },
+        {
+          "name": "Detailed design",
+          "entries": [
+            "schemas",
+            "API signatures",
+            "algorithms",
+            "state machines",
+            "concurrency control",
+            "error handling",
+            "configuration",
+            "limits"
+          ]
+        },
+        {
+          "name": "Deep dives",
+          "entries": [
+            "hot spots",
+            "failure modes",
+            "scaling axis",
+            "consistency needs",
+            "security review",
+            "migration path",
+            "cost breakdown",
+            "operational model"
+          ]
+        },
+        {
+          "name": "Evaluation",
+          "entries": [
+            "ATAM",
+            "CBAM",
+            "SAAM",
+            "architecture review board",
+            "design review",
+            "threat model",
+            "FMEA",
+            "pre-mortem",
+            "proof of concept",
+            "spike",
+            "benchmark",
+            "simulation"
+          ]
+        },
+        {
+          "name": "Decision records",
+          "entries": [
+            "ADR",
+            "RFC",
+            "design doc",
+            "trade-off table",
+            "rejected alternatives",
+            "decision log",
+            "consequences",
+            "revisit triggers"
+          ]
+        },
+        {
+          "name": "Evolution",
+          "entries": [
+            "walking skeleton",
+            "tracer bullet",
+            "MVP",
+            "incremental delivery",
+            "strangler migration",
+            "fitness functions",
+            "deprecation",
+            "sunset"
+          ]
+        },
+        {
+          "name": "Interview-style design",
+          "entries": [
+            "clarify",
+            "estimate",
+            "API",
+            "data model",
+            "high level",
+            "deep dive",
+            "bottlenecks",
+            "wrap up",
+            "time boxing",
+            "driving the conversation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Modeling and diagrams",
+      "tier": 1,
+      "question": "How do I make a design visible and checkable?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain",
+        "architect",
+        "solutions",
+        "enterprise",
+        "em",
+        "cto",
+        "tpm",
+        "ba",
+        "writer"
+      ],
+      "topics": [
+        {
+          "name": "Structural notations",
+          "entries": [
+            "C4 (context, container, component, code)",
+            "UML class",
+            "UML component",
+            "deployment diagram",
+            "package diagram",
+            "ER diagram",
+            "ArchiMate",
+            "SysML",
+            "4+1 views",
+            "arc42"
+          ]
+        },
+        {
+          "name": "Behavioral notations",
+          "entries": [
+            "sequence",
+            "activity",
+            "state chart",
+            "BPMN",
+            "flowchart",
+            "data-flow diagram",
+            "swimlane",
+            "timing diagram",
+            "Petri net",
+            "event model",
+            "service blueprint"
+          ]
+        },
+        {
+          "name": "Domain maps",
+          "entries": [
+            "context map",
+            "Wardley map",
+            "capability map",
+            "value stream map",
+            "impact map",
+            "user story map",
+            "dependency graph",
+            "data lineage graph"
+          ]
+        },
+        {
+          "name": "Diagrams as code",
+          "entries": [
+            "Mermaid",
+            "PlantUML",
+            "Structurizr",
+            "Graphviz",
+            "D2",
+            "diagrams in version control"
+          ]
+        },
+        {
+          "name": "Quantitative models",
+          "entries": [
+            "queueing model",
+            "discrete event simulation",
+            "Monte Carlo",
+            "spreadsheet model",
+            "load model",
+            "cost model",
+            "Markov model",
+            "reliability block diagram"
+          ]
+        },
+        {
+          "name": "Formal models",
+          "entries": [
+            "TLA+",
+            "PlusCal",
+            "Alloy",
+            "P language",
+            "Z",
+            "Event-B",
+            "Promela/SPIN",
+            "Quint",
+            "abstract state machines"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Debugging and diagnosis",
+      "tier": 1,
+      "question": "Something is wrong and nobody knows why. Now what?",
+      "level": "junior",
+      "roles": [
+        "swe",
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "embedded",
+        "game",
+        "graphics",
+        "systems",
+        "data",
+        "ml",
+        "ai",
+        "research",
+        "sre",
+        "devops",
+        "cloud",
+        "network",
+        "dba",
+        "security",
+        "qa",
+        "blockchain"
+      ],
+      "topics": [
+        {
+          "name": "Method",
+          "entries": [
+            "reproduce",
+            "isolate",
+            "bisect",
+            "hypothesize",
+            "predict",
+            "test",
+            "change one thing",
+            "record",
+            "verify the fix",
+            "add regression test",
+            "rubber duck"
+          ]
+        },
+        {
+          "name": "Root cause",
+          "entries": [
+            "five whys",
+            "fishbone",
+            "fault tree",
+            "timeline reconstruction",
+            "contributing factors",
+            "change correlation",
+            "difference analysis",
+            "causal versus correlated"
+          ]
+        },
+        {
+          "name": "Performance diagnosis",
+          "entries": [
+            "USE method",
+            "RED method",
+            "golden signals",
+            "flame graph",
+            "off-CPU analysis",
+            "drill-down",
+            "workload characterization",
+            "tail analysis",
+            "latency heat map",
+            "differential profiling"
+          ]
+        },
+        {
+          "name": "Data diagnosis",
+          "entries": [
+            "reconciliation",
+            "checksum compare",
+            "audit trail",
+            "replay",
+            "lineage tracing",
+            "sampling",
+            "invariants query",
+            "point-in-time compare"
+          ]
+        },
+        {
+          "name": "Concurrency diagnosis",
+          "entries": [
+            "race detectors",
+            "deadlock graphs",
+            "thread dumps",
+            "lock profiling",
+            "deterministic replay",
+            "stress with jitter",
+            "model checking",
+            "heisenbugs"
+          ]
+        },
+        {
+          "name": "Distributed diagnosis",
+          "entries": [
+            "trace analysis",
+            "clock skew check",
+            "partition test",
+            "packet capture",
+            "log correlation",
+            "partial failure reasoning",
+            "gray failure",
+            "canary compare"
+          ]
+        },
+        {
+          "name": "Crash diagnosis",
+          "entries": [
+            "core dump",
+            "symbolication",
+            "postmortem debugger",
+            "sanitizer",
+            "minidump",
+            "watchpoints",
+            "record and replay",
+            "heap snapshot"
+          ]
+        },
+        {
+          "name": "Unknown systems",
+          "entries": [
+            "code archaeology",
+            "reverse engineering",
+            "tracing entry points",
+            "dependency mapping",
+            "characterization tests",
+            "strace/dtrace/eBPF",
+            "protocol sniffing",
+            "reading the source"
+          ]
+        }
+      ]
+    }
+  ]
+}
